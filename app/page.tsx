@@ -127,7 +127,7 @@ const HERO_SLIDES = [
 
 const Navbar = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-dark/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-6 md:px-12">
-    <div className="text-lg font-semibold tracking-[0.3em] text-white uppercase">
+    <div className="text-logo">
       Artisan Lens <span className="text-accent">.</span>
     </div>
 
@@ -136,7 +136,7 @@ const Navbar = () => (
         <a
           key={link}
           href="#"
-          className="text-[9px] uppercase tracking-[0.2em] font-medium text-stone-400 hover:text-white transition-colors duration-300"
+          className="text-nav"
         >
           {link}
         </a>
@@ -147,10 +147,10 @@ const Navbar = () => (
       <button className="text-stone-400 hover:text-white transition-colors duration-300">
         <ShoppingBag size={18} strokeWidth={1.5} />
       </button>
-      <button className="hidden sm:block text-[9px] uppercase tracking-widest text-stone-400 hover:text-white">
+      <button className="hidden sm:block text-link">
         Sign In
       </button>
-      <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-[9px] uppercase tracking-widest font-medium transition-all duration-300">
+      <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-label-caps tracking-[0.2em] transition-all duration-300">
         Inquire
       </button>
     </div>
@@ -190,12 +190,12 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-3xl md:text-6xl font-serif text-white tracking-tight leading-[1.1] mb-8 w-1/2"
+          className="text-hero mb-8 w-1/2"
         >
           {HERO_SLIDES[current].title.split(" ").map((word, i) => (
             <span
               key={i}
-              className={i % 2 !== 0 ? "italic font-light text-accent" : ""}
+              className={i % 2 !== 0 ? "text-hero-accent" : ""}
             >
               {word}{" "}
             </span>
@@ -207,7 +207,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="max-w-md text-stone-400 text-base font-light leading-relaxed mb-12"
+          className="max-w-md text-body mb-12"
         >
           {HERO_SLIDES[current].description}
         </motion.p>
@@ -263,10 +263,10 @@ const AboutSection = () => (
         className="space-y-10"
       >
         <div className="space-y-6">
-          <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-[9px] uppercase tracking-[0.3em] text-accent">
+          <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-eyebrow">
             The Curated Gateway
           </div>
-          <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight italic">
+          <h2 className="text-heading-lg italic">
             Refined views <br /> of{" "}
             <span className="text-accent underline decoration-accent/20 underline-offset-8">
               Sri Lanka
@@ -274,7 +274,7 @@ const AboutSection = () => (
             .
           </h2>
         </div>
-        <div className="space-y-8 text-stone-400 text-base font-light leading-relaxed">
+        <div className="space-y-8 text-body">
           <p>
             LankaLens serves as a premier curated gateway to Sri Lanka&apos;s
             finest photographers. We bridge the gap between visionary artists and
@@ -309,7 +309,7 @@ const AboutSection = () => (
             />
           </div>
           <div className="absolute top-8 right-8 mix-blend-difference">
-            <span className="serif italic text-4xl text-white opacity-20">
+            <span className="text-number opacity-20 text-4xl">
               01
             </span>
           </div>
@@ -324,12 +324,12 @@ const Collections = () => (
     <div className="max-w-7xl mx-auto w-full">
       <div className="flex justify-between items-end mb-16 border-b border-subtle pb-8">
         <div>
-          <h2 className="text-2xl italic font-serif text-white mb-2">
+          <h2 className="text-heading-md mb-2">
             Curated Collections
           </h2>
           <div className="h-1 w-20 bg-accent" />
         </div>
-        <p className="text-label-caps text-stone-500 tracking-widest hidden md:block">
+        <p className="text-subtle-caps tracking-widest hidden md:block">
           Explore by Subject
         </p>
       </div>
@@ -351,10 +351,10 @@ const Collections = () => (
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 brightness-100"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/10 to-transparent flex flex-col justify-end p-8">
-                <h3 className="text-white text-xl font-serif uppercase tracking-widest leading-none mb-2">
+                <h3 className="text-heading-caps text-white mb-2">
                   {c.title}
                 </h3>
-                <p className="text-accent text-label-caps text-[10px]">
+                <p className="text-accent text-label-caps">
                   {c.count}
                 </p>
               </div>
@@ -370,10 +370,10 @@ const Photographers = () => (
   <section className="py-24 md:py-32 bg-surface px-6 md:px-12 text-center">
     <div className="max-w-7xl mx-auto">
       <div className="mb-20">
-        <span className="text-accent text-label-caps tracking-[0.4em] mb-4 block">
+        <span className="text-eyebrow-large mb-4 block">
           The Visionaries
         </span>
-        <h2 className="text-3xl md:text-4xl font-serif text-white">
+        <h2 className="text-heading-sm">
           Masters of the Artisan Lens
         </h2>
       </div>
@@ -394,18 +394,18 @@ const Photographers = () => (
               className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 brightness-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-dark/95 via-dark/40 to-transparent p-8 flex flex-col justify-between text-left">
-              <span className="text-accent font-serif italic text-2xl opacity-40">
+              <span className="text-number opacity-40 text-2xl">
                 {p.id}
               </span>
               <div>
-                <h4 className="text-white text-lg font-serif uppercase mb-1 tracking-wider">
+                <h4 className="text-name mb-1">
                   {p.name}
                 </h4>
-                <p className="text-stone-500 text-label-caps text-[10px]">
+                <p className="text-stone-500 text-label-caps">
                   {p.specialty}
                 </p>
                 <div className="h-0 group-hover:h-12 overflow-hidden transition-all duration-500 flex items-end">
-                  <button className="text-accent text-label-caps text-[10px] flex items-center gap-2 group/btn">
+                  <button className="text-accent text-label-caps flex items-center gap-2 group/btn">
                     View Portfolio{" "}
                     <ChevronRight
                       size={10}
@@ -447,10 +447,10 @@ const Features = () => (
 
       <div className="w-full lg:w-1/2 space-y-12 order-1 lg:order-2">
         <div className="space-y-6">
-          <span className="text-accent text-label-caps tracking-[0.4em] block">
+          <span className="text-eyebrow-large block">
             Our Philosophy
           </span>
-          <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight italic">
+          <h2 className="text-heading-lg italic">
             Why we <span className="text-accent">differ</span>
           </h2>
         </div>
@@ -504,7 +504,7 @@ const Features = () => (
                 <h5 className="text-white font-serif text-lg uppercase mb-2 tracking-wide">
                   {item.title}
                 </h5>
-                <p className="text-stone-500 font-light leading-relaxed">
+                <p className="text-body-dark">
                   {item.text}
                 </p>
               </div>
@@ -520,10 +520,10 @@ const Testimonials = () => (
   <section className="py-24 md:py-32 bg-surface px-6 md:px-12 text-center overflow-hidden">
     <div className="max-w-7xl mx-auto">
       <div className="mb-20">
-        <span className="text-accent text-label-caps tracking-[0.4em] mb-4 block">
+        <span className="text-eyebrow-large mb-4 block">
           The Collector&apos;s Voice
         </span>
-        <h2 className="text-3xl md:text-5xl font-serif text-white italic">
+        <h2 className="text-heading-lg italic">
           Client{" "}
           <span className="text-accent underline decoration-accent/20 underline-offset-8">
             Perspectives
@@ -544,16 +544,16 @@ const Testimonials = () => (
               <span className="text-accent/10 text-6xl font-serif absolute -top-4 left-6 pointer-events-none group-hover:text-accent/20 transition-colors">
                 &ldquo;
               </span>
-              <p className="text-stone-300 font-serif text-lg italic mb-12 flex-grow relative z-10 leading-relaxed pt-8">
+              <p className="text-quote mb-12 flex-grow relative z-10 pt-8">
                 {t.quote}
               </p>
               <div className="flex items-center gap-4">
                 <div className="w-10 h-px bg-accent/30" />
                 <div>
-                  <p className="text-white text-[10px] uppercase tracking-[0.3em] font-medium">
+                  <p className="text-author">
                     {t.author}
                   </p>
-                  <p className="text-stone-500 text-[9px] uppercase font-light tracking-[0.2em] mt-1 italic">
+                  <p className="text-location mt-1">
                     {t.location}
                   </p>
                 </div>
@@ -570,10 +570,10 @@ const CTA = () => (
   <section className="py-32 md:py-64 bg-dark px-6 md:px-12 text-center border-t border-subtle relative overflow-hidden">
     <div className="absolute inset-0 bg-accent/[0.02] mix-blend-overlay pointer-events-none" />
     <div className="max-w-3xl mx-auto space-y-12 relative z-10">
-      <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-[10px] uppercase tracking-[0.3em] text-accent mb-4">
+      <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-badge mb-4">
         Ready to Start?
       </div>
-      <h2 className="text-3xl md:text-6xl font-serif text-white leading-tight italic">
+      <h2 className="text-heading-xl italic">
         Begin Your <br />{" "}
         <span className="text-accent">Acquisition</span>
       </h2>
@@ -597,7 +597,7 @@ const CTA = () => (
 const Footer = () => (
   <footer className="bg-dark pt-24 pb-12 px-6 md:px-12 border-t border-subtle text-center">
     <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 mb-20 px-4 md:px-12">
-      <div className="text-lg font-semibold tracking-[0.4em] text-white uppercase">
+      <div className="text-logo">
         Artisan Lens <span className="text-accent">.</span>
       </div>
       <div className="flex flex-wrap justify-center gap-8 md:gap-12">
@@ -605,14 +605,14 @@ const Footer = () => (
           <a
             key={link}
             href="#"
-            className="text-stone-500 text-[10px] uppercase tracking-widest hover:text-accent transition-colors"
+            className="text-subtle-caps hover:text-accent transition-colors"
           >
             {link}
           </a>
         ))}
       </div>
     </div>
-    <div className="text-stone-600 text-[9px] uppercase tracking-[0.3em] font-medium">
+    <div className="text-subtle-caps-small">
       &copy; {new Date().getFullYear()} Artisan Lens Digital Studio. Designed
       for Excellence.
     </div>
