@@ -147,9 +147,9 @@ const Navbar = () => (
       <button className="text-stone-400 hover:text-white transition-colors duration-300">
         <ShoppingBag size={18} strokeWidth={1.5} />
       </button>
-      <button className="hidden sm:block text-link">
+      <a href="/login" className="hidden sm:block text-link">
         Sign In
-      </button>
+      </a>
       <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-label-caps tracking-[0.2em] transition-all duration-300">
         Inquire
       </button>
