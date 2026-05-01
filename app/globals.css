@@ -60,7 +60,7 @@
 }
 
 .text-heading-caps {
-  @apply text-xl font-serif uppercase tracking-widest leading-none;
+  @apply text-xl font-serif uppercase tracking-widest leading-none text-white;
 }
 
 .text-eyebrow {
@@ -68,7 +68,7 @@
 }
 
 .text-eyebrow-large {
-  @apply text-label-caps tracking-[0.4em] text-accent;
+  @apply text-[10px] font-medium uppercase tracking-[0.18em] font-sans tracking-[0.4em] text-accent;
 }
 
 .text-body {

@@ -126,7 +126,7 @@ const HERO_SLIDES = [
 ];
 
 const Navbar = () => (
-  <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-dark/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-6 md:px-12">
+  <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-dark/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-4 md:px-8">
     <div className="text-logo">
       Artisan Lens <span className="text-accent">.</span>
     </div>
@@ -254,8 +254,8 @@ const Hero = () => {
 };
 
 const AboutSection = () => (
-  <section className="min-h-screen flex items-center py-24 md:py-32 bg-surface px-6 md:px-12 overflow-hidden">
-    <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-32 items-center">
+  <section className="min-h-screen flex items-center  py-20 bg-surface px-6 md:px-12 overflow-hidden">
+    <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-32 items-center">
       <motion.div
         initial={{ opacity: 0, x: -30 }}
         whileInView={{ opacity: 1, x: 0 }}
@@ -280,10 +280,6 @@ const AboutSection = () => (
             finest photographers. We bridge the gap between visionary artists and
             discerning collectors, providing an immersive platform for discovery.
           </p>
-          <p>
-            Our mission is to celebrate the unique visual vernacular—from raw
-            cultural portraits to minimalist landscapes.
-          </p>
         </div>
         <button className="flex items-center gap-4 text-accent text-label-caps group">
           <span className="group-hover:mr-2 transition-all">
@@ -300,7 +296,7 @@ const AboutSection = () => (
         className="relative"
       >
         <div className="absolute inset-0 bg-accent/5 -m-6 -z-10" />
-        <div className="relative z-10 aspect-[4/5] bg-surface border border-subtle p-4 group">
+        <div className="relative z-10 aspect-[4/4] bg-surface border border-subtle p-4 group">
           <div className="relative h-full w-full overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&q=80&w=800"
@@ -320,9 +316,9 @@ const AboutSection = () => (
 );
 
 const Collections = () => (
-  <section className="min-h-screen flex items-center py-24 md:py-32 bg-dark px-6 md:px-12">
-    <div className="max-w-7xl mx-auto w-full">
-      <div className="flex justify-between items-end mb-16 border-b border-subtle pb-8">
+  <section className="min-h-screen flex items-center py-20 pt-16 bg-dark px-6 md:px-12">
+    <div className="max-w-6xl mx-auto w-full">
+      <div className="flex justify-between items-end mb-8 border-b border-subtle pb-3">
         <div>
           <h2 className="text-heading-md mb-2">
             Curated Collections
@@ -334,7 +330,7 @@ const Collections = () => (
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[800px]">
+      <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-4 h-auto md:h-[500px]">
         {COLLECTIONS.map((c, i) => (
           <motion.div
             key={c.id}
@@ -367,8 +363,8 @@ const Collections = () => (
 );
 
 const Photographers = () => (
-  <section className="py-24 md:py-32 bg-surface px-6 md:px-12 text-center">
-    <div className="max-w-7xl mx-auto">
+  <section className="py-20 bg-surface px-6 md:px-12 text-center">
+    <div className="max-w-6xl mx-auto">
       <div className="mb-20">
         <span className="text-eyebrow-large mb-4 block">
           The Visionaries
@@ -423,8 +419,8 @@ const Photographers = () => (
 );
 
 const Features = () => (
-  <section className="py-24 md:py-32 bg-dark px-6 md:px-12 overflow-hidden">
-    <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16 lg:gap-32">
+  <section className="py-20 bg-dark px-6 md:px-12 overflow-hidden">
+    <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16 lg:gap-32">
       <div className="w-full lg:w-1/2 relative order-2 lg:order-1">
         <div className="absolute -top-12 -left-12 w-48 h-48 border border-accent/10 -z-10" />
         <div className="relative z-10 border border-subtle p-6 bg-surface">
@@ -517,9 +513,9 @@ const Features = () => (
 );
 
 const Testimonials = () => (
-  <section className="py-24 md:py-32 bg-surface px-6 md:px-12 text-center overflow-hidden">
-    <div className="max-w-7xl mx-auto">
-      <div className="mb-20">
+  <section className="py-20 bg-surface px-6 md:px-12 text-center overflow-hidden">
+    <div className="max-w-6xl mx-auto">
+      <div className="mb-10">
         <span className="text-eyebrow-large mb-4 block">
           The Collector&apos;s Voice
         </span>
@@ -531,7 +527,7 @@ const Testimonials = () => (
         </h2>
       </div>
 
-      <div className="flex overflow-x-auto gap-8 hide-scrollbar snap-x snap-mandatory pb-12">
+      <div className="flex overflow-x-auto gap-8 hide-scrollbar snap-x snap-mandatory ">
         {TESTIMONIALS.map((t, i) => (
           <motion.div
             key={t.id}
@@ -567,7 +563,7 @@ const Testimonials = () => (
 );
 
 const CTA = () => (
-  <section className="py-32 md:py-64 bg-dark px-6 md:px-12 text-center border-t border-subtle relative overflow-hidden">
+  <section className="py-20 bg-dark px-6 md:px-12 text-center border-t border-subtle relative overflow-hidden">
     <div className="absolute inset-0 bg-accent/[0.02] mix-blend-overlay pointer-events-none" />
     <div className="max-w-3xl mx-auto space-y-12 relative z-10">
       <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-badge mb-4">
