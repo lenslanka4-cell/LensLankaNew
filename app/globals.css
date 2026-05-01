@@ -32,7 +32,7 @@
 }
 
 .text-label-caps {
-  @apply text-[11px] font-medium uppercase tracking-[0.2em] font-sans;
+  @apply text-[10px] font-medium uppercase tracking-[0.18em] font-sans;
 }
 
 .border-subtle {

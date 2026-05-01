@@ -127,7 +127,7 @@ const HERO_SLIDES = [
 
 const Navbar = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-dark/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-6 md:px-12">
-    <div className="text-xl font-semibold tracking-[0.3em] text-white uppercase">
+    <div className="text-lg font-semibold tracking-[0.3em] text-white uppercase">
       Artisan Lens <span className="text-accent">.</span>
     </div>
 
@@ -136,7 +136,7 @@ const Navbar = () => (
         <a
           key={link}
           href="#"
-          className="text-[10px] uppercase tracking-[0.2em] font-medium text-stone-400 hover:text-white transition-colors duration-300"
+          className="text-[9px] uppercase tracking-[0.2em] font-medium text-stone-400 hover:text-white transition-colors duration-300"
         >
           {link}
         </a>
@@ -147,10 +147,10 @@ const Navbar = () => (
       <button className="text-stone-400 hover:text-white transition-colors duration-300">
         <ShoppingBag size={18} strokeWidth={1.5} />
       </button>
-      <button className="hidden sm:block text-[10px] uppercase tracking-widest text-stone-400 hover:text-white">
+      <button className="hidden sm:block text-[9px] uppercase tracking-widest text-stone-400 hover:text-white">
         Sign In
       </button>
-      <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-[10px] uppercase tracking-widest font-medium transition-all duration-300">
+      <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-[9px] uppercase tracking-widest font-medium transition-all duration-300">
         Inquire
       </button>
     </div>
@@ -190,7 +190,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-5xl md:text-8xl font-serif text-white tracking-tight leading-[1.1] mb-8 w-1/2"
+          className="text-3xl md:text-6xl font-serif text-white tracking-tight leading-[1.1] mb-8 w-1/2"
         >
           {HERO_SLIDES[current].title.split(" ").map((word, i) => (
             <span
@@ -207,7 +207,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="max-w-md text-stone-400 text-lg font-light leading-relaxed mb-12"
+          className="max-w-md text-stone-400 text-base font-light leading-relaxed mb-12"
         >
           {HERO_SLIDES[current].description}
         </motion.p>
@@ -263,10 +263,10 @@ const AboutSection = () => (
         className="space-y-10"
       >
         <div className="space-y-6">
-          <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-[10px] uppercase tracking-[0.3em] text-accent">
+          <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-[9px] uppercase tracking-[0.3em] text-accent">
             The Curated Gateway
           </div>
-          <h2 className="text-4xl md:text-6xl font-serif text-white leading-tight italic">
+          <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight italic">
             Refined views <br /> of{" "}
             <span className="text-accent underline decoration-accent/20 underline-offset-8">
               Sri Lanka
@@ -274,7 +274,7 @@ const AboutSection = () => (
             .
           </h2>
         </div>
-        <div className="space-y-8 text-stone-400 text-lg font-light leading-relaxed">
+        <div className="space-y-8 text-stone-400 text-base font-light leading-relaxed">
           <p>
             LankaLens serves as a premier curated gateway to Sri Lanka&apos;s
             finest photographers. We bridge the gap between visionary artists and
@@ -305,11 +305,11 @@ const AboutSection = () => (
             <img
               src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&q=80&w=800"
               alt="Artistic Narrative"
-              className="w-full h-full object-cover grayscale brightness-75 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-1000"
+              className="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000"
             />
           </div>
           <div className="absolute top-8 right-8 mix-blend-difference">
-            <span className="serif italic text-6xl text-white opacity-20">
+            <span className="serif italic text-4xl text-white opacity-20">
               01
             </span>
           </div>
@@ -324,7 +324,7 @@ const Collections = () => (
     <div className="max-w-7xl mx-auto w-full">
       <div className="flex justify-between items-end mb-16 border-b border-subtle pb-8">
         <div>
-          <h2 className="text-3xl italic font-serif text-white mb-2">
+          <h2 className="text-2xl italic font-serif text-white mb-2">
             Curated Collections
           </h2>
           <div className="h-1 w-20 bg-accent" />
@@ -348,10 +348,10 @@ const Collections = () => (
               <img
                 src={c.image}
                 alt={c.title}
-                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100"
+                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 brightness-100"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/10 to-transparent flex flex-col justify-end p-8">
-                <h3 className="text-white text-2xl font-serif uppercase tracking-widest leading-none mb-2">
+                <h3 className="text-white text-xl font-serif uppercase tracking-widest leading-none mb-2">
                   {c.title}
                 </h3>
                 <p className="text-accent text-label-caps text-[10px]">
@@ -373,7 +373,7 @@ const Photographers = () => (
         <span className="text-accent text-label-caps tracking-[0.4em] mb-4 block">
           The Visionaries
         </span>
-        <h2 className="text-4xl md:text-5xl font-serif text-white">
+        <h2 className="text-3xl md:text-4xl font-serif text-white">
           Masters of the Artisan Lens
         </h2>
       </div>
@@ -391,14 +391,14 @@ const Photographers = () => (
             <img
               src={p.image}
               alt={p.name}
-              className="w-full h-full object-cover grayscale brightness-75 transition-all duration-1000 group-hover:scale-110 group-hover:grayscale-0 group-hover:brightness-100"
+              className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 brightness-100"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-dark/95 via-dark/40 to-transparent p-8 flex flex-col justify-between text-left">
-              <span className="text-accent font-serif italic text-4xl opacity-40">
+              <span className="text-accent font-serif italic text-2xl opacity-40">
                 {p.id}
               </span>
               <div>
-                <h4 className="text-white text-xl font-serif uppercase mb-1 tracking-wider">
+                <h4 className="text-white text-lg font-serif uppercase mb-1 tracking-wider">
                   {p.name}
                 </h4>
                 <p className="text-stone-500 text-label-caps text-[10px]">
@@ -432,11 +432,11 @@ const Features = () => (
             <img
               src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=800"
               alt="Artisanal Tool"
-              className="w-full h-full object-cover grayscale brightness-75"
+              className="w-full h-full object-cover brightness-100 group-hover:scale-105 transition-all duration-1000"
             />
           </div>
           <div className="absolute -bottom-6 -right-6 bg-accent p-8 shadow-2xl">
-            <p className="text-dark font-serif text-2xl uppercase leading-tight font-medium italic">
+            <p className="text-dark font-serif text-xl uppercase leading-tight font-medium italic">
               Authenticity
               <br />
               Guaranteed
@@ -450,7 +450,7 @@ const Features = () => (
           <span className="text-accent text-label-caps tracking-[0.4em] block">
             Our Philosophy
           </span>
-          <h2 className="text-4xl md:text-6xl font-serif text-white leading-tight italic">
+          <h2 className="text-3xl md:text-5xl font-serif text-white leading-tight italic">
             Why we <span className="text-accent">differ</span>
           </h2>
         </div>
@@ -501,7 +501,7 @@ const Features = () => (
             >
               <div className="pt-1">{item.icon}</div>
               <div>
-                <h5 className="text-white font-serif text-xl uppercase mb-2 tracking-wide">
+                <h5 className="text-white font-serif text-lg uppercase mb-2 tracking-wide">
                   {item.title}
                 </h5>
                 <p className="text-stone-500 font-light leading-relaxed">
@@ -523,7 +523,7 @@ const Testimonials = () => (
         <span className="text-accent text-label-caps tracking-[0.4em] mb-4 block">
           The Collector&apos;s Voice
         </span>
-        <h2 className="text-4xl md:text-6xl font-serif text-white italic">
+        <h2 className="text-3xl md:text-5xl font-serif text-white italic">
           Client{" "}
           <span className="text-accent underline decoration-accent/20 underline-offset-8">
             Perspectives
@@ -541,10 +541,10 @@ const Testimonials = () => (
             className="min-w-full md:min-w-[calc(50%-16px)] lg:min-w-[calc(33.333%-22px)] snap-center"
           >
             <div className="bg-surface-high p-12 h-full flex flex-col text-left border border-subtle relative group hover:bg-dark transition-colors duration-500">
-              <span className="text-accent/10 text-8xl font-serif absolute -top-4 left-6 pointer-events-none group-hover:text-accent/20 transition-colors">
+              <span className="text-accent/10 text-6xl font-serif absolute -top-4 left-6 pointer-events-none group-hover:text-accent/20 transition-colors">
                 &ldquo;
               </span>
-              <p className="text-stone-300 font-serif text-xl italic mb-12 flex-grow relative z-10 leading-relaxed pt-8">
+              <p className="text-stone-300 font-serif text-lg italic mb-12 flex-grow relative z-10 leading-relaxed pt-8">
                 {t.quote}
               </p>
               <div className="flex items-center gap-4">
@@ -573,11 +573,11 @@ const CTA = () => (
       <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-[10px] uppercase tracking-[0.3em] text-accent mb-4">
         Ready to Start?
       </div>
-      <h2 className="text-5xl md:text-8xl font-serif text-white leading-tight italic">
+      <h2 className="text-3xl md:text-6xl font-serif text-white leading-tight italic">
         Begin Your <br />{" "}
         <span className="text-accent">Acquisition</span>
       </h2>
-      <p className="text-stone-400 text-xl font-light leading-relaxed max-w-2xl mx-auto italic">
+      <p className="text-stone-400 text-lg font-light leading-relaxed max-w-2xl mx-auto italic">
         Whether seeking a specific piece or a bespoke consultation, our curators
         are at your disposal.
       </p>
@@ -597,7 +597,7 @@ const CTA = () => (
 const Footer = () => (
   <footer className="bg-dark pt-24 pb-12 px-6 md:px-12 border-t border-subtle text-center">
     <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 mb-20 px-4 md:px-12">
-      <div className="text-xl font-semibold tracking-[0.4em] text-white uppercase">
+      <div className="text-lg font-semibold tracking-[0.4em] text-white uppercase">
         Artisan Lens <span className="text-accent">.</span>
       </div>
       <div className="flex flex-wrap justify-center gap-8 md:gap-12">
