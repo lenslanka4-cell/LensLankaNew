@@ -144,13 +144,13 @@ const Navbar = () => (
     </div>
 
     <div className="flex items-center gap-4 md:gap-8">
-      <button className="text-stone-400 hover:text-white transition-colors duration-300">
+      <button className="text-muted hover:text-white transition-colors duration-300">
         <ShoppingBag size={18} strokeWidth={1.5} />
       </button>
       <a href="/login" className="hidden sm:block text-link">
         Sign In
       </a>
-      <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-label-caps tracking-[0.2em] transition-all duration-300">
+          <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-label-caps transition-all duration-300">
         Inquire
       </button>
     </div>
@@ -397,7 +397,7 @@ const Photographers = () => (
                 <h4 className="text-name mb-1">
                   {p.name}
                 </h4>
-                <p className="text-stone-500 text-label-caps">
+                <p className="text-muted-mid text-label-caps">
                   {p.specialty}
                 </p>
                 <div className="h-0 group-hover:h-12 overflow-hidden transition-all duration-500 flex items-end">
@@ -573,7 +573,7 @@ const CTA = () => (
         Begin Your <br />{" "}
         <span className="text-accent">Acquisition</span>
       </h2>
-      <p className="text-stone-400 text-lg font-light leading-relaxed max-w-2xl mx-auto italic">
+      <p className="text-muted text-lg font-light leading-relaxed max-w-2xl mx-auto italic">
         Whether seeking a specific piece or a bespoke consultation, our curators
         are at your disposal.
       </p>

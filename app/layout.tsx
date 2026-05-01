@@ -24,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen bg-dark text-[#e5e5e5]" style={{ fontFamily: "var(--font-inter), ui-sans-serif, system-ui, sans-serif" }}>{children}</body>
     </html>
   );
 }

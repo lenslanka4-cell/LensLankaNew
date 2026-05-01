@@ -41,7 +41,7 @@ export default function LoginPage() {
         <div className="absolute top-8 right-8 lg:right-12">
           <a
             href="/"
-            className="flex items-center gap-2 text-stone-500 hover:text-accent transition-colors group"
+            className="flex items-center gap-2 text-muted-mid hover:text-accent transition-colors group"
           >
             <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
             <span className="text-[10px] uppercase tracking-[0.2em] font-bold">Back to Home</span>
@@ -53,7 +53,7 @@ export default function LoginPage() {
             <h1 className="text-3xl md:text-3xl font-serif text-white leading-tight italic">
               Welcome to the <span className="text-white not-italic">LankaLens</span> <br /> 
             </h1>
-            <p className="text-stone-500 text-sm font-light leading-relaxed">
+            <p className="text-muted-mid text-sm font-light leading-relaxed">
               Join a community of discerning collectors and professional creators.
             </p>
           </header>
@@ -61,14 +61,14 @@ export default function LoginPage() {
           <div className="flex gap-8 border-b border-white/5">
             <button
               onClick={() => setIsLogin(true)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-white" : "text-stone-600 hover:text-stone-400"}`}
+              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-white" : "text-muted-faint hover:text-muted-mid"}`}
             >
               Sign In
               {isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
             </button>
             <button
               onClick={() => setIsLogin(false)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-white" : "text-stone-600 hover:text-stone-400"}`}
+              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-white" : "text-muted-faint hover:text-muted-mid"}`}
             >
               Create Account
               {!isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
@@ -88,18 +88,18 @@ export default function LoginPage() {
                 {!isLogin && (
                   <div className="flex space-x-4 group">
                     <div className="space-y-2 group">
-                      <label className="text-[9px] text-stone-500 uppercase tracking-[0.2em] font-bold block" htmlFor="name">First Name</label>
+                      <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">First Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-stone-800 focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                         id="name"
                         placeholder="John"
                         type="text"
                       />
                     </div>
                     <div className="space-y-2 group">
-                      <label className="text-[9px] text-stone-500 uppercase tracking-[0.2em] font-bold block" htmlFor="name">Last Name</label>
+                      <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">Last Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-stone-800 focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                         id="name"
                         placeholder="Doe"
                         type="text"
@@ -109,9 +109,9 @@ export default function LoginPage() {
                 )} 
 
                 <div className="space-y-2 group">
-                  <label className="text-[9px] text-stone-500 uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
+                  <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
                   <input
-                    className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-stone-800 focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                    className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                     id="email"
                     placeholder="name@domain.com"
                     type="email"
@@ -120,19 +120,19 @@ export default function LoginPage() {
 
                 <div className="space-y-2 group">
                   <div className="flex justify-between items-center">
-                    <label className="text-[9px] text-stone-500 uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
-                    {isLogin && <button className="text-[9px] text-stone-500 uppercase tracking-widest hover:text-white transition-colors">Forgot?</button>}
+                    <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
+                    {isLogin && <button className="text-[9px] text-muted-mid uppercase tracking-widest hover:text-white transition-colors">Forgot?</button>}
                   </div>
                   <div className="relative">
                     <input
-                      className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-stone-800 focus:ring-0 focus:border-accent transition-all duration-300 outline-none pr-8"
+                      className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none pr-8"
                       id="password"
                       placeholder="••••••••"
                       type={showPassword ? "text" : "password"}
                     />
                     <button
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute right-0 top-1/2 -translate-y-1/2 text-stone-700 hover:text-white transition-colors"
+                      className="absolute right-0 top-1/2 -translate-y-1/2 text-muted-faint hover:text-white transition-colors"
                       type="button"
                     >
                       {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -141,7 +141,7 @@ export default function LoginPage() {
                 </div>
               </div>
 
-              <button className="w-full py-5 bg-[#C8C6C5] hover:bg-white text-dark text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
+              <button className="w-full py-5 bg-accent hover:bg-gold-dark text-dark text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
                 {isLogin ? "Continue" : "Create Account"}
               </button>
             </motion.form>
