@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Manrope, Noto_Serif } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
 });
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
+const notoSerif = Noto_Serif({
+  variable: "--font-noto-serif",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Artisan Lens - Curated Photography",
-  description: "A premier curated gateway to Sri Lanka's finest photographers.",
+  title: "Ceylon Wedding - Curated Photography",
+  description: "Find your perfect wedding photographer.",
 };
 
 export default function RootLayout({
@@ -23,8 +23,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="min-h-screen bg-background text-foreground" style={{ fontFamily: "var(--font-inter), ui-sans-serif, system-ui, sans-serif" }}>{children}</body>
+    <html lang="en" className={`${manrope.variable} ${notoSerif.variable}`}>
+      <head>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+      </head>
+      <body className="min-h-screen bg-background text-on-surface" style={{ fontFamily: "var(--font-manrope), sans-serif" }}>{children}</body>
     </html>
   );
 }

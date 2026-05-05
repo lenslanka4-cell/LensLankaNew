@@ -3,6 +3,7 @@
 import React from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowLeft, Eye, EyeOff } from "lucide-react";
+import Link from "next/link";
 
 export default function LoginPage() {
   const [isLogin, setIsLogin] = React.useState(true);
@@ -26,52 +27,52 @@ export default function LoginPage() {
             transition={{ duration: 0.8 }}
             className="flex flex-col gap-4"
           >
-            <span className="text-[10px] uppercase tracking-[0.4em] text-foreground/60 font-bold">Featured Work</span>
-            <h2 className="text-heading-lg">The Silent Peak</h2>
-            <p className="text-foreground/80 italic font-serif text-lg">Curated selection by LankaLens Studio</p>
+            <span className="text-[10px] uppercase tracking-[0.4em] text-white/60 font-bold">Featured Work</span>
+            <h2 className="font-headline-xl text-white">The Silent Peak</h2>
+            <p className="text-white/80 italic font-headline-md text-lg">Curated selection by LankaLens Studio</p>
           </motion.div>
         </div>
 
         <div className="absolute top-8 left-8 z-20 md:hidden">
-          <h1 className="text-2xl font-serif text-foreground tracking-[0.2em] font-bold">LankaLens</h1>
+          <h1 className="text-2xl font-headline-md text-white tracking-[0.2em] font-bold">LankaLens</h1>
         </div>
       </section>
 
       <section className="w-full md:w-1/2 lg:w-[45%] bg-background flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 relative">
         <div className="absolute top-8 right-8 lg:right-12">
-          <a
+          <Link
             href="/"
-            className="flex items-center gap-2 text-muted-mid hover:text-accent transition-colors group"
+            className="flex items-center gap-2 text-secondary hover:text-primary transition-colors group"
           >
             <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
-            <span className="text-[10px] uppercase tracking-[0.2em] font-bold">Back to Home</span>
-          </a>
+            <span className="font-label-sm text-[10px] uppercase tracking-[0.2em] font-bold">Back to Home</span>
+          </Link>
         </div>
 
         <div className="max-w-md w-full mx-auto space-y-7">
           <header className="space-y-2">
-            <h1 className="text-3xl md:text-3xl font-serif text-foreground leading-tight italic">
-              Welcome to the <span className="text-foreground not-italic">LankaLens</span> <br /> 
+            <h1 className="text-3xl md:text-3xl font-headline-lg text-on-surface leading-tight italic">
+              Welcome to the <span className="text-on-surface not-italic">LankaLens</span> <br /> 
             </h1>
-            <p className="text-muted-mid text-sm font-light leading-relaxed">
+            <p className="font-body-md text-secondary text-sm leading-relaxed">
               Join a community of discerning collectors and professional creators.
             </p>
           </header>
 
-          <div className="flex gap-8 border-b border-foreground/5">
+          <div className="flex gap-8 border-b border-outline-variant">
             <button
               onClick={() => setIsLogin(true)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-foreground" : "text-muted-faint hover:text-muted-mid"}`}
+              className={`pb-3 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
             >
               Sign In
-              {isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
+              {isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary" />}
             </button>
             <button
               onClick={() => setIsLogin(false)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-foreground" : "text-muted-faint hover:text-muted-mid"}`}
+              className={`pb-3 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
             >
               Create Account
-              {!isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
+              {!isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary" />}
             </button>
           </div>
 
@@ -88,19 +89,19 @@ export default function LoginPage() {
                 {!isLogin && (
                   <div className="flex space-x-4 group">
                     <div className="space-y-2 group">
-                      <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">First Name</label>
+                      <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="firstName">First Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
-                        id="name"
+                        className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                        id="firstName"
                         placeholder="John"
                         type="text"
                       />
                     </div>
                     <div className="space-y-2 group">
-                      <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">Last Name</label>
+                      <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="lastName">Last Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
-                        id="name"
+                        className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                        id="lastName"
                         placeholder="Doe"
                         type="text"
                       />
@@ -109,9 +110,9 @@ export default function LoginPage() {
                 )} 
 
                 <div className="space-y-2 group">
-                  <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
+                  <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
                   <input
-                    className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                    className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                     id="email"
                     placeholder="name@domain.com"
                     type="email"
@@ -120,19 +121,19 @@ export default function LoginPage() {
 
                 <div className="space-y-2 group">
                   <div className="flex justify-between items-center">
-                    <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
-                    {isLogin && <button className="text-[9px] text-muted-mid uppercase tracking-widest hover:text-foreground transition-colors">Forgot?</button>}
+                    <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
+                    {isLogin && <button className="font-label-sm text-secondary uppercase tracking-widest hover:text-on-surface transition-colors">Forgot?</button>}
                   </div>
                   <div className="relative">
                     <input
-                      className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none pr-8"
+                      className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none pr-8"
                       id="password"
                       placeholder="••••••••"
                       type={showPassword ? "text" : "password"}
                     />
                     <button
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute right-0 top-1/2 -translate-y-1/2 text-muted-faint hover:text-foreground transition-colors"
+                      className="absolute right-0 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface transition-colors"
                       type="button"
                     >
                       {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -141,8 +142,8 @@ export default function LoginPage() {
                 </div>
               </div>
 
-              <button className="w-full py-5 bg-accent hover:bg-gold-dark text-background text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
-                {isLogin ? "Continue" : "Create Account"}
+              <button className="w-full py-5 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
+                {isLogin ? "Sign In" : "Create Account"}
               </button>
             </motion.form>
           </AnimatePresence>
