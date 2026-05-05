@@ -9,9 +9,9 @@ export default function LoginPage() {
   const [showPassword, setShowPassword] = React.useState(false);
 
   return (
-    <div className="z-[100] h-fit bg-dark flex flex-col md:flex-row overflow-hidden font-sans">
+    <div className="z-[100] h-fit bg-background flex flex-col md:flex-row overflow-hidden font-sans">
       <section className="relative w-full md:w-1/2 lg:w-[55%] h-64 md:h-screen overflow-hidden">
-        <div className="absolute inset-0 bg-dark/40 z-10" />
+        <div className="absolute inset-0 bg-background/40 z-10" />
         <img
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZzoCEbe2pMJJA0e5LuZhbWXhxImeiACddF7QLwEzYscNfHgjmS0HPipB3tpMnNdXybDqIKUee6VOOp_FfpcgEi3OQvS_uSreQJWwOLr6_Q5M0cCQIBRVWnIJsDBu3YGEjjQ_3RE2XuOO9IYP6wTZCPMiEOYPza8xg9DmygpNym1xbyrFhV8xxVpOxMuABZnNuk0NYTPyzOOfimwrxpu_kAJEI2mQ9F9YHzjlGrdSEV1r7avFi0hG9niACruhG-3NTyazNpQdh5xhf"
           alt="Featured Photography"
@@ -26,18 +26,18 @@ export default function LoginPage() {
             transition={{ duration: 0.8 }}
             className="flex flex-col gap-4"
           >
-            <span className="text-[10px] uppercase tracking-[0.4em] text-white/60 font-bold">Featured Work</span>
+            <span className="text-[10px] uppercase tracking-[0.4em] text-foreground/60 font-bold">Featured Work</span>
             <h2 className="text-heading-lg">The Silent Peak</h2>
-            <p className="text-white/80 italic font-serif text-lg">Curated selection by LankaLens Studio</p>
+            <p className="text-foreground/80 italic font-serif text-lg">Curated selection by LankaLens Studio</p>
           </motion.div>
         </div>
 
         <div className="absolute top-8 left-8 z-20 md:hidden">
-          <h1 className="text-2xl font-serif text-white tracking-[0.2em] font-bold">LankaLens</h1>
+          <h1 className="text-2xl font-serif text-foreground tracking-[0.2em] font-bold">LankaLens</h1>
         </div>
       </section>
 
-      <section className="w-full md:w-1/2 lg:w-[45%] bg-dark flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 relative">
+      <section className="w-full md:w-1/2 lg:w-[45%] bg-background flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 relative">
         <div className="absolute top-8 right-8 lg:right-12">
           <a
             href="/"
@@ -50,25 +50,25 @@ export default function LoginPage() {
 
         <div className="max-w-md w-full mx-auto space-y-7">
           <header className="space-y-2">
-            <h1 className="text-3xl md:text-3xl font-serif text-white leading-tight italic">
-              Welcome to the <span className="text-white not-italic">LankaLens</span> <br /> 
+            <h1 className="text-3xl md:text-3xl font-serif text-foreground leading-tight italic">
+              Welcome to the <span className="text-foreground not-italic">LankaLens</span> <br /> 
             </h1>
             <p className="text-muted-mid text-sm font-light leading-relaxed">
               Join a community of discerning collectors and professional creators.
             </p>
           </header>
 
-          <div className="flex gap-8 border-b border-white/5">
+          <div className="flex gap-8 border-b border-foreground/5">
             <button
               onClick={() => setIsLogin(true)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-white" : "text-muted-faint hover:text-muted-mid"}`}
+              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-foreground" : "text-muted-faint hover:text-muted-mid"}`}
             >
               Sign In
               {isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
             </button>
             <button
               onClick={() => setIsLogin(false)}
-              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-white" : "text-muted-faint hover:text-muted-mid"}`}
+              className={`pb-3 text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-foreground" : "text-muted-faint hover:text-muted-mid"}`}
             >
               Create Account
               {!isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-white" />}
@@ -90,7 +90,7 @@ export default function LoginPage() {
                     <div className="space-y-2 group">
                       <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">First Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                        className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                         id="name"
                         placeholder="John"
                         type="text"
@@ -99,7 +99,7 @@ export default function LoginPage() {
                     <div className="space-y-2 group">
                       <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="name">Last Name</label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                        className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                         id="name"
                         placeholder="Doe"
                         type="text"
@@ -111,7 +111,7 @@ export default function LoginPage() {
                 <div className="space-y-2 group">
                   <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
                   <input
-                    className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
+                    className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none"
                     id="email"
                     placeholder="name@domain.com"
                     type="email"
@@ -121,18 +121,18 @@ export default function LoginPage() {
                 <div className="space-y-2 group">
                   <div className="flex justify-between items-center">
                     <label className="text-[9px] text-muted-mid uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
-                    {isLogin && <button className="text-[9px] text-muted-mid uppercase tracking-widest hover:text-white transition-colors">Forgot?</button>}
+                    {isLogin && <button className="text-[9px] text-muted-mid uppercase tracking-widest hover:text-foreground transition-colors">Forgot?</button>}
                   </div>
                   <div className="relative">
                     <input
-                      className="w-full bg-transparent border-0 border-b border-white/10 py-3 px-0 text-sm md:text-md text-white placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none pr-8"
+                      className="w-full bg-transparent border-0 border-b border-foreground/10 py-3 px-0 text-sm md:text-md text-foreground placeholder:text-muted-faint focus:ring-0 focus:border-accent transition-all duration-300 outline-none pr-8"
                       id="password"
                       placeholder="••••••••"
                       type={showPassword ? "text" : "password"}
                     />
                     <button
                       onClick={() => setShowPassword(!showPassword)}
-                      className="absolute right-0 top-1/2 -translate-y-1/2 text-muted-faint hover:text-white transition-colors"
+                      className="absolute right-0 top-1/2 -translate-y-1/2 text-muted-faint hover:text-foreground transition-colors"
                       type="button"
                     >
                       {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
@@ -141,19 +141,19 @@ export default function LoginPage() {
                 </div>
               </div>
 
-              <button className="w-full py-5 bg-accent hover:bg-gold-dark text-dark text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
+              <button className="w-full py-5 bg-accent hover:bg-gold-dark text-background text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
                 {isLogin ? "Continue" : "Create Account"}
               </button>
             </motion.form>
           </AnimatePresence>
 
           {/* <div className="relative flex items-center justify-center py-4">
-            <div className="w-full border-t border-white/5" />
-            <span className="absolute px-6 bg-dark text-[9px] text-stone-600 uppercase tracking-[0.2em] font-bold">Or Authenticate via</span>
+            <div className="w-full border-t border-foreground/5" />
+            <span className="absolute px-6 bg-background text-[9px] text-stone-600 uppercase tracking-[0.2em] font-bold">Or Authenticate via</span>
           </div>
 
           <div className="grid grid-cols-2 gap-4">
-            <button className="flex items-center justify-center gap-3 py-4 border border-white/5 bg-transparent hover:bg-white/5 text-stone-400 hover:text-white transition-all duration-300 rounded-sm">
+            <button className="flex items-center justify-center gap-3 py-4 border border-foreground/5 bg-transparent hover:bg-foreground/5 text-stone-400 hover:text-foreground transition-all duration-300 rounded-sm">
               <svg className="w-4 h-4" viewBox="0 0 24 24">
                 <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="currentColor" />
                 <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="currentColor" />
@@ -162,13 +162,13 @@ export default function LoginPage() {
               </svg>
               <span className="text-[10px] uppercase tracking-widest font-bold">Google</span>
             </button>
-            <button className="flex items-center justify-center gap-3 py-4 border border-white/5 bg-transparent hover:bg-white/5 text-stone-400 hover:text-white transition-all duration-300 rounded-sm">
+            <button className="flex items-center justify-center gap-3 py-4 border border-foreground/5 bg-transparent hover:bg-foreground/5 text-stone-400 hover:text-foreground transition-all duration-300 rounded-sm">
               
               <span className="text-[10px] uppercase tracking-widest font-bold">GitHub</span>
             </button>
           </div>
 
-          <footer className="pt-8 border-t border-white/5">
+          <footer className="pt-8 border-t border-foreground/5">
             <p className="text-[9px] text-stone-600 uppercase tracking-[0.2em] leading-loose">
               By continuing, you agree to LankaLens&apos; <br />
               <a className="text-stone-400 hover:text-accent transition-colors" href="#">Terms of Service</a> &amp; <a className="text-stone-400 hover:text-accent transition-colors" href="#">Privacy Policy</a>.

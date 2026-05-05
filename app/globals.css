@@ -5,24 +5,50 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
 
-  --color-gold: #d4b98a;
-  --color-gold-dark: #c4a97a;
-  --color-dark: #1a1a1a;
+  /* Color Palette - Light Theme */
+  /* --color-background: #EEE4DA;
+  --color-foreground: #2A2522;
+
+  --color-surface: #E5D8CE;
+  --color-surface-high: #DCCEC1;
+
+  --color-accent: #C8A49F;
+  --color-accent-dark: #B68C87;
+
+  --color-muted: #8E7C77;
+  --color-muted-mid: #A89590;
+  --color-muted-deep: #70625D;
+  --color-muted-faint: #BBA9A4;
+
+  --color-border-subtle: rgba(42, 37, 34, 0.1); */
+
+
+  /* Color Palette - Dark Theme (Old) */
+  --color-background: #1a1a1a;
+  --color-foreground: #e5e5e5;
   --color-surface: #242424;
   --color-surface-high: #2e2e2e;
   --color-accent: #d4b98a;
+  --color-accent-dark: #c4a97a;
   --color-muted: #b5b5b5;
   --color-muted-mid: #9a9a9a;
   --color-muted-deep: #7a7a7a;
   --color-muted-faint: #5a5a5a;
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+
 }
 
 @layer base {
   body {
-    @apply bg-dark text-[#e5e5e5] font-sans antialiased selection:bg-accent selection:text-dark;
+    @apply bg-background text-foreground font-sans antialiased selection:bg-accent selection:text-foreground;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-serif;
   }
 }
@@ -40,7 +66,7 @@
 }
 
 .text-hero {
-  @apply text-3xl md:text-6xl font-serif text-white tracking-tight leading-[1.1];
+  @apply text-3xl md:text-6xl font-serif text-foreground tracking-tight leading-[1.1];
 }
 
 .text-hero-accent {
@@ -48,23 +74,23 @@
 }
 
 .text-heading-xl {
-  @apply text-3xl md:text-6xl font-serif text-white leading-tight;
+  @apply text-3xl md:text-6xl font-serif text-foreground leading-tight;
 }
 
 .text-heading-lg {
-  @apply text-3xl md:text-5xl font-serif text-white leading-tight;
+  @apply text-3xl md:text-5xl font-serif text-foreground leading-tight;
 }
 
 .text-heading-md {
-  @apply text-2xl italic font-serif text-white;
+  @apply text-2xl italic font-serif text-foreground;
 }
 
 .text-heading-sm {
-  @apply text-3xl md:text-4xl font-serif text-white;
+  @apply text-3xl md:text-4xl font-serif text-foreground;
 }
 
 .text-heading-caps {
-  @apply text-xl font-serif uppercase tracking-widest leading-none text-white;
+  @apply text-xl font-serif uppercase tracking-widest leading-none text-foreground;
 }
 
 .text-eyebrow {
@@ -88,19 +114,19 @@
 }
 
 .text-name {
-  @apply text-white text-lg font-serif uppercase tracking-wider;
+  @apply text-foreground text-lg font-serif uppercase tracking-wider;
 }
 
 .text-name-sm {
-  @apply text-white text-xl font-serif uppercase tracking-widest;
+  @apply text-foreground text-xl font-serif uppercase tracking-widest;
 }
 
 .text-quote {
-  @apply text-[#cccccc] font-serif text-lg italic leading-relaxed;
+  @apply text-muted-deep font-serif text-lg italic leading-relaxed;
 }
 
 .text-author {
-  @apply text-white text-[10px] uppercase tracking-[0.3em] font-medium;
+  @apply text-foreground text-[10px] uppercase tracking-[0.3em] font-medium;
 }
 
 .text-location {
@@ -120,15 +146,15 @@
 }
 
 .text-nav {
-  @apply text-[9px] uppercase tracking-[0.2em] font-medium text-muted hover:text-white transition-colors duration-300;
+  @apply text-[9px] uppercase tracking-[0.2em] font-medium text-muted hover:text-foreground transition-colors duration-300;
 }
 
 .text-link {
-  @apply text-[9px] uppercase tracking-widest text-muted hover:text-white;
+  @apply text-[9px] uppercase tracking-widest text-muted hover:text-foreground;
 }
 
 .text-logo {
-  @apply text-lg font-semibold tracking-[0.3em] text-white uppercase;
+  @apply text-lg font-semibold tracking-[0.3em] text-foreground uppercase;
 }
 
 .text-number {
@@ -136,12 +162,13 @@
 }
 
 .border-subtle {
-  border-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-border-subtle);
 }
 
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;

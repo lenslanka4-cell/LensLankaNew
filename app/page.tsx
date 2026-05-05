@@ -126,7 +126,7 @@ const HERO_SLIDES = [
 ];
 
 const Navbar = () => (
-  <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-dark/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-4 md:px-8">
+  <nav className="fixed top-0 left-0 right-0 z-50 h-20 bg-background/70 backdrop-blur-luxury border-b border-subtle flex items-center justify-between px-4 md:px-8">
     <div className="text-logo">
       Artisan Lens <span className="text-accent">.</span>
     </div>
@@ -144,13 +144,13 @@ const Navbar = () => (
     </div>
 
     <div className="flex items-center gap-4 md:gap-8">
-      <button className="text-muted hover:text-white transition-colors duration-300">
+      <button className="text-muted hover:text-foreground transition-colors duration-300">
         <ShoppingBag size={18} strokeWidth={1.5} />
       </button>
       <a href="/login" className="hidden sm:block text-link">
         Sign In
       </a>
-          <button className="bg-accent hover:bg-gold-dark text-dark px-6 py-2 text-label-caps transition-all duration-300">
+          <button className="bg-accent hover:bg-gold-dark text-background px-6 py-2 text-label-caps transition-all duration-300">
         Inquire
       </button>
     </div>
@@ -180,7 +180,7 @@ const Hero = () => {
             alt={HERO_SLIDES[current].title}
             className="w-full h-full object-cover scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-dark via-dark/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
         </motion.div>
       </AnimatePresence>
 
@@ -218,10 +218,10 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="flex flex-col sm:flex-row gap-4 sm:gap-6"
         >
-          <button className="bg-accent hover:bg-white text-dark px-10 py-5 text-label-caps tracking-[0.2em] transition-all duration-500">
+          <button className="bg-accent hover:bg-foreground text-background px-10 py-5 text-label-caps tracking-[0.2em] transition-all duration-500">
             {HERO_SLIDES[current].accent}
           </button>
-          <button className="border border-subtle hover:bg-white/5 text-white px-10 py-5 text-label-caps tracking-[0.2em] transition-all duration-500">
+          <button className="border border-subtle hover:bg-foreground/5 text-foreground px-10 py-5 text-label-caps tracking-[0.2em] transition-all duration-500">
             Curator&apos;s Notes
           </button>
         </motion.div>
@@ -229,13 +229,13 @@ const Hero = () => {
 
       <button
         onClick={prev}
-        className="absolute left-6 md:left-12 top-1/2 -translate-y-1/2 z-20 text-white/30 hover:text-white transition-colors"
+        className="absolute left-6 md:left-12 top-1/2 -translate-y-1/2 z-20 text-foreground/30 hover:text-foreground transition-colors"
       >
         <ChevronLeft size={48} strokeWidth={1} />
       </button>
       <button
         onClick={next}
-        className="absolute right-6 md:right-12 top-1/2 -translate-y-1/2 z-20 text-white/30 hover:text-white transition-colors"
+        className="absolute right-6 md:right-12 top-1/2 -translate-y-1/2 z-20 text-foreground/30 hover:text-foreground transition-colors"
       >
         <ChevronRight size={48} strokeWidth={1} />
       </button>
@@ -245,7 +245,7 @@ const Hero = () => {
           <button
             key={i}
             onClick={() => setCurrent(i)}
-            className={`w-2 h-2 rounded-full transition-all duration-300 ${i === current ? "bg-accent w-8" : "bg-white/20"}`}
+            className={`w-2 h-2 rounded-full transition-all duration-300 ${i === current ? "bg-accent w-8" : "bg-foreground/20"}`}
           />
         ))}
       </div>
@@ -316,7 +316,7 @@ const AboutSection = () => (
 );
 
 const Collections = () => (
-  <section className="min-h-screen flex items-center py-20 pt-16 bg-dark px-6 md:px-12">
+  <section className="min-h-screen flex items-center py-20 pt-16 bg-background px-6 md:px-12">
     <div className="max-w-6xl mx-auto w-full">
       <div className="flex justify-between items-end mb-8 border-b border-subtle pb-3">
         <div>
@@ -346,8 +346,8 @@ const Collections = () => (
                 alt={c.title}
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 brightness-100"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/10 to-transparent flex flex-col justify-end p-8">
-                <h3 className="text-heading-caps text-white mb-2">
+              <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent flex flex-col justify-end p-8">
+                <h3 className="text-heading-caps text-foreground mb-2">
                   {c.title}
                 </h3>
                 <p className="text-accent text-label-caps">
@@ -389,7 +389,7 @@ const Photographers = () => (
               alt={p.name}
               className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 brightness-100"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-dark/95 via-dark/40 to-transparent p-8 flex flex-col justify-between text-left">
+            <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/40 to-transparent p-8 flex flex-col justify-between text-left">
               <span className="text-number opacity-40 text-2xl">
                 {p.id}
               </span>
@@ -419,7 +419,7 @@ const Photographers = () => (
 );
 
 const Features = () => (
-  <section className="py-20 bg-dark px-6 md:px-12 overflow-hidden">
+  <section className="py-20 bg-background px-6 md:px-12 overflow-hidden">
     <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-16 lg:gap-32">
       <div className="w-full lg:w-1/2 relative order-2 lg:order-1">
         <div className="absolute -top-12 -left-12 w-48 h-48 border border-accent/10 -z-10" />
@@ -432,7 +432,7 @@ const Features = () => (
             />
           </div>
           <div className="absolute -bottom-6 -right-6 bg-accent p-8 shadow-2xl">
-            <p className="text-dark font-serif text-xl uppercase leading-tight font-medium italic">
+            <p className="text-background font-serif text-xl uppercase leading-tight font-medium italic">
               Authenticity
               <br />
               Guaranteed
@@ -497,7 +497,7 @@ const Features = () => (
             >
               <div className="pt-1">{item.icon}</div>
               <div>
-                <h5 className="text-white font-serif text-lg uppercase mb-2 tracking-wide">
+                <h5 className="text-foreground font-serif text-lg uppercase mb-2 tracking-wide">
                   {item.title}
                 </h5>
                 <p className="text-body-dark">
@@ -536,7 +536,7 @@ const Testimonials = () => (
             viewport={{ once: true }}
             className="min-w-full md:min-w-[calc(50%-16px)] lg:min-w-[calc(33.333%-22px)] snap-center"
           >
-            <div className="bg-surface-high p-12 h-full flex flex-col text-left border border-subtle relative group hover:bg-dark transition-colors duration-500">
+            <div className="bg-surface-high p-12 h-full flex flex-col text-left border border-subtle relative group hover:bg-background transition-colors duration-500">
               <span className="text-accent/10 text-6xl font-serif absolute -top-4 left-6 pointer-events-none group-hover:text-accent/20 transition-colors">
                 &ldquo;
               </span>
@@ -563,7 +563,7 @@ const Testimonials = () => (
 );
 
 const CTA = () => (
-  <section className="py-20 bg-dark px-6 md:px-12 text-center border-t border-subtle relative overflow-hidden">
+  <section className="py-20 bg-background px-6 md:px-12 text-center border-t border-subtle relative overflow-hidden">
     <div className="absolute inset-0 bg-accent/[0.02] mix-blend-overlay pointer-events-none" />
     <div className="max-w-3xl mx-auto space-y-12 relative z-10">
       <div className="inline-block px-4 py-1 border border-accent/20 rounded-full text-badge mb-4">
@@ -578,10 +578,10 @@ const CTA = () => (
         are at your disposal.
       </p>
       <div className="flex flex-col sm:flex-row gap-6 justify-center pt-8">
-        <button className="bg-accent hover:bg-white text-dark px-14 py-6 text-label-caps tracking-[0.3em] transition-all duration-700 font-semibold shadow-xl">
+        <button className="bg-accent hover:bg-foreground text-background px-14 py-6 text-label-caps tracking-[0.3em] transition-all duration-700 font-semibold shadow-xl">
           Get in Touch
         </button>
-        <button className="border border-subtle hover:bg-white/5 text-white px-14 py-6 text-label-caps tracking-[0.3em] transition-all duration-700 flex items-center justify-center gap-3">
+        <button className="border border-subtle hover:bg-foreground/5 text-foreground px-14 py-6 text-label-caps tracking-[0.3em] transition-all duration-700 flex items-center justify-center gap-3">
           <MapPin size={16} strokeWidth={1.5} />
           View Locations
         </button>
@@ -591,7 +591,7 @@ const CTA = () => (
 );
 
 const Footer = () => (
-  <footer className="bg-dark pt-24 pb-12 px-6 md:px-12 border-t border-subtle text-center">
+  <footer className="bg-background pt-24 pb-12 px-6 md:px-12 border-t border-subtle text-center">
     <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12 mb-20 px-4 md:px-12">
       <div className="text-logo">
         Artisan Lens <span className="text-accent">.</span>
