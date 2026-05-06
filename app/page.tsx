@@ -1,17 +1,19 @@
 "use client";
 
 import React from "react";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import { motion } from "motion/react";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import VendorCard, { type VendorCardData } from "@/components/ui/VendorCard";
 
 const Hero = () => (
   <section className="relative h-[90vh] flex items-center overflow-hidden">
     <div className="absolute inset-0 z-0">
       <div className="absolute inset-0 bg-black/30 z-10"></div>
       <img
-        className="w-full h-full object-cover"
+        className="absolute w-full h-full bottom-0 left-1/2 -translate-x-1/2 object-cover"
         alt="Hero Background"
-        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyJGSA538Uw1hnOjHraKbaaU5iaLlcP15eiPDrzV-FpDuMkLW0JQsfosHS8q8v7Ts-yHVUHl8kdtCRc25fptBaamUP-dRglebwv5VjNpHviCH3CQA4kJ55EKpB5P-rN1SlIaDK0AXq_dbndY_-RwGoBw3a7xTMpvjgIgLXgG9m4QBVqq7SXUwEXLEYLAVBoEdFYuHh_OyZTdZZCGyXruU7cSSRJ7W5nIvtGt3KbXQIpuJyEwJDK27ihuN4i4Q-3o_PKEMhWGxyQxU2"
+        src="/hero.png"
       />
     </div>
     <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white">
@@ -94,70 +96,58 @@ const Categories = () => (
   </section>
 );
 
+const rankingsData: VendorCardData[] = [
+  {
+    name: "Aura Studios",
+    rating: "4.9",
+    reviews: "124",
+    location: "Colombo",
+    price: "LKR 75,000+",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBhUxRz9iLa9x2hwo6ltDZfaU6hZ_muXrJngL6_rXPAX6KXrko5QpVB-LKQzVrB0pmMaCUYSVkxTj_v0NPawjQHzxkzNzgf-4AILbdhwudX6C4cfsO3MJJAQQSiwr1yRDUfXKRpfP1hVQ2UiBC4VXuvqDm9IKmzzFYT2Tjsz0tNf0eB-U0QIcVBw_YyFRixSULgXOGECcAJL4sJ_pdBH9VSqH6ABIf7khhtIthb5Z31tdjGYyrQ1l0iwuBf2beCTzbxOznhtWubKu-C",
+    profileHref: "/vendors/1",
+  },
+  {
+    name: "Luminary Collective",
+    rating: "4.8",
+    reviews: "98",
+    location: "Kandy",
+    price: "LKR 60,000+",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDQJ6edFY1-jHDNJ_6k4cLTlcCBoUOwJ8sRPRWlJe2hue-wJkZsL3qQR9-mPnjXahv4xfjP5jSCiqUNHE3aGci7Jkdx6SmeouB02tp4JQEwhoHVk8GsFQYUydjKXfYJuK2lS3dRBa5t19hM1vsj7c0-yYEuLsZ5WR35SdMW4tc_nPII8u7UsDejHM6xaQKVUx580DENutrukKsVvlwNMmGRpZlWwkxPVqZXlePbrgZgcyd2a5VdsCjiHvDJTLev7BSvkKF6DHQ69Seo",
+    profileHref: "/vendors/2",
+  },
+  {
+    name: "Everglow Imagery",
+    rating: "4.8",
+    reviews: "76",
+    location: "Galle",
+    price: "LKR 100,000+",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK",
+    profileHref: "/vendors/3",
+  },
+  {
+    name: "Everglow Imagery",
+    rating: "4.8",
+    reviews: "76",
+    location: "Galle",
+    price: "LKR 100,000+",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK",
+    profileHref: "/vendors/4",
+  },
+];
+
 const Rankings = () => (
-  <section className="py-section-gap bg-surface">
+  <section className="py-section-gap bg-surface-container-low">
     <div className="max-w-container-max mx-auto px-gutter">
       <div className="flex justify-between items-end mb-12">
         <div>
           <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Studios</h2>
           <p className="font-body-md text-body-md text-on-surface-variant">The most coveted photographers of 2024.</p>
         </div>
-        <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">View All Rankings</a>
+        <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="/vendors">View All Rankings</a>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        {[
-          {
-            name: "Aura Studios",
-            rating: "4.9",
-            reviews: "124",
-            location: "Colombo",
-            price: "LKR 75,000+",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBhUxRz9iLa9x2hwo6ltDZfaU6hZ_muXrJngL6_rXPAX6KXrko5QpVB-LKQzVrB0pmMaCUYSVkxTj_v0NPawjQHzxkzNzgf-4AILbdhwudX6C4cfsO3MJJAQQSiwr1yRDUfXKRpfP1hVQ2UiBC4VXuvqDm9IKmzzFYT2Tjsz0tNf0eB-U0QIcVBw_YyFRixSULgXOGECcAJL4sJ_pdBH9VSqH6ABIf7khhtIthb5Z31tdjGYyrQ1l0iwuBf2beCTzbxOznhtWubKu-C"
-          },
-          {
-            name: "Luminary Collective",
-            rating: "4.8",
-            reviews: "98",
-            location: "Kandy",
-            price: "LKR 60,000+",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDQJ6edFY1-jHDNJ_6k4cLTlcCBoUOwJ8sRPRWlJe2hue-wJkZsL3qQR9-mPnjXahv4xfjP5jSCiqUNHE3aGci7Jkdx6SmeouB02tp4JQEwhoHVk8GsFQYUydjKXfYJuK2lS3dRBa5t19hM1vsj7c0-yYEuLsZ5WR35SdMW4tc_nPII8u7UsDejHM6xaQKVUx580DENutrukKsVvlwNMmGRpZlWwkxPVqZXlePbrgZgcyd2a5VdsCjiHvDJTLev7BSvkKF6DHQ69Seo"
-          },
-          {
-            name: "Everglow Imagery",
-            rating: "4.8",
-            reviews: "76",
-            location: "Galle",
-            price: "LKR 100,000+",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK"
-          }
-        ].map((studio, i) => (
-          <div key={i} className="bg-white rounded-xl soft-shadow overflow-hidden flex flex-col">
-            <div className="relative aspect-[4/3]">
-              <img className="w-full h-full object-cover" alt={studio.name} src={studio.src} />
-              <div className="absolute bottom-0 left-4 translate-y-1/2 w-16 h-16 rounded-full border-4 border-white overflow-hidden bg-white">
-                <img alt="Logo" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
-              </div>
-              <button className="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center soft-shadow text-on-surface-variant hover:text-primary transition-colors">
-                <span className="material-symbols-outlined text-lg">favorite</span>
-              </button>
-            </div>
-            <div className="px-4 pt-10 pb-6 flex flex-col flex-grow text-center">
-              <h4 className="font-headline-md text-headline-md mb-2">{studio.name}</h4>
-              <div className="flex items-center justify-center gap-1 mb-2">
-                <span className="material-symbols-outlined text-sm text-yellow-500" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                <span className="font-bold">{studio.rating}</span>
-                <span className="text-on-surface-variant text-sm">({studio.reviews})</span>
-              </div>
-              <div className="flex items-center justify-center gap-1 mb-4 text-on-surface-variant">
-                <span className="material-symbols-outlined text-sm">location_on</span>
-                <span className="text-sm font-medium">{studio.location}</span>
-              </div>
-              <p className="font-bold text-primary mb-6">{studio.price}</p>
-              <button className="w-full bg-tertiary-container text-on-tertiary-container py-3 rounded-lg font-label-sm text-label-sm hover:opacity-90 transition-opacity mt-auto">
-                View Profile
-              </button>
-            </div>
-          </div>
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        {rankingsData.map((vendor, i) => (
+          <VendorCard key={i} vendor={vendor} />
         ))}
       </div>
     </div>
@@ -187,56 +177,111 @@ const HowItWorks = () => (
   </section>
 );
 
-const Testimonials = () => (
-  <section className="py-section-gap bg-surface-container-high">
-    <div className="max-w-container-max mx-auto px-gutter">
-      <div className="flex flex-col md:flex-row gap-16 items-center">
-        <div className="w-full md:w-1/3">
-          <h2 className="font-headline-lg text-headline-lg mb-6">Voices of Romance</h2>
-          <p className="font-body-lg text-body-lg text-on-surface-variant">Read stories from couples who found their perfect match through Ceylon Wedding.</p>
-          <div className="flex gap-4 mt-8">
-            <button className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
-              <span className="material-symbols-outlined">chevron_left</span>
-            </button>
-            <button className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
-              <span className="material-symbols-outlined">chevron_right</span>
-            </button>
-          </div>
-        </div>
-        <div className="w-full md:w-2/3 grid md:grid-cols-2 gap-8">
-          {[
-            {
-              quote: "\"Finding Aura Studios through this platform was a dream. The process was so seamless, and our photos are truly works of art.\"",
-              name: "Sarah & James",
-              date: "June 2023",
-              src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDt6QJWfr4M-YmWGgu0T0Q28_srwnezWDDRhKpDIeH2JEnXlE_DS1W7m49Cd-lT3uyJaF4QwSFVMiVVNL5AuKmemTRgw5RuTq__cgQQ11iXT4pQIrvD0ma-7x04GgCxnilaiiHR8igO8VZJsbp6vh1J00cK8-qMLxwNF0VkvIFuAQ-_cjavfL6meW9Txm-tycY6BQYA2fKEwJUUiTqru1IkBI6_PRmCxwrZPIUGVIM8yFOvMw0SuRWGhB-Uj7ePsThfE4LiJRg_ntNu"
-            },
-            {
-              quote: "\"We wanted something modern yet timeless. The curated categories helped us find Luminary Collective, and we couldn't be happier.\"",
-              name: "Michael & Elena",
-              date: "August 2023",
-              src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-nU8YBZsEAIaQ3Z7K7jmiTbwVaRWOfSHxueyybVkBxP3q1HTNsbvji9ineTqbLnzNPDX0DGaVousm9mgSKluVXI5K_qzTuh-5FndLBC0dAzdb4NnQyj7vPQIrm_IqkWRvlOGbTlux8ZAQuVMSWAv4E2dAo6k1HczJ2ZOdkIbwWeA0SQs3GekWh1jE_pF3dOGCYI524Apjk-wxMcaaMGsjsJ_0p0dbet_BZ_cxARKYI2Pkqj7ka2XRTX5XCrOhLHXHEGUt3n_Wk63"
-            }
-          ].map((test, i) => (
-            <div key={i} className="bg-surface p-10 rounded-xl soft-shadow border border-surface-variant">
-              <div className="text-primary-container mb-6">
-                <span className="material-symbols-outlined text-4xl">format_quote</span>
-              </div>
-              <p className="font-body-lg text-body-lg italic mb-8">{test.quote}</p>
-              <div className="flex items-center gap-4">
-                <img className="w-12 h-12 rounded-full object-cover" alt={test.name} src={test.src} />
-                <div>
-                  <h5 className="font-label-sm text-label-sm">{test.name}</h5>
-                  <p className="text-xs text-on-surface-variant">{test.date}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
+const testimonials = [
+  {
+    quote: "\"Finding Aura Studios through this platform was a dream. The process was so seamless, and our photos are truly works of art.\"",
+    name: "Sarah & James",
+    date: "June 2023",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDt6QJWfr4M-YmWGgu0T0Q28_srwnezWDDRhKpDIeH2JEnXlE_DS1W7m49Cd-lT3uyJaF4QwSFVMiVVNL5AuKmemTRgw5RuTq__cgQQ11iXT4pQIrvD0ma-7x04GgCxnilaiiHR8igO8VZJsbp6vh1J00cK8-qMLxwNF0VkvIFuAQ-_cjavfL6meW9Txm-tycY6BQYA2fKEwJUUiTqru1IkBI6_PRmCxwrZPIUGVIM8yFOvMw0SuRWGhB-Uj7ePsThfE4LiJRg_ntNu"
+  },
+  {
+    quote: "\"We wanted something modern yet timeless. The curated categories helped us find Luminary Collective, and we couldn't be happier.\"",
+    name: "Michael & Elena",
+    date: "August 2023",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-nU8YBZsEAIaQ3Z7K7jmiTbwVaRWOfSHxueyybVkBxP3q1HTNsbvji9ineTqbLnzNPDX0DGaVousm9mgSKluVXI5K_qzTuh-5FndLBC0dAzdb4NnQyj7vPQIrm_IqkWRvlOGbTlux8ZAQuVMSWAv4E2dAo6k1HczJ2ZOdkIbwWeA0SQs3GekWh1jE_pF3dOGCYI524Apjk-wxMcaaMGsjsJ_0p0dbet_BZ_cxARKYI2Pkqj7ka2XRTX5XCrOhLHXHEGUt3n_Wk63"
+  },
+  {
+    quote: "\"Every moment was captured beautifully. The attention to detail and artistic vision exceeded our wildest expectations.\"",
+    name: "David & Priya",
+    date: "November 2023",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDt6QJWfr4M-YmWGgu0T0Q28_srwnezWDDRhKpDIeH2JEnXlE_DS1W7m49Cd-lT3uyJaF4QwSFVMiVVNL5AuKmemTRgw5RuTq__cgQQ11iXT4pQIrvD0ma-7x04GgCxnilaiiHR8igO8VZJsbp6vh1J00cK8-qMLxwNF0VkvIFuAQ-_cjavfL6meW9Txm-tycY6BQYA2fKEwJUUiTqru1IkBI6_PRmCxwrZPIUGVIM8yFOvMw0SuRWGhB-Uj7ePsThfE4LiJRg_ntNu"
+  },
+  {
+    quote: "\"The entire experience was magical from start to finish. Our gallery tells the story of our day perfectly.\"",
+    name: "Rachel & Thomas",
+    date: "February 2024",
+    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-nU8YBZsEAIaQ3Z7K7jmiTbwVaRWOfSHxueyybVkBxP3q1HTNsbvji9ineTqbLnzNPDX0DGaVousm9mgSKluVXI5K_qzTuh-5FndLBC0dAzdb4NnQyj7vPQIrm_IqkWRvlOGbTlux8ZAQuVMSWAv4E2dAo6k1HczJ2ZOdkIbwWeA0SQs3GekWh1jE_pF3dOGCYI524Apjk-wxMcaaMGsjsJ_0p0dbet_BZ_cxARKYI2Pkqj7ka2XRTX5XCrOhLHXHEGUt3n_Wk63"
+  }
+];
+
+const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonials[0] }) => (
+  <div className="bg-surface p-6 md:p-8 rounded-xl soft-shadow border border-surface-variant flex flex-col justify-between h-full">
+    <div>
+      <div className="text-primary-container mb-4">
+        <span className="material-symbols-outlined text-3xl">format_quote</span>
+      </div>
+      <p className="font-body-lg text-body-lg italic mb-6 leading-relaxed">{testimonial.quote}</p>
+    </div>
+    <div className="flex items-center gap-3 mt-auto pt-4 border-t border-outline-variant/30">
+      <img className="w-10 h-10 rounded-full object-cover" alt={testimonial.name} src={testimonial.src} />
+      <div>
+        <h5 className="font-label-sm text-label-sm">{testimonial.name}</h5>
+        <p className="text-xs text-on-surface-variant">{testimonial.date}</p>
       </div>
     </div>
-  </section>
+  </div>
 );
+
+const Testimonials = () => {
+  const [currentIndex, setCurrentIndex] = React.useState(0);
+  const totalSlides = testimonials.length;
+
+  const handleNext = () => {
+    setCurrentIndex((prev) => (prev + 1 >= totalSlides - 1 ? 0 : prev + 1));
+  };
+
+  const handlePrev = () => {
+    setCurrentIndex((prev) => (prev - 1 < 0 ? totalSlides - 2 : prev - 1));
+  };
+
+  return (
+    <section className="py-section-gap bg-surface-container-high">
+      <div className="max-w-container-max mx-auto px-gutter">
+        <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center">
+          <div className="w-full md:w-1/3">
+            <h2 className="font-headline-lg text-headline-lg mb-6">Voices of Romance</h2>
+            <p className="font-body-lg text-body-lg text-on-surface-variant">Read stories from couples who found their perfect match through Ceylon Wedding.</p>
+            <div className="flex gap-4 mt-8">
+              <button onClick={handlePrev} className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                <span className="material-symbols-outlined">chevron_left</span>
+              </button>
+              <button onClick={handleNext} className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
+                <span className="material-symbols-outlined">chevron_right</span>
+              </button>
+            </div>
+            <div className="flex gap-2 mt-8">
+              {Array.from({ length: totalSlides - 1 }).map((_, i) => (
+                <button
+                  key={i}
+                  onClick={() => setCurrentIndex(i)}
+                  className={`h-1.5 rounded-full transition-all duration-500 ${i === currentIndex ? "w-8 bg-primary" : "w-4 bg-outline-variant"}`}
+                />
+              ))}
+            </div>
+          </div>
+          <div className="w-full md:w-2/3 overflow-hidden">
+            <div className="relative">
+              <div
+                className="flex gap-6 transition-transform duration-500 ease-out"
+                style={{ transform: `translateX(-${currentIndex * 50}%)` }}
+              >
+                {testimonials.map((testimonial, idx) => (
+                  <div
+                    key={idx}
+                    className="flex-shrink-0"
+                    style={{ width: "calc(50% - 12px)" }}
+                  >
+                    <TestimonialCard testimonial={testimonial} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
 
 const Contact = () => (
   <section className="py-section-gap">
@@ -277,8 +322,6 @@ const Contact = () => (
     </div>
   </section>
 );
-
-
 
 export default function Home() {
   return (

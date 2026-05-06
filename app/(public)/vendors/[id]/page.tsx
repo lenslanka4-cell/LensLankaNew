@@ -2,9 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import BookingModal from "@/components/BookingModal";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import BookingModal from "@/components/ui/BookingModal";
 
 export default function PhotographerProfilePage() {
   const [isBookingOpen, setIsBookingOpen] = React.useState(false);
@@ -55,7 +55,7 @@ export default function PhotographerProfilePage() {
           </div>
           
           <div className="lg:col-span-5 order-1 lg:order-2">
-            <div className="aspect-[4/5] relative rounded-xl overflow-hidden soft-shadow">
+            <div className="aspect-[4/4] relative rounded-xl overflow-hidden soft-shadow">
               <img alt="Aura Studios lead photographer" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
             </div>
           </div>
@@ -290,45 +290,72 @@ export default function PhotographerProfilePage() {
           {/* Reviews */}
           <div className="lg:col-span-7">
             <div className="flex items-center justify-between mb-8">
-              <h3 className="font-headline-md">Reviews from Couples</h3>
+              <div>
+                <h3 className="font-headline-md">Reviews from Couples</h3>
+                <p className="text-on-surface-variant text-sm mt-1">124 reviews • 4.9 average rating</p>
+              </div>
               <button className="text-primary font-bold">Write a Review</button>
             </div>
-            <div className="space-y-8">
-              <div className="border-b border-surface-container-highest pb-8">
-                <div className="flex justify-between items-start mb-4">
-                  <div>
-                    <h4 className="font-bold text-lg">Dilshan &amp; Mihiri</h4>
-                    <p className="text-on-surface-variant text-sm italic">February 2024 • Mount Lavinia Hotel</p>
+            
+            <div className="flex items-start gap-8">
+              
+              {/* Scrollable Reviews */}
+              <div className="flex-1 overflow-y-auto max-h-[420px] pr-2 space-y-6 scrollbar-thin" style={{ scrollbarWidth: "thin", scrollbarColor: "var(--color-primary) transparent" }}>
+                {[
+                  {
+                    name: "Dilshan & Mihiri",
+                    date: "February 2024",
+                    venue: "Mount Lavinia Hotel",
+                    rating: 5,
+                    text: "Aura Studios didn't just take photos; they captured the soul of our wedding. The team was so discreet yet managed to get every intimate detail. Looking through our album feels like reliving the day all over again."
+                  },
+                  {
+                    name: "James & Sarah",
+                    date: "December 2023",
+                    venue: "Amanwella Resort",
+                    rating: 5,
+                    text: "The pre-wedding shoot in the tea estates was breathtaking. They have such an eye for lighting and landscape. Highly recommend for any couple looking for something more than just traditional wedding shots."
+                  },
+                  {
+                    name: "Amali & Nuwan",
+                    date: "October 2023",
+                    venue: "Shangri-La Hambantota",
+                    rating: 5,
+                    text: "From the first consultation to receiving our final gallery, every step was seamless. They understood exactly what we wanted and delivered beyond our expectations. True artists!"
+                  },
+                  {
+                    name: "Rachel & Thomas",
+                    date: "August 2023",
+                    venue: "Galle Face Hotel",
+                    rating: 4,
+                    text: "Wonderful experience working with this team. The candids were absolutely stunning and captured emotions we didn't even know they saw. Only minor feedback was delivery took slightly longer than expected."
+                  },
+                  {
+                    name: "Chamari & Kasun",
+                    date: "June 2023",
+                    venue: "Cinnamon Grand Colombo",
+                    rating: 5,
+                    text: "We were blown away by the creativity and professionalism. The highlight video had our entire family in tears. Worth every penny and more!"
+                  }
+                ].map((review, idx) => (
+                  <div key={idx} className="bg-surface p-6 rounded-xl border border-surface-container-highest hover:border-primary/20 transition-colors">
+                    <div className="flex justify-between items-start mb-3">
+                      <div>
+                        <h4 className="font-bold text-body-lg">{review.name}</h4>
+                        <p className="text-on-surface-variant text-sm italic">{review.date} • {review.venue}</p>
+                      </div>
+                      <div className="flex text-primary gap-0.5">
+                        {[...Array(review.rating)].map((_, i) => (
+                          <span key={i} className="material-symbols-outlined text-base" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
+                        ))}
+                        {review.rating < 5 && [...Array(5 - review.rating)].map((_, i) => (
+                          <span key={`empty-${i}`} className="material-symbols-outlined text-base">star</span>
+                        ))}
+                      </div>
+                    </div>
+                    <p className="text-on-surface-variant leading-relaxed">{review.text}</p>
                   </div>
-                  <div className="flex text-primary">
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                  </div>
-                </div>
-                <p className="italic text-on-surface-variant leading-relaxed">
-                  &quot;Aura Studios didn&apos;t just take photos; they captured the soul of our wedding. The team was so discreet yet managed to get every intimate detail. Looking through our album feels like reliving the day all over again. Truly world-class professionals!&quot;
-                </p>
-              </div>
-              <div className="border-b border-surface-container-highest pb-8">
-                <div className="flex justify-between items-start mb-4">
-                  <div>
-                    <h4 className="font-bold text-lg">James &amp; Sarah</h4>
-                    <p className="text-on-surface-variant text-sm italic">December 2023 • Amanwella Resort</p>
-                  </div>
-                  <div className="flex text-primary">
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                    <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>star</span>
-                  </div>
-                </div>
-                <p className="italic text-on-surface-variant leading-relaxed">
-                  &quot;The pre-wedding shoot in the tea estates was breathtaking. They have such an eye for lighting and landscape. Highly recommend for any couple looking for something more than just traditional wedding shots.&quot;
-                </p>
+                ))}
               </div>
             </div>
           </div>

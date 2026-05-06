@@ -11,9 +11,8 @@ export default function Header() {
 
         <nav className="hidden md:flex items-center gap-8 font-label-sm text-label-sm tracking-widest">
           <Link href="/" className="text-primary border-b-2 border-primary pb-1 uppercase">Home</Link>
-          <Link href="/vendors_sorting" className="text-on-surface-variant hover:text-primary transition-colors uppercase">Vendors</Link>
-          <Link href="/photographer" className="text-on-surface-variant hover:text-primary transition-colors uppercase">Pricing</Link>
-          <Link href="/#contact" className="text-on-surface-variant hover:text-primary transition-colors uppercase">Contact</Link>
+          <Link href="/vendors" className="text-on-surface-variant hover:text-primary transition-colors uppercase">Vendors</Link>
+          <Link href="/contact" className="text-on-surface-variant hover:text-primary transition-colors uppercase">Contact</Link>
         </nav>
 
         <div className="flex items-center gap-6">
@@ -21,7 +20,10 @@ export default function Header() {
             <div className="text-right hidden sm:block">
               <div className="font-body-md font-medium text-on-surface leading-tight">Studio Serendib</div>
               <Link href="/login" className="text-[10px] font-bold text-primary tracking-widest uppercase hover:underline">
-                View Profile
+                login | 
+              </Link>
+              <Link href="/dashboard" className="text-[10px] font-bold text-primary tracking-widest uppercase hover:underline">
+                User Profile
               </Link>
             </div>
             <div className="w-10 h-10 rounded-md overflow-hidden bg-surface-container border border-outline-variant">
