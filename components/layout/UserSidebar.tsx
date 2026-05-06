@@ -5,15 +5,14 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const navItems = [
-  { href: "/dashboard", label: "Dashboard", icon: "dashboard" },
+  { href: "/profile", label: "Profile", icon: "person" },
+  // { href: "/dashboard", label: "Dashboard", icon: "dashboard" },
   { href: "/bookings", label: "Bookings", icon: "event_available" },
   { href: "/messages", label: "Messages", icon: "mail" },
   { href: "/favourites", label: "My Favourites", icon: "favorite" },
 ];
 
-const bottomItems = [
-  { href: "/profile", label: "Settings", icon: "settings" },
-];
+
 
 export default function UserSidebar() {
   const pathname = usePathname();
@@ -71,32 +70,6 @@ export default function UserSidebar() {
               </Link>
             </div>
           </div>
-
-          {bottomItems.map((item) => {
-            const isActive = pathname === item.href;
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`flex items-center gap-4 px-4 py-3 rounded-full transition-all ${
-                  isActive
-                    ? "bg-primary-container text-on-primary-container"
-                    : "text-on-surface-variant hover:bg-surface-variant"
-                }`}
-              >
-                <span className="material-symbols-outlined">{item.icon}</span>
-                <span className="font-body-md">{item.label}</span>
-              </Link>
-            );
-          })}
-
-          <Link
-            href="#"
-            className="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full"
-          >
-            <span className="material-symbols-outlined">help</span>
-            <span className="font-body-md">Support</span>
-          </Link>
         </div>
       </aside>
 

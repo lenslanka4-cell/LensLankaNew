@@ -8,15 +8,16 @@ import Link from "next/link";
 export default function LoginPage() {
   const [isLogin, setIsLogin] = React.useState(true);
   const [showPassword, setShowPassword] = React.useState(false);
+  const [role, setRole] = React.useState<"user" | "photographer">("user");
 
   return (
-    <div className="z-[100] h-fit bg-background flex flex-col md:flex-row overflow-hidden font-sans">
-      <section className="relative w-full md:w-1/2 lg:w-[55%] h-64 md:h-screen overflow-hidden">
+    <div className="h-screen bg-background flex flex-row overflow-hidden font-sans">
+      <section className="hidden md:block relative md:w-1/2 lg:w-[55%] h-screen overflow-hidden">
         <div className="absolute inset-0 bg-background/40 z-10" />
         <img
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZzoCEbe2pMJJA0e5LuZhbWXhxImeiACddF7QLwEzYscNfHgjmS0HPipB3tpMnNdXybDqIKUee6VOOp_FfpcgEi3OQvS_uSreQJWwOLr6_Q5M0cCQIBRVWnIJsDBu3YGEjjQ_3RE2XuOO9IYP6wTZCPMiEOYPza8xg9DmygpNym1xbyrFhV8xxVpOxMuABZnNuk0NYTPyzOOfimwrxpu_kAJEI2mQ9F9YHzjlGrdSEV1r7avFi0hG9niACruhG-3NTyazNpQdh5xhf"
+          src="/login.png"
           alt="Featured Photography"
-          className="absolute inset-0 w-full h-full object-cover grayscale brightness-75"
+          className="absolute inset-0 w-full h-full object-cover   brightness-100"
           referrerPolicy="no-referrer"
         />
 
@@ -25,11 +26,13 @@ export default function LoginPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="flex flex-col gap-4"
+            className="flex flex-col gap-2"
           >
             <span className="text-[10px] uppercase tracking-[0.4em] text-white/60 font-bold">Featured Work</span>
-            <h2 className="font-headline-xl text-white">The Silent Peak</h2>
-            <p className="text-white/80 italic font-headline-md text-lg">Curated selection by LankaLens Studio</p>
+            <h2 className="font-headline-xl text-[35px] text-white">Welcome to the LankaLens</h2>
+            <p className="text-white/80 italic font-headline-md text-lg">
+              Join a community of discerning collectors and professional creators.
+            </p>
           </motion.div>
         </div>
 
@@ -38,8 +41,8 @@ export default function LoginPage() {
         </div>
       </section>
 
-      <section className="w-full md:w-1/2 lg:w-[45%] bg-background flex flex-col justify-center px-8 md:px-16 lg:px-24 py-16 relative">
-        <div className="absolute top-8 right-8 lg:right-12">
+      <section className="w-full md:w-1/2 lg:w-[45%] h-screen overflow-y-auto bg-background flex flex-col justify-center px-8 md:px-16 lg:px-24 py-12 md:py-16 relative">
+        <div className="absolute top-4 right-4 md:top-8 md:right-8 lg:right-12">
           <Link
             href="/"
             className="flex items-center gap-2 text-secondary hover:text-primary transition-colors group"
@@ -49,27 +52,30 @@ export default function LoginPage() {
           </Link>
         </div>
 
-        <div className="max-w-md w-full mx-auto space-y-7">
-          <header className="space-y-2">
-            <h1 className="text-3xl md:text-3xl font-headline-lg text-on-surface leading-tight italic">
-              Welcome to the <span className="text-on-surface not-italic">LankaLens</span> <br /> 
+        <div className="max-w-md w-full mx-auto space-y-5">
+          <header className="space-y-1">
+            <h1 className="text-2xl md:text-1xl font-headline-lg text-on-surface leading-tight italic">
+              Let's Get Started <br /> 
             </h1>
+            {/* <h1 className="text-3xl md:text-3xl font-headline-lg text-on-surface leading-tight italic">
+              Let's Get Started <span className="text-on-surface not-italic">LankaLens</span> <br /> 
+            </h1> 
             <p className="font-body-md text-secondary text-sm leading-relaxed">
               Join a community of discerning collectors and professional creators.
-            </p>
+            </p> */}
           </header>
 
-          <div className="flex gap-8 border-b border-outline-variant">
+          <div className="flex gap-6 border-b border-outline-variant">
             <button
               onClick={() => setIsLogin(true)}
-              className={`pb-3 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
+              className={`pb-2.5 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
             >
               Sign In
               {isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary" />}
             </button>
             <button
               onClick={() => setIsLogin(false)}
-              className={`pb-3 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
+              className={`pb-2.5 font-label-sm text-[11px] uppercase tracking-[0.2em] font-bold transition-all duration-300 relative ${!isLogin ? "text-on-surface" : "text-outline hover:text-secondary"}`}
             >
               Create Account
               {!isLogin && <motion.div layoutId="tab-underline" className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary" />}
@@ -82,51 +88,81 @@ export default function LoginPage() {
               initial={{ opacity: 0, x: 10 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -10 }}
-              className="space-y-8"
+              className="space-y-5"
               onSubmit={(e) => e.preventDefault()}
             >
-              <div className="space-y-8">
+              <div className="space-y-3">
                 {!isLogin && (
-                  <div className="flex space-x-4 group">
-                    <div className="space-y-2 group">
-                      <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="firstName">First Name</label>
+                  <div className="space-y-2">
+                    {/* <label className="font-label-sm text-[13px] text-secondary uppercase tracking-[0.2em] font-bold block">Register as a ...</label> */}
+                    <div className="grid grid-cols-2 gap-2">
+                      <button
+                        type="button"
+                        onClick={() => setRole("user")}
+                        className={`flex flex-col items-center gap-1.5 p-3 border rounded-lg transition-all duration-300 ${role === "user" ? "border-primary bg-primary/5 text-on-surface" : "border-outline-variant text-outline hover:border-secondary"}`}
+                      >
+                        <span className="material-symbols-outlined text-xl" style={role === "user" ? { fontVariationSettings: "'FILL' 1" } : {}}>person</span>
+                        <span className="font-label-sm text-[10px] uppercase tracking-widest">Client</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setRole("photographer")}
+                        className={`flex flex-col items-center gap-1.5 p-3 border rounded-lg transition-all duration-300 ${role === "photographer" ? "border-primary bg-primary/5 text-on-surface" : "border-outline-variant text-outline hover:border-secondary"}`}
+                      >
+                        <span className="material-symbols-outlined text-xl" style={role === "photographer" ? { fontVariationSettings: "'FILL' 1" } : {}}>photo_camera</span>
+                        <span className="font-label-sm text-[10px] uppercase tracking-widest">Photographer</span>
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {!isLogin && (
+                  <div className="flex flex-col md:flex-row gap-4 md:gap-0 md:space-x-4 ">
+                    <div className="space-y-1.5">
+                      <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="firstName">
+                        First Name
+                      </label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                        className="w-full lg:w-50 bg-transparent border-0 border-b border-outline-variant py-2.5 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                         id="firstName"
                         placeholder="John"
                         type="text"
                       />
                     </div>
-                    <div className="space-y-2 group">
-                      <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="lastName">Last Name</label>
+
+                    <div className="space-y-1.5">
+                      <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="lastName">
+                        Last Name
+                      </label>
                       <input
-                        className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                        className="w-full lg:w-50 bg-transparent border-0 border-b border-outline-variant py-2.5 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                         id="lastName"
                         placeholder="Doe"
                         type="text"
                       />
                     </div>
+                    
                   </div>
                 )} 
 
-                <div className="space-y-2 group">
-                  <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
+                <div className="space-y-1.5 group">
+                  <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="email">Email Address</label>
                   <input
-                    className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                    className="w-full bg-transparent border-0 border-b border-outline-variant py-2.5 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                     id="email"
                     placeholder="name@domain.com"
                     type="email"
                   />
                 </div>
 
-                <div className="space-y-2 group">
+                <div className="space-y-1.5 group">
                   <div className="flex justify-between items-center">
-                    <label className="font-label-sm text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
-                    {isLogin && <button className="font-label-sm text-secondary uppercase tracking-widest hover:text-on-surface transition-colors">Forgot?</button>}
+                    <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="password">Password</label>
+                    {isLogin && <button className="font-label-sm text-[12px] text-secondary uppercase tracking-widest hover:text-on-surface transition-colors">Forgot?</button>}
                   </div>
                   <div className="relative">
                     <input
-                      className="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none pr-8"
+                      className="w-full bg-transparent border-0 border-b border-outline-variant py-2.5 px-0 text-sm md:text-md text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none pr-8"
                       id="password"
                       placeholder="••••••••"
                       type={showPassword ? "text" : "password"}
@@ -142,7 +178,7 @@ export default function LoginPage() {
                 </div>
               </div>
 
-              <button className="w-full py-5 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
+              <button className="w-full py-4 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
                 {isLogin ? "Sign In" : "Create Account"}
               </button>
             </motion.form>

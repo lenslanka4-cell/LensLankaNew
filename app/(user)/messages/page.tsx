@@ -5,20 +5,20 @@ import React from "react";
 export default function MessagesPage() {
   return (
     <>
-      <header className="mb-8 mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2">Messages</h2>
-        <p className="text-secondary font-body-lg text-body-lg">Communicate directly with your chosen creatives.</p>
+      <header className="mb-6 mt-6 md:mt-12 md:mt-20">
+        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Messages</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Communicate directly with your chosen creatives.</p>
       </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-12 bg-surface border border-outline-variant rounded-xl overflow-hidden min-h-[600px] h-[70vh]">
+      <div className="grid grid-cols-1 md:grid-cols-12 bg-surface border border-outline-variant rounded-xl overflow-hidden h-[calc(100vh-140px)] md:min-h-[600px]">
         {/* Chat List */}
-        <div className="md:col-span-4 border-r border-outline-variant flex flex-col h-full bg-surface-container-lowest">
-          <div className="p-4 border-b border-outline-variant">
+        <div className={`md:col-span-4 md:border-r border-r-0 md:border-b border-outline-variant flex flex-col h-full bg-surface-container-lowest ${"block"}`}>
+          <div className="p-3 md:p-4 border-b border-outline-variant">
             <div className="relative">
               <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary">search</span>
               <input 
                 type="text" 
-                placeholder="Search messages..." 
+                placeholder="Search..." 
                 className="w-full pl-10 pr-4 py-2 bg-surface-container border border-outline-variant rounded-full text-sm outline-none focus:border-primary transition-colors"
               />
             </div>
@@ -59,10 +59,13 @@ export default function MessagesPage() {
         </div>
 
         {/* Chat Area */}
-        <div className="hidden md:flex md:col-span-8 flex-col h-full bg-surface">
+        <div className="flex md:col-span-8 flex-col h-full bg-surface md:min-h-[600px]">
           {/* Chat Header */}
-          <div className="p-4 border-b border-outline-variant flex justify-between items-center bg-surface-container-lowest">
+          <div className="p-3 md:p-4 border-b border-outline-variant flex justify-between items-center bg-surface-container-lowest">
             <div className="flex items-center gap-3">
+              <button className="md:hidden text-on-surface mr-1">
+                <span className="material-symbols-outlined">arrow_back</span>
+              </button>
               <div className="w-10 h-10 rounded-full overflow-hidden">
                 <img alt="Aura Studios" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
               </div>

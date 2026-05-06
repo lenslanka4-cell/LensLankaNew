@@ -6,11 +6,13 @@ export default function UserLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-screen bg-background text-on-background font-body-md">
+    <div className="min-h-screen bg-background text-on-background font-body-md flex">
       <UserSidebar />
-      <main className="flex-1 md:ml-64 px-margin-mobile md:px-gutter max-w-container-max mx-auto pb-20 w-full">
-        {children}
-      </main>
+      <div className="flex-1 md:pl-64 flex flex-col w-full min-w-0">
+        <main className="flex-1 px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full pb-20">
+          {children}
+        </main>
+      </div>
     </div>
   );
 }

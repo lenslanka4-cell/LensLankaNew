@@ -5,14 +5,14 @@ import React from "react";
 export default function BookingsPage() {
   return (
     <>
-      <header className="mb-12 mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2">Your Bookings</h2>
-        <p className="text-secondary font-body-lg text-body-lg">Manage your vendor reservations and upcoming appointments.</p>
+      <header className="mb-8 mt-6 md:mt-12 md:mt-20">
+        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Your Bookings</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Manage your vendor reservations and upcoming appointments.</p>
       </header>
 
-      <div className="space-y-6">
-        <div className="flex items-center justify-between border-b border-outline-variant pb-4">
-          <div className="flex gap-6 font-label-sm tracking-widest uppercase">
+      <div className="space-y-6 overflow-x-auto">
+        <div className="flex items-center justify-between border-b border-outline-variant pb-4 overflow-x-auto">
+          <div className="flex gap-6 font-label-sm tracking-widest uppercase min-w-max">
             <button className="text-primary border-b-2 border-primary pb-2">Upcoming</button>
             <button className="text-secondary hover:text-primary transition-colors pb-2">Past</button>
             <button className="text-secondary hover:text-primary transition-colors pb-2">Cancelled</button>

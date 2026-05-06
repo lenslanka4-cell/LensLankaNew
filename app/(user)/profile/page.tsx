@@ -6,9 +6,9 @@ export default function UserProfilePage() {
   return (
     <>
       {/* Header Section */}
-      <header className="mb-12 mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2">Account Settings</h2>
-        <p className="text-secondary font-body-lg text-body-lg">Refine your personal bridal journey and preferences.</p>
+      <header className="mb-8 mt-6 md:mt-12 md:mt-20">
+        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Account Settings</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Refine your personal bridal journey and preferences.</p>
       </header>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
@@ -16,18 +16,18 @@ export default function UserProfilePage() {
         <div className="lg:col-span-8 space-y-12">
           {/* 1. Profile Header & Avatar */}
           <section>
-            <div className="flex flex-col md:flex-row items-center gap-8 mb-8 p-8 bg-surface-container shadow-sm rounded-xl">
+            <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8 mb-8 p-6 md:p-8 bg-surface-container shadow-sm rounded-xl">
               <div className="relative group">
-                <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-sm">
+                <div className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-white shadow-sm">
                   <img alt="Profile Avatar" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
                 </div>
-                <button className="absolute bottom-0 right-0 bg-primary text-white p-2 rounded-full shadow-lg hover:scale-105 transition-transform">
-                  <span className="material-symbols-outlined text-[18px]">photo_camera</span>
+                <button className="absolute bottom-0 right-0 bg-primary text-white p-1.5 md:p-2 rounded-full shadow-lg hover:scale-105 transition-transform">
+                  <span className="material-symbols-outlined text-[16px] md:text-[18px]">photo_camera</span>
                 </button>
               </div>
               <div className="text-center md:text-left">
                 <h3 className="font-headline-md text-headline-md text-on-surface">Elena Gilbert</h3>
-                <p className="text-secondary font-body-md text-body-md">Member since November 2023</p>
+                <p className="text-secondary font-body-md text-sm md:text-body-md">Member since November 2023</p>
                 <div className="mt-4 flex gap-4 justify-center md:justify-start">
                   <button className="font-label-sm text-label-sm text-primary uppercase hover:underline">Change Photo</button>
                   <button className="font-label-sm text-label-sm text-error uppercase hover:underline">Remove</button>
