@@ -2,9 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import BookingModal from "@/components/BookingModal";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
+import BookingModal from "@/components/ui/BookingModal";
 
 export default function PhotographerProfilePage() {
   const [isBookingOpen, setIsBookingOpen] = React.useState(false);

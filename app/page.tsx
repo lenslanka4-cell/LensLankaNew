@@ -1,8 +1,8 @@
 "use client";
 
 import React from "react";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 const Hero = () => (
   <section className="relative h-[90vh] flex items-center overflow-hidden">
@@ -95,7 +95,7 @@ const Categories = () => (
 );
 
 const Rankings = () => (
-  <section className="py-section-gap bg-surface">
+  <section className="py-section-gap bg-surface-container-low">
     <div className="max-w-container-max mx-auto px-gutter">
       <div className="flex justify-between items-end mb-12">
         <div>
@@ -104,7 +104,7 @@ const Rankings = () => (
         </div>
         <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">View All Rankings</a>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
         {[
           {
             name: "Aura Studios",
@@ -121,6 +121,14 @@ const Rankings = () => (
             location: "Kandy",
             price: "LKR 60,000+",
             src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDQJ6edFY1-jHDNJ_6k4cLTlcCBoUOwJ8sRPRWlJe2hue-wJkZsL3qQR9-mPnjXahv4xfjP5jSCiqUNHE3aGci7Jkdx6SmeouB02tp4JQEwhoHVk8GsFQYUydjKXfYJuK2lS3dRBa5t19hM1vsj7c0-yYEuLsZ5WR35SdMW4tc_nPII8u7UsDejHM6xaQKVUx580DENutrukKsVvlwNMmGRpZlWwkxPVqZXlePbrgZgcyd2a5VdsCjiHvDJTLev7BSvkKF6DHQ69Seo"
+          },
+          {
+            name: "Everglow Imagery",
+            rating: "4.8",
+            reviews: "76",
+            location: "Galle",
+            price: "LKR 100,000+",
+            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK"
           },
           {
             name: "Everglow Imagery",
@@ -277,8 +285,6 @@ const Contact = () => (
     </div>
   </section>
 );
-
-
 
 export default function Home() {
   return (

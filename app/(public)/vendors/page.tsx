@@ -1,22 +1,22 @@
 import React from "react";
 import Link from "next/link";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
-export default function VendorsSortingPage() {
+export default function VendorsPage() {
   return (
     <div className="min-h-screen bg-background text-on-background selection:bg-primary-fixed-dim selection:text-on-primary-fixed flex flex-col">
       <Header />
       
       <main className="flex-1 max-w-container-max mx-auto flex gap-gutter px-margin-mobile md:px-gutter w-full mt-8 mb-16">
         {/* SideNavBar (Filters) */}
-        <aside className="hidden lg:flex flex-col p-8 gap-unit sticky top-24 h-[calc(100vh-100px)] bg-surface-container-low dark:bg-surface-container shadow-sm w-80 shrink-0">
+        <aside className="hidden lg:flex flex-col p-8 gap-unit  bg-surface-container-low dark:bg-surface-container shadow-sm w-80 shrink-0">
           <div className="mb-6">
             <h2 className="font-headline-md text-headline-md text-on-surface">Filters</h2>
             <p className="text-on-surface-variant font-body-md opacity-70">Refine your search</p>
           </div>
           
-          <div className="flex flex-col gap-6 overflow-y-auto pr-2 custom-scrollbar">
+          <div className="flex flex-col gap-6 ">
             {/* Location */}
             <div>
               <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Location</label>
@@ -97,18 +97,18 @@ export default function VendorsSortingPage() {
               <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Availability</label>
               <input className="w-full bg-transparent border border-outline-variant p-3 font-body-md rounded-lg focus:ring-primary focus:border-primary outline-none transition-all" type="date" />
             </div>
+
+            <button className="mt-auto w-full bg-primary text-on-primary py-4 rounded-full font-label-sm uppercase tracking-widest hover:bg-tertiary transition-all duration-300 shadow-sm active:scale-95">
+              Apply Filters
+            </button>
           </div>
-          
-          <button className="mt-auto w-full bg-primary text-on-primary py-4 rounded-full font-label-sm uppercase tracking-widest hover:bg-tertiary transition-all duration-300 shadow-sm active:scale-95">
-            Apply Filters
-          </button>
         </aside>
 
         {/* Main Content Area */}
         <section className="flex-1 overflow-x-hidden pt-8">
           <header className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
             <div>
-              <h1 className="font-headline-xl text-headline-xl text-on-surface mb-2">Find Your Photographer</h1>
+              <h1 className="font-headline-xl text-headline-xl text-on-surface mb-2">Find Your Vendor</h1>
               <p className="text-on-surface-variant font-body-lg italic">128 exquisite storytellers found for your wedding</p>
             </div>
             <div className="flex items-center gap-4 text-on-surface-variant font-label-sm">
@@ -119,7 +119,7 @@ export default function VendorsSortingPage() {
             </div>
           </header>
 
-          {/* Photographer Grid */}
+          {/* Vendor Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
             
             {/* Card 1 */}
@@ -143,7 +143,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Fine Art</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Cinematic</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/1" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
@@ -167,7 +167,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Documentary</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Film</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/2" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
@@ -191,7 +191,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Editorial</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Portrait</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/3" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
@@ -215,7 +215,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Candid</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Drone</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/4" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
@@ -239,7 +239,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Traditional</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Luxury</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/5" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
@@ -263,7 +263,7 @@ export default function VendorsSortingPage() {
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Candid</span>
                   <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Lifestyle</span>
                 </div>
-                <Link href="/photographer" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
+                <Link href="/vendors/6" className="block text-center w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">
                   View Profile
                 </Link>
               </div>
