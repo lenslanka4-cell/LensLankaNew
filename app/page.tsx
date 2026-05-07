@@ -16,11 +16,11 @@ const Hero = () => (
         src="/hero.png"
       />
     </div>
-    <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white">
-      <div className="max-w-2xl">
+    <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white text-center md:text-left">
+      <div className="max-w-2xl md:max-w-none mx-auto md:mx-0">
         <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding photographer</h1>
         <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class studios that turn your most precious moments into timeless pieces of art.</p>
-        <div className="flex gap-4">
+        <div className="flex gap-4 justify-center md:justify-start">
           <button className="bg-on-background text-background px-8 py-4 rounded font-label-sm text-label-sm hover:scale-105 transition-transform">
             Browse Photographers
           </button>
@@ -35,7 +35,7 @@ const Hero = () => (
 
 const AboutSection = () => (
   <section className="py-section-gap bg-surface-container-low">
-    <div className="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-16 items-center">
+    <div className="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-16 items-center text-center md:text-left">
       <div className="space-y-6">
         <span className="font-label-sm text-label-sm text-primary uppercase tracking-widest">Our Mission</span>
         <h2 className="font-headline-lg text-headline-lg text-on-surface">Curating the Art of Celebration</h2>
@@ -138,7 +138,7 @@ const rankingsData: VendorCardData[] = [
 const Rankings = () => (
   <section className="py-section-gap bg-surface-container-low">
     <div className="max-w-container-max mx-auto px-gutter">
-      <div className="flex justify-between items-end mb-12">
+      <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left">
         <div>
           <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Studios</h2>
           <p className="font-body-md text-body-md text-on-surface-variant">The most coveted photographers of 2024.</p>
@@ -238,10 +238,10 @@ const Testimonials = () => {
     <section className="py-section-gap bg-surface-container-high">
       <div className="max-w-container-max mx-auto px-gutter">
         <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center">
-          <div className="w-full md:w-1/3">
+          <div className="w-full md:w-1/3 text-center md:text-left">
             <h2 className="font-headline-lg text-headline-lg mb-6">Voices of Romance</h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant">Read stories from couples who found their perfect match through Ceylon Wedding.</p>
-            <div className="flex gap-4 mt-8">
+            <div className="flex gap-4 mt-8 justify-center md:justify-start">
               <button onClick={handlePrev} className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
                 <span className="material-symbols-outlined">chevron_left</span>
               </button>
@@ -249,7 +249,7 @@ const Testimonials = () => {
                 <span className="material-symbols-outlined">chevron_right</span>
               </button>
             </div>
-            <div className="flex gap-2 mt-8">
+            <div className="flex gap-2 mt-8 justify-center md:justify-start">
               {Array.from({ length: totalSlides - 1 }).map((_, i) => (
                 <button
                   key={i}
@@ -286,7 +286,7 @@ const Testimonials = () => {
 const Contact = () => (
   <section className="py-section-gap">
     <div className="max-w-container-max mx-auto px-gutter">
-      <div className="bg-primary-container/20 rounded-3xl p-12 md:p-20 grid md:grid-cols-2 gap-16 items-center">
+      <div className="bg-primary-container/20 rounded-3xl p-12 md:p-20 grid md:grid-cols-2 gap-16 items-center text-center md:text-left">
         <div>
           <h2 className="font-headline-xl text-headline-xl text-on-primary-container mb-6">Let&apos;s Create Something Eternal</h2>
           <p className="font-body-lg text-body-lg text-on-tertiary-container mb-8">Have questions or need assistance finding the right studio? Our concierge team is here to help you navigate your journey.</p>
@@ -301,7 +301,7 @@ const Contact = () => (
             </div>
           </div>
         </div>
-        <form className="bg-surface p-10 rounded-2xl soft-shadow space-y-6">
+        <form className="bg-surface p-10 rounded-2xl soft-shadow space-y-6 text-center md:text-left">
           <div>
             <label className="font-label-sm text-label-sm block mb-2 text-on-surface-variant">Full Name</label>
             <input className="w-full bg-transparent border border-outline-variant rounded p-3 focus:border-primary focus:ring-0 outline-none transition-colors" type="text" />
