@@ -17,7 +17,7 @@ const Hero = () => (
       />
     </div>
     <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white text-center md:text-left">
-      <div className="max-w-2xl md:max-w-none mx-auto md:mx-0">
+      <div className="max-w-2xl md:max-w-2xl mx-auto md:mx-0">
         <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding photographer</h1>
         <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class studios that turn your most precious moments into timeless pieces of art.</p>
         <div className="flex gap-4 justify-center md:justify-start">
