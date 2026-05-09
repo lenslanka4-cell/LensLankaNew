@@ -4,13 +4,16 @@ import React from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowLeft, Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
+import axios from "axios";
 
 export default function LoginPage() {
+  
   const [isLogin, setIsLogin] = React.useState(true);
   const [showPassword, setShowPassword] = React.useState(false);
   const [role, setRole] = React.useState<"user" | "photographer">("user");
 
   return (
+
     <div className="h-screen bg-background flex flex-row overflow-hidden font-sans">
       <section className="hidden md:block relative md:w-1/2 lg:w-[55%] h-screen overflow-hidden">
         <div className="absolute inset-0 bg-background/40 z-10" />
@@ -54,7 +57,7 @@ export default function LoginPage() {
 
         <div className="max-w-md w-full mx-auto space-y-5">
           <header className="space-y-1">
-            <h1 className="text-2xl md:text-1xl font-headline-lg text-on-surface leading-tight italic">
+            <h1 className="text-2xl md:text-1xl font-headline-lg text-on-surface leading-tight ">
               Let's Get Started <br /> 
             </h1>
             {/* <h1 className="text-3xl md:text-3xl font-headline-lg text-on-surface leading-tight italic">
@@ -177,10 +180,9 @@ export default function LoginPage() {
                   </div>
                 </div>
               </div>
-
-              <button className="w-full py-4 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">
-                {isLogin ? "Sign In" : "Create Account"}
-              </button>
+              {isLogin ? "Sign In" : "Create Account"}
+              <button className="w-full py-4 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">{isLogin ? "Sign In" : "Create Account"}</button>
+              <button></button>
             </motion.form>
           </AnimatePresence>
 
