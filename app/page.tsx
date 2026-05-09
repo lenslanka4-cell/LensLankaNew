@@ -7,26 +7,101 @@ import Footer from "@/components/layout/Footer";
 import VendorCard, { type VendorCardData } from "@/components/ui/VendorCard";
 
 const Hero = () => (
-  <section className="relative h-[90vh] flex items-center overflow-hidden">
+  <section className="relative min-h-[92vh] flex items-center overflow-hidden">
+    {/* Background */}
     <div className="absolute inset-0 z-0">
-      <div className="absolute inset-0 bg-black/30 z-10"></div>
+      <div className="absolute inset-0 bg-black/45 z-10"></div>
+
       <img
-        className="absolute w-full h-full bottom-0 left-1/2 -translate-x-1/2 object-cover"
+        className="absolute w-full h-[92vh] object-cover"
         alt="Hero Background"
         src="/hero.png"
       />
     </div>
-    <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white">
-      <div className="max-w-2xl">
-        <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding photographer</h1>
-        <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class studios that turn your most precious moments into timeless pieces of art.</p>
-        <div className="flex gap-4">
-          <button className="bg-on-background text-background px-8 py-4 rounded font-label-sm text-label-sm hover:scale-105 transition-transform">
+
+    {/* Content */}
+    <div className="relative z-20 max-w-7xl mx-auto px-6 lg:px-12 w-full">
+      <div className="max-w-3xl text-white">
+
+        {/* Small Badge */}
+        <span className="inline-block mb-6 px-4 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-md text-sm tracking-wide uppercase">
+          Luxury Wedding Photography
+        </span>
+
+        {/* Heading */}
+        <h1
+          className="
+            text-5xl
+            sm:text-6xl
+            lg:text-8xl
+            font-semibold
+            leading-[0.95]
+            tracking-tight
+            mb-8
+          "
+        >
+          Find Your <br />
+          Perfect Wedding <br />
+          Photographer
+        </h1>
+
+        {/* Paragraph */}
+        <p
+          className="
+            text-base
+            sm:text-lg
+            lg:text-xl
+            leading-relaxed
+            text-black/60
+            max-w-2xl
+            mb-10
+          "
+        >
+          Discover world-class photography studios that transform your
+          most precious wedding moments into timeless cinematic memories
+          filled with emotion, elegance, and beauty.
+        </p>
+
+        {/* Buttons */}
+        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+
+          <button
+            className="
+              bg-black  
+              text-white
+              px-8
+              py-4
+              rounded-full
+              font-medium
+              hover:scale-105
+              hover:bg-zinc-200
+              transition-all
+              duration-300
+              shadow-lg
+            "
+          >
             Browse Photographers
           </button>
-          <button className="border border-white text-white px-8 py-4 rounded font-label-sm text-label-sm hover:bg-white/10 transition-colors">
+
+          <button
+            className="
+              border
+              border-white/40
+              bg-white/10
+              backdrop-blur-md
+              text-white
+              px-8
+              py-4
+              rounded-full
+              font-medium
+              hover:bg-white/20
+              transition-all
+              duration-300
+            "
+          >
             View Styles
           </button>
+
         </div>
       </div>
     </div>
