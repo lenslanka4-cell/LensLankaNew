@@ -58,12 +58,16 @@ export default function Header() {
                   login
                 </Link>
                 <span>|</span>
-                <Link href="/dashboard" className="hover:underline">
+                <Link href="/profile" className="hover:underline">
                   User Profile
+                </Link>
+                <span>|</span>
+                <Link href="/vendor/dashboard" className="hover:underline">
+                  Vendor Profile
                 </Link>
               </div>
             </div>
-            <Link href="/dashboard" className="w-10 h-10 rounded-md overflow-hidden bg-surface-container border border-outline-variant hover:border-primary transition-colors block">
+            <Link href="/profile" className="w-10 h-10 rounded-md overflow-hidden bg-surface-container border border-outline-variant hover:border-primary transition-colors block">
               <img
                 src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ"
                 alt="Studio Serendib"
@@ -103,7 +107,7 @@ export default function Header() {
               </Link>
             ))}
             <Link href="/login" className="uppercase text-on-surface-variant hover:text-primary" onClick={() => setMobileMenuOpen(false)}>Login</Link>
-            <Link href="/dashboard" className="uppercase text-on-surface-variant hover:text-primary" onClick={() => setMobileMenuOpen(false)}>User Profile</Link>
+            <Link href="/profile" className="uppercase text-on-surface-variant hover:text-primary" onClick={() => setMobileMenuOpen(false)}>User Profile</Link>
           </nav>
         </motion.div>
       )}
