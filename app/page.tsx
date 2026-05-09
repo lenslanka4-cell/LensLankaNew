@@ -7,26 +7,107 @@ import Footer from "@/components/layout/Footer";
 import VendorCard, { type VendorCardData } from "@/components/ui/VendorCard";
 
 const Hero = () => (
-  <section className="relative h-[90vh] flex items-center overflow-hidden">
+  <section className="relative min-h-[92vh] flex items-center overflow-hidden">
+    {/* Background */}
     <div className="absolute inset-0 z-0">
-      <div className="absolute inset-0 bg-black/30 z-10"></div>
+      <div className="absolute inset-0 bg-black/45 z-10"></div>
+
       <img
-        className="absolute w-full h-full bottom-0 left-1/2 -translate-x-1/2 object-cover"
+        className="absolute w-full h-[92vh] object-cover"
         alt="Hero Background"
         src="/hero.png"
       />
     </div>
-    <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white">
-      <div className="max-w-2xl">
+
+    {/* Content */}
+    <div className="relative z-20 max-w-7xl mx-auto px-6 lg:px-12 w-full">
+      <div className="max-w-3xl text-white">
+
+        {/* Small Badge */}
+        <span className="inline-block mb-6 px-4 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-md text-sm tracking-wide uppercase">
+          Luxury Wedding Photography
+        </span>
+
+        {/* Heading */}
+        <h1
+          className="
+            text-5xl
+            sm:text-6xl
+            lg:text-8xl
+            font-semibold
+            leading-[0.95]
+            tracking-tight
+            mb-8
+          "
+        >
+          Find Your <br />
+          Perfect Wedding <br />
+          Photographer
+        </h1>
+
+        {/* Paragraph */}
+        <p
+          className="
+            text-base
+            sm:text-lg
+            lg:text-xl
+            leading-relaxed
+            text-black/60
+            max-w-2xl
+            mb-10
+          "
+        >
+          Discover world-class photography studios that transform your
+          most precious wedding moments into timeless cinematic memories
+          filled with emotion, elegance, and beauty.
+        </p>
+
+        {/* Buttons */}
+        <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+
+          <button
+            className="
+              bg-black  
+              text-white
+              px-8
+              py-4
+              rounded-full
+              font-medium
+              hover:scale-105
+              hover:bg-zinc-200
+              transition-all
+              duration-300
+              shadow-lg
+            "
+          >
+    <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white text-center md:text-left">
+      <div className="max-w-2xl md:max-w-2xl mx-auto md:mx-0">
         <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding photographer</h1>
         <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class studios that turn your most precious moments into timeless pieces of art.</p>
-        <div className="flex gap-4">
+        <div className="flex gap-4 justify-center md:justify-start">
           <button className="bg-on-background text-background px-8 py-4 rounded font-label-sm text-label-sm hover:scale-105 transition-transform">
             Browse Photographers
           </button>
-          <button className="border border-white text-white px-8 py-4 rounded font-label-sm text-label-sm hover:bg-white/10 transition-colors">
+
+          <button
+            className="
+              border
+              border-white/40
+              bg-white/10
+              backdrop-blur-md
+              text-white
+              px-8
+              py-4
+              rounded-full
+              font-medium
+              hover:bg-white/20
+              transition-all
+              duration-300
+            "
+          >
             View Styles
           </button>
+
         </div>
       </div>
     </div>
@@ -35,7 +116,7 @@ const Hero = () => (
 
 const AboutSection = () => (
   <section className="py-section-gap bg-surface-container-low">
-    <div className="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-16 items-center">
+    <div className="max-w-container-max mx-auto px-gutter grid md:grid-cols-2 gap-16 items-center text-center md:text-left">
       <div className="space-y-6">
         <span className="font-label-sm text-label-sm text-primary uppercase tracking-widest">Our Mission</span>
         <h2 className="font-headline-lg text-headline-lg text-on-surface">Curating the Art of Celebration</h2>
@@ -138,7 +219,7 @@ const rankingsData: VendorCardData[] = [
 const Rankings = () => (
   <section className="py-section-gap bg-surface-container-low">
     <div className="max-w-container-max mx-auto px-gutter">
-      <div className="flex justify-between items-end mb-12">
+      <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left">
         <div>
           <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Studios</h2>
           <p className="font-body-md text-body-md text-on-surface-variant">The most coveted photographers of 2024.</p>
@@ -238,10 +319,10 @@ const Testimonials = () => {
     <section className="py-section-gap bg-surface-container-high">
       <div className="max-w-container-max mx-auto px-gutter">
         <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center">
-          <div className="w-full md:w-1/3">
+          <div className="w-full md:w-1/3 text-center md:text-left">
             <h2 className="font-headline-lg text-headline-lg mb-6">Voices of Romance</h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant">Read stories from couples who found their perfect match through Ceylon Wedding.</p>
-            <div className="flex gap-4 mt-8">
+            <div className="flex gap-4 mt-8 justify-center md:justify-start">
               <button onClick={handlePrev} className="w-12 h-12 rounded-full border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-colors">
                 <span className="material-symbols-outlined">chevron_left</span>
               </button>
@@ -249,7 +330,7 @@ const Testimonials = () => {
                 <span className="material-symbols-outlined">chevron_right</span>
               </button>
             </div>
-            <div className="flex gap-2 mt-8">
+            <div className="flex gap-2 mt-8 justify-center md:justify-start">
               {Array.from({ length: totalSlides - 1 }).map((_, i) => (
                 <button
                   key={i}
@@ -286,7 +367,7 @@ const Testimonials = () => {
 const Contact = () => (
   <section className="py-section-gap">
     <div className="max-w-container-max mx-auto px-gutter">
-      <div className="bg-primary-container/20 rounded-3xl p-12 md:p-20 grid md:grid-cols-2 gap-16 items-center">
+      <div className="bg-primary-container/20 rounded-3xl p-12 md:p-20 grid md:grid-cols-2 gap-16 items-center text-center md:text-left">
         <div>
           <h2 className="font-headline-xl text-headline-xl text-on-primary-container mb-6">Let&apos;s Create Something Eternal</h2>
           <p className="font-body-lg text-body-lg text-on-tertiary-container mb-8">Have questions or need assistance finding the right studio? Our concierge team is here to help you navigate your journey.</p>
@@ -301,7 +382,7 @@ const Contact = () => (
             </div>
           </div>
         </div>
-        <form className="bg-surface p-10 rounded-2xl soft-shadow space-y-6">
+        <form className="bg-surface p-10 rounded-2xl soft-shadow space-y-6 text-center md:text-left">
           <div>
             <label className="font-label-sm text-label-sm block mb-2 text-on-surface-variant">Full Name</label>
             <input className="w-full bg-transparent border border-outline-variant rounded p-3 focus:border-primary focus:ring-0 outline-none transition-colors" type="text" />
