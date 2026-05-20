@@ -5,9 +5,9 @@ import React from "react";
 export default function MessagesPage() {
   return (
     <>
-      <header className="mb-6 mt-6 md:mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Messages</h2>
-        <p className="text-secondary font-body-md text-sm md:text-body-lg">Communicate directly with your chosen creatives.</p>
+      <header className="mb-6 mt-6 md:mt-15 ">
+        {/* <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Messages</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Communicate directly with your chosen creatives.</p> */}
       </header>
 
       <div className="grid grid-cols-1 md:grid-cols-12 bg-surface border border-outline-variant rounded-xl overflow-hidden h-[calc(100vh-140px)] md:min-h-[600px]">

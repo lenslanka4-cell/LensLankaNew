@@ -6,9 +6,9 @@ export default function UserProfilePage() {
   return (
     <>
       {/* Header Section */}
-      <header className="mb-8 mt-6 md:mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Account Settings</h2>
-        <p className="text-secondary font-body-md text-sm md:text-body-lg">Refine your personal bridal journey and preferences.</p>
+      <header className="mb-8 mt-6 md:mt-12 text-center md:text-start">
+        {/* <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Account Settings</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Refine your personal bridal journey and preferences.</p> */}
       </header>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">

@@ -5,9 +5,9 @@ import React from "react";
 export default function BookingsPage() {
   return (
     <>
-      <header className="mb-8 mt-6 md:mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Your Bookings</h2>
-        <p className="text-secondary font-body-md text-sm md:text-body-lg">Manage your vendor reservations and upcoming appointments.</p>
+      <header className="mb-8 mt-6 md:mt-12 ">
+        {/* <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">Your Bookings</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">Manage your vendor reservations and upcoming appointments.</p> */}
       </header>
 
       <div className="space-y-6 overflow-x-auto">

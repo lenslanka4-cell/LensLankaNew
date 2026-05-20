@@ -174,11 +174,11 @@ export default function VendorsPage() {
         {/* Main Content Area */}
         <section className="flex-1 overflow-x-hidden pt-8">
           <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-            <div>
+            <div className="text-center sm:text-left">
               <h1 className="font-headline-xl text-headline-xl text-on-surface mb-1">Find Your Vendor</h1>
               <p className="text-on-surface-variant font-body-md italic">128 exquisite storytellers</p>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center justify-center sm:justify-start gap-3">
               {/* Mobile Filter Toggle */}
               <button
                 onClick={() => setShowMobileFilters(!showMobileFilters)}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import {  Outfit } from "next/font/google";
 import "./globals.css";
+import RootTransition from "@/components/ui/RootTransition";
 
 
 
@@ -24,7 +25,9 @@ export default function RootLayout({
       <head>
         <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
       </head>
-      <body className="min-h-screen">{children}</body>
+      <body className="min-h-screen">
+        <RootTransition>{children}</RootTransition>
+      </body>
     </html>
   );
 }

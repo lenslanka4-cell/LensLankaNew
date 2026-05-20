@@ -31,12 +31,12 @@ const favouritesData: VendorCardData[] = [
 export default function FavouritesPage() {
   return (
     <>
-      <header className="mb-8 mt-6 md:mt-12 md:mt-20">
-        <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">My Favourites</h2>
-        <p className="text-secondary font-body-md text-sm md:text-body-lg">The vendors you&apos;ve saved for your special day.</p>
+      <header className="mb-8 mt-6 md:mt-12 ">
+        {/* <h2 className="font-headline-xl text-headline-xl text-primary mb-2 leading-tight">My Favourites</h2>
+        <p className="text-secondary font-body-md text-sm md:text-body-lg">The vendors you&apos;ve saved for your special day.</p> */}
       </header>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-8">
         {favouritesData.map((vendor, i) => (
           <VendorCard key={i} vendor={vendor} />
         ))}
