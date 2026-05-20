@@ -26,8 +26,8 @@ export default function LoadingScreen() {
           camera
         </span>
       </div>
-      <p className="mt-10 font-headline-md text-headline-md text-on-surface tracking-tight">Snapfind</p>
-      <p className="mt-1 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest opacity-70">Loading</p>
+      {/* <p className="mt-10 font-headline-md text-headline-md text-on-surface tracking-tight">Snapfind</p>
+      <p className="mt-1 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest opacity-70">Loading</p> */}
 
       <style>{`
         @keyframes fade-stagger {
