@@ -9,9 +9,9 @@ export default function Footer() {
       <div className="max-w-container-max mx-auto w-full px-gutter pt-16 md:pt-20 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8 mb-12 md:mb-16">
           <div className="md:col-span-5 lg:col-span-4">
-            <h2 className="font-headline-lg text-headline-lg text-on-surface mb-4">
-              <span className="italic">Ceylon</span> Wedding
-            </h2>
+            <div className="w-16 h-16 rounded-full overflow-hidden mb-4">
+              <img src="/logo.png" alt="Ceylon Wedding" className="w-full h-full object-cover" />
+            </div>
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-6 max-w-sm leading-relaxed">
               Connecting discerning couples with Sri Lanka's finest wedding photographers and visual storytellers.
             </p>

@@ -24,7 +24,10 @@ export default function Header() {
   return (
     <header className="bg-surface border-b border-surface-container relative">
       <div className="max-w-container-max mx-auto px-gutter h-20 flex items-center justify-between">
-        <Link href="/" className="font-headline-md text-headline-md text-on-surface hover:text-primary transition-colors">
+        <Link href="/" className="flex items-center gap-3 font-headline-md text-headline-md text-on-surface hover:text-primary transition-colors">
+          <span className="block w-10 h-10 rounded-full overflow-hidden shrink-0">
+            <img src="/logo.png" alt="Ceylon Wedding" className="w-full h-full object-cover" />
+          </span>
           Ceylon Wedding
         </Link>
 

@@ -224,14 +224,25 @@ const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonials[0] 
 
 const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = React.useState(0);
+  const [isMobile, setIsMobile] = React.useState(false);
   const totalSlides = testimonials.length;
 
+  React.useEffect(() => {
+    const check = () => setIsMobile(window.innerWidth < 768);
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
+
+  const itemsPerView = isMobile ? 1 : 2;
+  const maxIndex = totalSlides - itemsPerView;
+
   const handleNext = () => {
-    setCurrentIndex((prev) => (prev + 1 >= totalSlides - 1 ? 0 : prev + 1));
+    setCurrentIndex((prev) => (prev + 1 > maxIndex ? 0 : prev + 1));
   };
 
   const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 < 0 ? totalSlides - 2 : prev - 1));
+    setCurrentIndex((prev) => (prev - 1 < 0 ? maxIndex : prev - 1));
   };
 
   return (
@@ -250,7 +261,7 @@ const Testimonials = () => {
               </button>
             </div>
             <div className="flex gap-2 mt-8 justify-center md:justify-start">
-              {Array.from({ length: totalSlides - 1 }).map((_, i) => (
+              {Array.from({ length: maxIndex + 1 }).map((_, i) => (
                 <button
                   key={i}
                   onClick={() => setCurrentIndex(i)}
@@ -263,13 +274,12 @@ const Testimonials = () => {
             <div className="relative">
               <div
                 className="flex gap-6 transition-transform duration-500 ease-out"
-                style={{ transform: `translateX(-${currentIndex * 50}%)` }}
+                style={{ transform: `translateX(-${currentIndex * (isMobile ? 100 : 50)}%)` }}
               >
                 {testimonials.map((testimonial, idx) => (
                   <div
                     key={idx}
-                    className="flex-shrink-0"
-                    style={{ width: "calc(50% - 12px)" }}
+                    className="flex-shrink-0 w-full md:w-[calc(50%-12px)]"
                   >
                     <TestimonialCard testimonial={testimonial} />
                   </div>

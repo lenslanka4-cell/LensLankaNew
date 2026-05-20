@@ -4,13 +4,18 @@ import React from "react";
 import { motion } from "motion/react";
 import { ArrowLeft, Eye, EyeOff } from "lucide-react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import axios from "axios";
 
 export default function LoginPage() {
-  
+  const router = useRouter();
   const [isLogin, setIsLogin] = React.useState(true);
   const [showPassword, setShowPassword] = React.useState(false);
   const [role, setRole] = React.useState<"user" | "photographer">("user");
+
+  const signin = () => {
+    router.push("/");
+  }
 
   return (
 
@@ -177,7 +182,7 @@ export default function LoginPage() {
               </div>
             </div>
             
-            <button className="w-full py-4 mt-2 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">{isLogin ? "Sign In" : "Create Account"}</button>
+            <button onClick={signin} className="w-full py-4 mt-2 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">{isLogin ? "Sign In" : "Create Account"}</button>
           </form>
 
           {/* <div className="relative flex items-center justify-center py-4">
