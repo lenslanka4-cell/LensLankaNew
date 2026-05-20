@@ -8,14 +8,14 @@ export default function Footer() {
     <footer className="bg-surface-container overflow-hidden">
       <div className="max-w-container-max mx-auto w-full px-gutter pt-16 md:pt-20 pb-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8 mb-12 md:mb-16">
-          <div className="md:col-span-5 lg:col-span-4">
-            <div className="w-16 h-16 rounded-full overflow-hidden mb-4">
+          <div className="md:col-span-5 lg:col-span-4 text-center md:text-left">
+            <div className="w-16 h-16 rounded-full overflow-hidden mb-4 mx-auto md:mx-0">
               <img src="/logo.png" alt="Ceylon Wedding" className="w-full h-full object-cover" />
             </div>
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-6 max-w-sm leading-relaxed">
               Connecting discerning couples with Sri Lanka's finest wedding photographers and visual storytellers.
             </p>
-            <div className="flex gap-4">
+            <div className="flex gap-4 justify-center md:justify-start">
               {[
                 { icon: "public", href: "#", label: "Website" },
                 { icon: "share", href: "#", label: "Social" },
@@ -36,7 +36,7 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="md:col-span-2 lg:col-span-2">
+          <div className="md:col-span-2 lg:col-span-2 text-center md:text-left">
             <h3 className="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Explore</h3>
             <ul className="space-y-3">
               {[
@@ -54,7 +54,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="md:col-span-2 lg:col-span-2">
+          <div className="md:col-span-2 lg:col-span-2 text-center md:text-left">
             <h3 className="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Services</h3>
             <ul className="space-y-3">
               {[
@@ -72,7 +72,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="md:col-span-3 lg:col-span-4">
+          <div className="md:col-span-3 lg:col-span-4 text-center md:text-left">
             <h3 className="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Stay Updated</h3>
             <p className="text-on-surface-variant font-body-md mb-4">Join our newsletter for exclusive updates.</p>
             <form className="space-y-3" onSubmit={(e) => e.preventDefault()}>

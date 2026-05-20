@@ -16,7 +16,7 @@ export default function PhotographerProfilePage() {
       <main className="max-w-container-max mx-auto pt-8">
         {/* Hero Section */}
         <section className="px-margin-mobile md:px-gutter pt-12 pb-section-gap grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-7 order-2 lg:order-1">
+          <div className="lg:col-span-7 order-2 lg:order-1 text-center lg:text-left">
             <div className="flex items-center gap-2 mb-6">
               <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-label-sm font-label-sm tracking-widest uppercase">Verified Professional</span>
               <div className="flex items-center gap-1 text-primary">
@@ -54,8 +54,8 @@ export default function PhotographerProfilePage() {
             </div>
           </div>
           
-          <div className="lg:col-span-5 order-1 lg:order-2">
-            <div className="aspect-[4/4] relative rounded-xl overflow-hidden soft-shadow">
+          <div className="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+            <div className="aspect-[4/4] relative rounded-xl overflow-hidden soft-shadow max-w-sm w-full">
               <img alt="Aura Studios lead photographer" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
             </div>
           </div>

@@ -18,6 +18,7 @@ export default function Header() {
   const navItems = [
     { label: "Home", path: "/" },
     { label: "Vendors", path: "/vendors" },
+    { label: "Profile", path: "/profile" },
     { label: "Contact", path: "/contact" },
   ];
 
@@ -25,10 +26,10 @@ export default function Header() {
     <header className="bg-surface border-b border-surface-container relative">
       <div className="max-w-container-max mx-auto px-gutter h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3 font-headline-md text-headline-md text-on-surface hover:text-primary transition-colors">
-          <span className="block w-10 h-10 rounded-full overflow-hidden shrink-0">
+          <span className="block w-12 h-12 rounded-full overflow-hidden shrink-0">
             <img src="/logo.png" alt="Ceylon Wedding" className="w-full h-full object-cover" />
           </span>
-          Ceylon Wedding
+          <span className="hidden md:inline">Ceylon Wedding</span>
         </Link>
 
         <nav className="hidden md:flex items-center gap-8 font-label-sm text-label-sm tracking-widest relative">
@@ -52,19 +53,11 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-6">
-          <div className="flex items-center gap-3">
-            <div className="text-right hidden sm:block">
+        <div className="flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-3">
+            <div className="text-right">
               <div className="font-body-md font-medium text-on-surface leading-tight">Studio Serendib</div>
               <div className="flex items-center gap-1 text-[10px] font-bold text-primary tracking-widest uppercase">
-                <Link href="/login" className="hover:underline">
-                  login
-                </Link>
-                <span>|</span>
-                <Link href="/profile" className="hover:underline">
-                  User Profile
-                </Link>
-                <span>|</span>
                 <Link href="/vendor/dashboard" className="hover:underline">
                   Vendor Profile
                 </Link>
@@ -78,6 +71,10 @@ export default function Header() {
               />
             </Link>
           </div>
+
+          <Link href="/login" className="text-on-surface-variant hover:text-primary transition-colors" title="Login">
+            <span className="material-symbols-outlined text-[24px]">login</span>
+          </Link>
 
           <button
             className="md:hidden text-on-surface p-2"
@@ -96,7 +93,7 @@ export default function Header() {
           transition={{ duration: 0.2 }}
           className="md:hidden bg-surface border-t border-surface-container overflow-hidden"
         >
-          <nav className="flex flex-col gap-4 p-6 font-label-sm text-label-sm tracking-widest">
+          <nav className="flex flex-col items-center gap-4 p-6 font-label-sm text-label-sm tracking-widest text-center">
             {navItems.map((item) => (
               <Link
                 key={item.path}
@@ -109,8 +106,6 @@ export default function Header() {
                 {item.label}
               </Link>
             ))}
-            <Link href="/login" className="uppercase text-on-surface-variant hover:text-primary" onClick={() => setMobileMenuOpen(false)}>Login</Link>
-            <Link href="/profile" className="uppercase text-on-surface-variant hover:text-primary" onClick={() => setMobileMenuOpen(false)}>User Profile</Link>
           </nav>
         </motion.div>
       )}
