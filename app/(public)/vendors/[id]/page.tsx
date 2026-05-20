@@ -115,7 +115,7 @@ export default function PhotographerProfilePage() {
 
         {/* Highlight Videos Section */}
         <section className="bg-surface-container-low py-section-gap px-margin-mobile md:px-gutter">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+          <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 gap-6 text-center md:text-left">
             <div>
               <span className="text-label-sm font-label-sm tracking-[0.2em] uppercase text-primary mb-4 block">Cinematography</span>
               <h2 className="font-headline-lg text-headline-lg">Highlight Videos</h2>
