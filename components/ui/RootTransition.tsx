@@ -10,7 +10,7 @@ export default function RootTransition({ children }: { children: React.ReactNode
 
   React.useEffect(() => {
     setLoading(true);
-    const timer = setTimeout(() => setLoading(false), 500);
+    const timer = setTimeout(() => setLoading(false), 510);
     return () => clearTimeout(timer);
   }, [pathname]);
 
