@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vendor Management | Aura Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#fff8f5",
+                    "on-tertiary": "#ffffff",
+                    "background": "#fff8f5",
+                    "secondary-fixed-dim": "#c7c6c4",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#efe6e2",
+                    "outline-variant": "#d4c3c1",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#34302c",
+                    "surface": "#fff8f5",
+                    "secondary-fixed": "#e3e2e0",
+                    "primary-container": "#b8928e",
+                    "primary": "#775653",
+                    "tertiary-fixed-dim": "#dfbfbc",
+                    "tertiary-container": "#b29491",
+                    "on-tertiary-fixed": "#291715",
+                    "on-surface-variant": "#504443",
+                    "inverse-on-surface": "#f8efea",
+                    "surface-dim": "#e1d8d4",
+                    "inverse-primary": "#e6bdb8",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#827472",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#472c29",
+                    "on-secondary-fixed": "#1a1c1a",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#2c1513",
+                    "tertiary-fixed": "#fddbd7",
+                    "surface-variant": "#e9e1dc",
+                    "surface-container": "#f5ece7",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#626361",
+                    "on-tertiary-fixed-variant": "#58413f",
+                    "surface-container-low": "#fbf2ed",
+                    "primary-fixed-dim": "#e6bdb8",
+                    "tertiary": "#715856",
+                    "surface-tint": "#775653",
+                    "on-surface": "#1e1b18",
+                    "on-tertiary-container": "#422e2b",
+                    "error": "#ba1a1a",
+                    "secondary": "#5e5f5d",
+                    "primary-fixed": "#ffdad6",
+                    "on-secondary-fixed-variant": "#464745",
+                    "surface-container-highest": "#e9e1dc",
+                    "on-primary-fixed-variant": "#5d3f3c",
+                    "on-background": "#1e1b18",
+                    "secondary-container": "#e0e0dd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "headline-xl": ["Noto Serif"],
+                    "body-lg": ["Manrope"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #fff8f5;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface shadow-[4px_0_24px_rgba(119,86,83,0.04)] flex flex-col py-8 px-4 z-50">
+<div class="mb-10 px-4">
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">Aura Admin</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mt-1 opacity-70">Studio Management</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 rounded-lg active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 rounded-lg active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-body-md">Users</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container font-bold rounded-lg px-4 py-3 mb-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span class="font-body-md">Vendors</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 rounded-lg active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-body-md">Bookings</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 rounded-lg active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="font-body-md">Payments</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 rounded-lg active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-body-md">Messages</span>
+</a>
+</nav>
+<div class="mt-auto px-4">
+<button class="w-full bg-primary text-on-primary font-label-sm text-label-sm py-4 rounded-lg shadow-sm active:scale-95 transition-all uppercase tracking-widest">
+                New Booking
+            </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="ml-64 min-h-screen">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 bg-surface/80 backdrop-blur-md z-40 flex justify-between items-center px-8">
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 group focus-within:ring-1 ring-primary/20 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md ml-2 w-full placeholder:text-on-surface-variant/50" placeholder="Search vendors..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="relative text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:opacity-70">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-error rounded-full border-2 border-surface"></span>
+</button>
+<div class="flex items-center gap-3 cursor-pointer group active:opacity-70">
+<div class="text-right">
+<p class="font-label-sm text-label-sm text-on-surface leading-none">Admin User</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-tighter mt-1">Super Admin</p>
+</div>
+<img alt="Administrator Profile" class="w-10 h-10 rounded-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all border border-surface-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaJT8yorMiQqwowk6S59C7JO6zN14-Vhf5CIjQmLMk426hvRLWJKyWCtFDc8XguZrHUcE9yQ-6fPepElQobkEHLAXSuhHUve7jsxKwn98XopxxlkRTvKdRg6ce9RIHm2Pxf_sSoNjpUWrTIT-Zg3J_G6s5FxFf9zA_L0wpnoAnFWk_a-9S6E-49llJP1tKk-g3q0IbuyPgb-_QCDafjEY28aZ5R1dgs0iMGxWxgU2i4O8nDmxiuK7BI9FVSJpRIwfq0Nb9zNoWcHBL"/>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-24 pb-16 px-10 max-w-[1400px] mx-auto">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Vendor Management</h2>
+<p class="font-body-md text-on-surface-variant mt-1 opacity-70">Oversee your curated network of luxury photography and wedding professionals.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-6 py-3 border border-error-container bg-error-container/20 text-error font-label-sm text-label-sm rounded-lg hover:bg-error-container/40 transition-colors active:scale-95">
+<span class="material-symbols-outlined text-[18px]">priority_high</span>
+                        PENDING APPROVALS (12)
+                    </button>
+<button class="flex items-center gap-2 px-6 py-3 bg-inverse-surface text-inverse-on-surface font-label-sm text-label-sm rounded-lg hover:opacity-90 transition-all shadow-sm active:scale-95">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        ADD NEW VENDOR
+                    </button>
+</div>
+</div>
+<!-- Metrics Bar -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(119,86,83,0.03)] flex flex-col gap-1 border border-surface-variant/30">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Total Vendors</span>
+<div class="flex items-end justify-between">
+<p class="font-headline-md text-headline-md text-on-surface">248</p>
+<span class="text-primary text-[12px] font-bold">+4% <span class="material-symbols-outlined text-[14px] align-middle">trending_up</span></span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(119,86,83,0.03)] flex flex-col gap-1 border border-surface-variant/30">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Verified Vendors</span>
+<div class="flex items-end justify-between">
+<p class="font-headline-md text-headline-md text-on-surface">192</p>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(119,86,83,0.03)] flex flex-col gap-1 border border-surface-variant/30">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Pending Approvals</span>
+<div class="flex items-end justify-between">
+<p class="font-headline-md text-headline-md text-error">12</p>
+<span class="material-symbols-outlined text-error text-[20px]">notification_important</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_4px_24px_rgba(119,86,83,0.03)] flex flex-col gap-1 border border-surface-variant/30">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Top Rated Vendors</span>
+<div class="flex items-end justify-between">
+<p class="font-headline-md text-headline-md text-on-surface">46</p>
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</section>
+<!-- Table Actions Filter -->
+<div class="bg-surface-container-lowest p-4 rounded-t-xl border-x border-t border-surface-variant/30 flex items-center justify-between gap-4">
+<div class="flex-1 max-w-md relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-12 pr-4 py-2 bg-surface-container-low border border-surface-variant/30 rounded-lg focus:ring-1 ring-primary/30 focus:border-primary/30 outline-none text-body-md" placeholder="Search vendors by business name..." type="text"/>
+</div>
+<div class="flex gap-3">
+<div class="relative group">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface border border-surface-variant/30 rounded-lg font-body-md text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">filter_list</span>
+                            Filter: Category
+                            <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+<div class="relative group">
+<button class="flex items-center gap-2 px-4 py-2 bg-surface border border-surface-variant/30 rounded-lg font-body-md text-on-surface-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">sort</span>
+                            Sort: Rating
+                            <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Table Body -->
+<div class="bg-surface-container-lowest border border-surface-variant/30 overflow-hidden shadow-[0_8px_32px_rgba(119,86,83,0.02)]">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low border-b border-surface-variant/30">
+<tr>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">Business</th>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">Contact</th>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">Category</th>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">Status</th>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">Rating</th>
+<th class="px-6 py-4 font-label-sm text-[11px] text-on-surface-variant uppercase tracking-widest font-bold text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant/20">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9yiUjNYt7eK3xnNt2ak8ESYe_c_mCc2J78GjkhOYbEE_umXQLPHcP56XRgN-gevqI8TH9RTMtgLy2UV2LaZYG1Ju0DvTWYwLQkK2EDq0EMQRiqNtywtaZFiCxyjRRXK2usp7wzAhH68CYbhIzyj5WD43Oe5jMPrfanBgK1tkdvyv5Vf1zaapNL_cuK7lfUyADIxo9DKkTni2O26mD7ACFpkHCuvWJtA3u0EIxEb9VImKhEGnC5NqG2cp6qiJacd7efJrsaWTQYrfI"/>
+</div>
+<div>
+<p class="font-headline-md text-[16px] text-on-surface">Serendib Studios</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant opacity-60">Colombo, LK</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-on-surface">Arjun Perera</p>
+<p class="text-[12px] text-on-surface-variant opacity-60">arjun@serendib.com</p>
+</td>
+<td class="px-6 py-5">
+<span class="bg-surface-container-highest px-3 py-1 rounded-full text-[12px] font-medium text-tertiary">Photography</span>
+<p class="text-[10px] text-primary font-bold uppercase mt-1">Premium Plan</p>
+</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-[#2e7d32] bg-[#e8f5e9] px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wide w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2e7d32]"></span>
+                                    Verified
+                                </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface text-body-md">4.9</span>
+<span class="text-on-surface-variant text-[12px] opacity-60">(124)</span>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-surface-variant rounded-lg text-on-surface-variant transition-colors" title="View Portfolio"><span class="material-symbols-outlined text-[20px]">image</span></button>
+<button class="p-2 hover:bg-surface-variant rounded-lg text-on-surface-variant transition-colors" title="Settings"><span class="material-symbols-outlined text-[20px]">settings</span></button>
+<button class="p-2 hover:bg-error/10 rounded-lg text-error transition-colors" title="Suspend"><span class="material-symbols-outlined text-[20px]">block</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAReu7onCyEJaoGi4dH8u_dmhuniMRXoLas-D_NkykYn1tTj8zRBwnT_Us373IgzlxTU4KMB6UmDxP27y-rVPwD-6ectLQy7uzhKFlBBq_uWSo0HCGWCibKJtroPoFWc94ZFVQkM1mbH2fkUZdEQpnpKGu3u1ahw4rTwt7E11RCqJ4y7I-tFf354Jp054LGwkrB25zvWlyPweImhMUwZDCHDtgkdsTBBLhj0ee0iwv3Wcq62BGYmJP2neun2mb97tLPO75hADzIxcUh"/>
+</div>
+<div>
+<p class="font-headline-md text-[16px] text-on-surface">Lumina Cinema</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant opacity-60">Kandy, LK</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<p class="text-body-md text-on-surface">Sarah Jansz</p>
+<p class="text-[12px] text-on-surface-variant opacity-60">contact@lumina.lk</p>
+</td>
+<td class="px-6 py-5">
+<span class="bg-surface-container-highest px-3 py-1 rounded-full text-[12px] font-medium text-tertiary">Videography</span>
+<p class="text-[10px] text-primary font-bold uppercase mt-1">Pro Plan</p>
+</td>
+<td class="px-6 py-5">
+<span class="flex items-center gap-1.5 text-[#ed6c02] bg-[#fff3e0] px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wide w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-[#ed6c02]"></span>
+                                    Pending
+                                </span>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface text-body-md">4.7</span>
+<span class="text-on-surface-variant text-[12px] opacity-60">(48)</span>
+</div>
+</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-[#e8f5e9] rounded-lg text-[#2e7d32] transition-colors" title="Approve"><span class="material-symbols-outlined text-[20px]">check_circle</span></button>
+<button class="p-2 hover:bg-error/10 rounded-lg text-error transition-colors" title="Reject"><span class="material-symbols-outlined text-[20px]">cancel</span></button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low/30 transition-colors group">
+<td class="px-6 py-5 border-b-0">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Ly5AuoB89CNAEoB-j37SdNtfejenKUWfIgGEIJhvgvMlfvhj3Tm5RY0f05MgrW_cW2sJfHH_NUWjgbX5ZYkwZf5NDrqLkDFzqnkkPQImF-slIXjYlW90gAsC4Fw487dxGw2h-5NE8K6oLLNrDguVY70_tjU9wi_Xk_lDCbKvdrSwQiI4ALUArzd5q_XTej0wojtXHfK-9RsZ--G421hSdfhf3idcjTL9ejSAYmcYNKeTTk6_SGSUC1MEmTh7Fxt2Y1xba94L20WA"/>
+</div>
+<div>
+<p class="font-headline-md text-[16px] text-on-surface">Velvet Frames</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant opacity-60">Galle, LK</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 border-b-0">
+<p class="text-body-md text-on-surface">Dilshan Silva</p>
+<p class="text-[12px] text-on-surface-variant opacity-60">dilshan@velvet.com</p>
+</td>
+<td class="px-6 py-5 border-b-0">
+<span class="bg-surface-container-highest px-3 py-1 rounded-full text-[12px] font-medium text-tertiary">Photography</span>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase mt-1">Basic Plan</p>
+</td>
+<td class="px-6 py-5 border-b-0">
+<span class="flex items-center gap-1.5 text-[#2e7d32] bg-[#e8f5e9] px-2.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-wide w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2e7d32]"></span>
+                                    Verified
+                                </span>
+</td>
+<td class="px-6 py-5 border-b-0">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-on-surface text-body-md">4.5</span>
+<span class="text-on-surface-variant text-[12px] opacity-60">(32)</span>
+</div>
+</td>
+<td class="px-6 py-5 text-right border-b-0">
+<div class="flex justify-end gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 hover:bg-surface-variant rounded-lg text-on-surface-variant transition-colors" title="View Portfolio"><span class="material-symbols-outlined text-[20px]">image</span></button>
+<button class="p-2 hover:bg-surface-variant rounded-lg text-on-surface-variant transition-colors" title="Settings"><span class="material-symbols-outlined text-[20px]">settings</span></button>
+<button class="p-2 hover:bg-error/10 rounded-lg text-error transition-colors" title="Suspend"><span class="material-symbols-outlined text-[20px]">block</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footer -->
+<div class="bg-surface-container-low p-4 rounded-b-xl border-x border-b border-surface-variant/30 flex items-center justify-between">
+<span class="text-body-md text-on-surface-variant opacity-70">Showing 1 to 3 of 248 vendors</span>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-surface rounded-lg text-on-surface-variant disabled:opacity-30 disabled:cursor-not-allowed">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="flex gap-1">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-on-primary font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-surface transition-colors text-on-surface-variant">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-surface transition-colors text-on-surface-variant">3</button>
+<span class="w-10 h-10 flex items-center justify-center text-on-surface-variant opacity-50">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg hover:bg-surface transition-colors text-on-surface-variant">83</button>
+</div>
+<button class="p-2 hover:bg-surface rounded-lg text-on-surface-variant">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</body></html>

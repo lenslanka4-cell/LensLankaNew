@@ -233,3 +233,30 @@
 .editorial-shadow {
   box-shadow: 0 10px 30px -10px rgba(119, 86, 83, 0.08);
 }
+
+/* ── Admin Dashboard Utilities ── */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(119, 86, 83, 0.1);
+}
+
+.ambient-shadow {
+  box-shadow: 0 4px 24px rgba(119, 86, 83, 0.04);
+}
+
+.table-row-hover:hover {
+  background-color: rgba(239, 230, 226, 0.5); /* surface-container-high with opacity */
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #d4c3c1;
+  border-radius: 10px;
+}

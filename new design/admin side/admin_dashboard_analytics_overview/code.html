@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Admin | Wedding Photographer Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Noto+Serif:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#422e2b",
+                        "on-tertiary-fixed": "#291715",
+                        "on-primary-fixed-variant": "#5d3f3c",
+                        "on-background": "#1e1b18",
+                        "surface-container-low": "#fbf2ed",
+                        "surface-tint": "#775653",
+                        "background": "#fff8f5",
+                        "surface-container": "#f5ece7",
+                        "on-tertiary-fixed-variant": "#58413f",
+                        "outline-variant": "#d4c3c1",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#775653",
+                        "surface-container-highest": "#e9e1dc",
+                        "surface-bright": "#fff8f5",
+                        "secondary-fixed-dim": "#c7c6c4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1e1b18",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#e6bdb8",
+                        "primary-container": "#b8928e",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#e1d8d4",
+                        "on-secondary-fixed-variant": "#464745",
+                        "on-secondary-fixed": "#1a1c1a",
+                        "surface": "#fff8f5",
+                        "on-surface-variant": "#504443",
+                        "inverse-on-surface": "#f8efea",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary": "#715856",
+                        "on-secondary-container": "#626361",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#b29491",
+                        "outline": "#827472",
+                        "secondary-container": "#e0e0dd",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#dfbfbc",
+                        "inverse-surface": "#34302c",
+                        "surface-variant": "#e9e1dc",
+                        "on-primary-container": "#472c29",
+                        "secondary": "#5e5f5d",
+                        "on-primary-fixed": "#2c1513",
+                        "secondary-fixed": "#e3e2e0",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#fddbd7",
+                        "surface-container-high": "#efe6e2",
+                        "primary-fixed-dim": "#e6bdb8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-xl": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fff8f5;
+            color: #1e1b18;
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(119, 86, 83, 0.1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="flex min-h-screen">
+<!-- SideNavBar (Authority Source: JSON) -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface shadow-[4px_0_24px_rgba(119,86,83,0.04)] flex flex-col py-8 px-4 z-50">
+<div class="mb-10 px-4">
+<h1 class="font-headline-md text-headline-md text-on-surface">Aura Admin</h1>
+<p class="font-body-md text-sm text-on-surface-variant">Studio Management</p>
+</div>
+<nav class="flex-grow">
+<div class="space-y-1">
+<!-- Dashboard Active -->
+<a class="flex items-center gap-3 bg-primary-container text-on-primary-container font-bold rounded-lg px-4 py-3 mb-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-body-md text-body-md">Users</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-body-md text-body-md">Vendors</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-body-md text-body-md">Bookings</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-body-md text-body-md">Payments</span>
+</a>
+<a class="flex items-center gap-3 text-on-surface-variant px-4 py-3 mb-2 hover:bg-surface-container-high transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-body-md text-body-md">Messages</span>
+</a>
+</div>
+</nav>
+<div class="mt-auto px-4">
+<button class="w-full py-3 bg-primary text-on-primary font-bold rounded-lg shadow-sm hover:opacity-90 transition-opacity active:scale-95 transition-transform">
+                New Booking
+            </button>
+<div class="mt-6 pt-6 border-t border-outline-variant flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Administrator Profile" class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged creative director in a minimalist office setting. He wears a charcoal linen shirt, reflecting the high-end editorial aesthetic of the brand. The background is softly blurred with warm lighting hitting the edges of his profile. The overall tone is sophisticated, neutral, and evokes a sense of trustworthy leadership and artistic curation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8rnHHrsNyMpV3SdIp9eqaJqe0ns1oiP3CYXxBuGRBv3HB00w03sjDJg_4GshqRur6Wf4U15rotn8EpQxpltXqFwL2RFWmNUVHpWbLhCnDikBnitrg9dkahpuyaBrgaNYyYcGfrpz7JOMnwXL_vhZhutvsjjXLXUGdObtmp2WHXfRznl9HPiYcY2VyxdPv5P5SHsZJRHtsXZZ3g1cjeHVTwTGT-v6NeBP7jpo8DZHLISuTPtL2msMXBSn7D4rS8_5m1BwgLOqfXx1j"/>
+</div>
+<div>
+<p class="font-body-md text-sm font-bold text-on-surface">Julian Black</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant tracking-wider">LOGOUT</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-grow ml-64 min-h-screen bg-background flex flex-col">
+<!-- TopNavBar (Authority Source: JSON) -->
+<header class="h-16 flex justify-between items-center px-gutter sticky top-0 bg-surface/80 backdrop-blur-md z-40">
+<div class="flex items-center w-1/3">
+<div class="relative w-full max-w-sm">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-xl font-body-md text-sm focus:ring-1 focus:ring-primary-container" placeholder="Search accounts, transactions, messages..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="relative p-2 text-on-surface-variant hover:text-primary transition-colors active:opacity-70">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full border-2 border-surface"></span>
+</button>
+<div class="flex items-center gap-2 cursor-pointer active:opacity-70">
+<span class="font-body-md text-sm font-medium text-on-surface">Workspace Settings</span>
+<span class="material-symbols-outlined text-sm" data-icon="settings">settings</span>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="p-gutter max-w-container-max mx-auto w-full space-y-gutter">
+<!-- Header -->
+<div class="flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Platform Overview</h2>
+<p class="font-body-md text-on-surface-variant">Real-time metrics for your creative studio network.</p>
+</div>
+<div class="flex gap-3">
+<button class="px-4 py-2 bg-surface border border-outline-variant text-on-surface font-body-md text-sm rounded-lg hover:bg-surface-container-low transition-colors">Export Data</button>
+<button class="px-4 py-2 bg-on-surface text-surface font-body-md text-sm rounded-lg hover:opacity-90 transition-opacity">View Live Site</button>
+</div>
+</div>
+<!-- Top Stats Row -->
+<div class="grid grid-cols-1 md:grid-cols-5 gap-gutter">
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between hover:shadow-[0_8px_30px_rgb(119,86,83,0.06)] transition-all">
+<span class="font-label-sm text-on-surface-variant">TOTAL USERS</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="font-headline-md text-3xl text-on-surface">12.4k</span>
+<span class="text-xs text-primary font-bold mb-1">+4.2%</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between hover:shadow-[0_8px_30px_rgb(119,86,83,0.06)] transition-all">
+<span class="font-label-sm text-on-surface-variant">PHOTOGRAPHERS</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="font-headline-md text-3xl text-on-surface">842</span>
+<span class="text-xs text-primary font-bold mb-1">+1.5%</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between hover:shadow-[0_8px_30px_rgb(119,86,83,0.06)] transition-all">
+<span class="font-label-sm text-on-surface-variant">TOTAL BOOKINGS</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="font-headline-md text-3xl text-on-surface">3.8k</span>
+<span class="text-xs text-primary font-bold mb-1">+12%</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl flex flex-col justify-between hover:shadow-[0_8px_30px_rgb(119,86,83,0.06)] transition-all">
+<span class="font-label-sm text-on-surface-variant">TOTAL REVENUE</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="font-headline-md text-3xl text-on-surface">$1.2M</span>
+<span class="text-xs text-primary font-bold mb-1">+8.4%</span>
+</div>
+</div>
+<div class="glass-card p-6 rounded-xl border-l-4 border-primary bg-primary-container/10 flex flex-col justify-between">
+<span class="font-label-sm text-primary">PENDING REQUESTS</span>
+<div class="mt-4 flex items-end gap-2">
+<span class="font-headline-md text-3xl text-on-primary-container">48</span>
+<span class="material-symbols-outlined text-primary" data-icon="bolt">bolt</span>
+</div>
+</div>
+</div>
+<!-- Analytics Chart -->
+<div class="glass-card p-8 rounded-xl">
+<div class="flex justify-between items-center mb-10">
+<h3 class="font-headline-md text-xl">Monthly Activity Growth</h3>
+<div class="flex gap-2 bg-surface-container rounded-lg p-1">
+<button class="px-3 py-1 text-xs font-bold bg-white rounded shadow-sm text-on-surface">Activity</button>
+<button class="px-3 py-1 text-xs font-bold text-on-surface-variant hover:text-on-surface">Revenue</button>
+</div>
+</div>
+<div class="h-64 flex items-end gap-4 w-full px-2">
+<div class="flex-grow flex items-end gap-2 h-full">
+<!-- Simplified bar representation for minimalist UI -->
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[40%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[55%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[45%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[70%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[60%]"></div>
+<div class="flex-1 bg-primary-container rounded-t-lg h-[85%] relative group">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] px-2 py-1 rounded hidden group-hover:block">$142k</div>
+</div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[75%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[90%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[65%]"></div>
+<div class="flex-1 bg-surface-container-highest hover:bg-primary-container transition-colors rounded-t-lg h-[80%]"></div>
+</div>
+</div>
+<div class="flex justify-between mt-4 px-2 text-[10px] font-label-sm text-on-surface-variant opacity-60">
+<span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span>
+</div>
+</div>
+<!-- Middle Row: Recent Bookings & Activities -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Recent Bookings Table -->
+<div class="lg:col-span-2 glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="p-6 border-b border-outline-variant flex justify-between items-center">
+<h3 class="font-headline-md text-xl">Recent Bookings</h3>
+<button class="text-sm font-bold text-primary hover:underline">View All</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">
+<tr>
+<th class="px-6 py-4">Client</th>
+<th class="px-6 py-4">Photographer</th>
+<th class="px-6 py-4">Event Date</th>
+<th class="px-6 py-4">Amount</th>
+<th class="px-6 py-4">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-body-md text-sm font-bold">Eleanor &amp; James</span>
+<span class="text-xs text-on-surface-variant">Wedding Photography</span>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md text-sm">Aiden Thorne</td>
+<td class="px-6 py-4 font-body-md text-sm">Oct 12, 2024</td>
+<td class="px-6 py-4 font-body-md text-sm">$4,200</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 text-[10px] font-bold bg-[#e1f5fe] text-[#01579b] rounded-full">Confirmed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-body-md text-sm font-bold">Sophia Martinez</span>
+<span class="text-xs text-on-surface-variant">Engagement Shoot</span>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md text-sm">Elena Rossi</td>
+<td class="px-6 py-4 font-body-md text-sm">Nov 04, 2024</td>
+<td class="px-6 py-4 font-body-md text-sm">$1,500</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 text-[10px] font-bold bg-[#fff9c4] text-[#f57f17] rounded-full">Pending</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-body-md text-sm font-bold">Liam &amp; Noah</span>
+<span class="text-xs text-on-surface-variant">Full Day Coverage</span>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md text-sm">Marcus Grey</td>
+<td class="px-6 py-4 font-body-md text-sm">Dec 15, 2024</td>
+<td class="px-6 py-4 font-body-md text-sm">$6,800</td>
+<td class="px-6 py-4">
+<span class="px-3 py-1 text-[10px] font-bold bg-error-container text-on-error-container rounded-full">Cancelled</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Recent Activities Feed -->
+<div class="glass-card rounded-xl p-6 flex flex-col">
+<h3 class="font-headline-md text-xl mb-6">Recent Activities</h3>
+<div class="space-y-6 flex-grow">
+<div class="flex gap-4">
+<div class="mt-1 w-2 h-2 rounded-full bg-primary flex-shrink-0"></div>
+<div>
+<p class="text-sm text-on-surface"><strong>New Application:</strong> Clara Vance applied as a Luxury Photographer.</p>
+<p class="text-[10px] font-label-sm text-on-surface-variant mt-1">2 MINUTES AGO</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1 w-2 h-2 rounded-full bg-on-surface-variant flex-shrink-0"></div>
+<div>
+<p class="text-sm text-on-surface"><strong>Payment Processed:</strong> $4,200 payout to Aiden Thorne.</p>
+<p class="text-[10px] font-label-sm text-on-surface-variant mt-1">1 HOUR AGO</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1 w-2 h-2 rounded-full bg-primary flex-shrink-0"></div>
+<div>
+<p class="text-sm text-on-surface"><strong>Portfolio Updated:</strong> Elena Rossi added 12 new images to 'Editorial Bloom'.</p>
+<p class="text-[10px] font-label-sm text-on-surface-variant mt-1">4 HOURS AGO</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1 w-2 h-2 rounded-full bg-error flex-shrink-0"></div>
+<div>
+<p class="text-sm text-on-surface"><strong>System Alert:</strong> API Rate limit reached for Instagram integration.</p>
+<p class="text-[10px] font-label-sm text-on-surface-variant mt-1">12 HOURS AGO</p>
+</div>
+</div>
+</div>
+<button class="mt-6 py-3 w-full border border-outline-variant rounded-lg text-sm font-bold text-on-surface hover:bg-surface-container-high transition-colors">Show More Activity</button>
+</div>
+</div>
+<!-- Notifications Panel -->
+<div class="glass-card rounded-xl overflow-hidden mb-12">
+<div class="px-6 py-4 bg-surface-container-high flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="campaign">campaign</span>
+<h3 class="font-headline-md text-lg">System Alerts</h3>
+</div>
+<span class="bg-primary text-on-primary text-[10px] font-bold px-2 py-0.5 rounded">3 NEW</span>
+</div>
+<div class="divide-y divide-outline-variant/30">
+<div class="p-6 flex items-start justify-between bg-primary-container/5">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="font-body-md text-sm font-bold text-on-surface">Photographer Background Checks Pending</p>
+<p class="text-sm text-on-surface-variant">There are 15 new vendor applications awaiting mandatory background verification checks.</p>
+</div>
+</div>
+<button class="text-xs font-bold text-primary px-3 py-1 border border-primary/20 rounded hover:bg-primary/5 transition-colors">REVIEW NOW</button>
+</div>
+<div class="p-6 flex items-start justify-between">
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="cloud_sync">cloud_sync</span>
+</div>
+<div>
+<p class="font-body-md text-sm font-bold text-on-surface">Scheduled Maintenance: Studio Portal</p>
+<p class="text-sm text-on-surface-variant">System maintenance is scheduled for Sunday, October 20th, from 02:00 to 04:00 UTC.</p>
+</div>
+</div>
+<button class="text-xs font-bold text-on-surface-variant px-3 py-1 border border-outline-variant rounded hover:bg-surface-container-low transition-colors">DISMISS</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>
