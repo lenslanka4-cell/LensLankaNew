@@ -28,7 +28,7 @@ export default function MessagesPage() {
             <div className="p-4 border-b border-outline-variant bg-surface-container-low cursor-pointer hover:bg-surface-variant transition-colors">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-                   <img alt="Aura Studios" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                   <img alt="Aura Studios" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between items-center mb-1">
@@ -67,7 +67,7 @@ export default function MessagesPage() {
                 <span className="material-symbols-outlined">arrow_back</span>
               </button>
               <div className="w-10 h-10 rounded-full overflow-hidden">
-                <img alt="Aura Studios" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                <img alt="Aura Studios" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" />
               </div>
               <div>
                 <h3 className="font-bold text-on-surface">Aura Studios</h3>
@@ -94,7 +94,7 @@ export default function MessagesPage() {
 
             <div className="flex gap-4">
                <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 mt-auto">
-                <img alt="Aura Studios" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                <img alt="Aura Studios" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" />
               </div>
               <div className="bg-surface-container-high text-on-surface p-4 rounded-t-xl rounded-br-xl max-w-[80%] shadow-sm">
                 <p>Hello Elena! Yes, we have been working on it. We&apos;ve sent the moodboard for your engagement shoot to your email just now. Let us know your thoughts!</p>

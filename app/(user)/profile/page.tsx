@@ -19,7 +19,7 @@ export default function UserProfilePage() {
             <div className="flex flex-col md:flex-row items-center gap-6 md:gap-8 mb-8 p-6 md:p-8 bg-surface-container shadow-sm rounded-xl">
               <div className="relative group">
                 <div className="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden border-4 border-white shadow-sm">
-                  <img alt="Profile Avatar" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                  <img alt="Profile Avatar" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80" />
                 </div>
                 <button className="absolute bottom-0 right-0 bg-primary text-white p-1.5 md:p-2 rounded-full shadow-lg hover:scale-105 transition-transform">
                   <span className="material-symbols-outlined text-[16px] md:text-[18px]">photo_camera</span>
@@ -108,7 +108,7 @@ export default function UserProfilePage() {
         <aside className="lg:col-span-4 space-y-8 mt-12 lg:mt-0">
           <div className="bg-surface-container-high p-8 rounded-xl shadow-sm">
             <div className="aspect-[1.31] mb-6 overflow-hidden rounded-lg">
-              <img alt="Wedding Inspiration" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+              <img alt="Wedding Inspiration" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" />
             </div>
             <h5 className="font-headline-md text-headline-md text-primary mb-3">Your Wedding Timeline</h5>
             <div className="space-y-4">

@@ -28,7 +28,7 @@ export default function AdminHeader({ collapsed }: { collapsed: boolean }) {
           <img 
             alt="Administrator Profile" 
             className="w-10 h-10 rounded-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all border border-surface-variant" 
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9Ab2enJrOvukxV4xWBnqLp4m14SqHxqF2crejNv5OOHL4awnc2-eRtrUTu40NbR_XknDUpDmRB8oavYxjuRFbBbrWoB3GeCFpIjyfxK39sbELCScOfc7yTM-4Yvt5mXu5v7nm-lPB80ACcdpKf5fMWOJNqKUZwLxyI3DBKcHjdIivdIXGpJdowC1J_ZWj-wWmd3TpuVEo9ei3vfuZJqzidEVI43iMhtltT8KlKCjPF00prQspWZV-5r7ZFQyc-16ud9cIs7eyi4Nt"
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
           />
         </div>
       </div>

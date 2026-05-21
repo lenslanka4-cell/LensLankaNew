@@ -97,7 +97,7 @@ export default function UsersPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <img className="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwnBU4CJB6FItgFG_ePEEvpdcOFnQe1K8-YIc_RDimkqU8kJk-ubFvCjNSnZGk0YAQ0Qz3XPy9N897JzbYCMUA4roOBRAxG7R1X4kI1XhBkfcpVFXTDur3mKDWqWNQvQEE3x9OZuswSr-26mWjYWSKT0yH3_3A6yEPO9n-OYTwCsO6vOdCl2saAjnq6xjVSTY7wNH8MMiE0FC2vNbryvlg5HbpaDznDM5hep-boxn5vYTXbapHT0zqSB4b-eTy-lELlrSUmM4sr0QD" alt="Amara Sterling" />
+                  <img className="w-10 h-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Amara Sterling" />
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Amara Sterling</p>
                     <p className="font-label-sm text-[10px] text-primary uppercase tracking-tighter">Premium Couple</p>
@@ -132,7 +132,7 @@ export default function UsersPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <img className="w-10 h-10 rounded-full object-cover grayscale-[30%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwJ-rLouaNEQRf0AU8TnTSAA6i-vcIpdOBbMsR0ycCwyOx3YG34I0brVR2XjWd9dxjHJHdwSwtGP2Mz_eP_eoy95TpmE8BGWS0ByZQjUGFMmUzZk6rwt7ackzw5b65vTDfuzJ9KRMa_8zrc6bHBZKst7TND7d8VEoLCacRVLY-As2w1_GgNaPEXtNOCOIdEUSAxMY9TDwqTHPtfS7guaJDeyyfkDQWMRO6Pv7aB5nO6-3OD46KM6eyQ6y3KQFAmf8pIecVoCJEpu10" alt="Julian Thorne" />
+                  <img className="w-10 h-10 rounded-full object-cover grayscale-[30%]" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80" alt="Julian Thorne" />
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Julian Thorne</p>
                     <p className="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-tighter opacity-60">Elite Vendor</p>
@@ -167,7 +167,7 @@ export default function UsersPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <img className="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKPmnb8eY8nry1LVgqbflkX8pYMahRdXhcontBNpp7HoTIwcrlsGq0Zr_Vz1t4Bjw01XPQPHf9sKXp3-klIX8tDEW_jxe8EhDLfnvdGAgDpBKJ-_Hr6pL3j7PkgiH5hzcUzJ4FStOcnVREnOOY9t4XXu4CLw4-BhPeW3EoKALtrQGRBhOLR0-__7qUkcQjmJpjzoNM8Sr9eS4OzPz7xUJ7wIhKOtASPyeJziTelBzeKBRjgaBZomvV2MAVjkiTgEjYG6SSWV9Swx39" alt="Elena Rossi" />
+                  <img className="w-10 h-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80" alt="Elena Rossi" />
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Elena Rossi</p>
                     <p className="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-tighter opacity-60">Guest User</p>
@@ -202,7 +202,7 @@ export default function UsersPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group border-b-0">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <img className="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9KQOGVFPtZF05iRWbyX49ATKPDL1UVckhPxEo06azrLWywZxmmtHYeDn86bXuf10Akh_eVGzT8uMxP5c3ASKNtNFcClJrCijzCjGIion4POW4gIW7IWwi_OpcFQHHP-iE8xnLZtQKPxv8vBKV2X4theKOOsK5ilNwj0QvA4qZ5cwkzOkwvDQNRfYc-d0cejh4ToJkKXY_JfRhGkK2HUTMtDpwIUoDsosmnMth0saE_2a1o38MwyDvwY40Ax1Fq2v1k7iRIyzYaYTT" alt="Marcus Chen" />
+                  <img className="w-10 h-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" alt="Marcus Chen" />
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Marcus Chen</p>
                     <p className="font-label-sm text-[10px] text-primary uppercase tracking-tighter">Premium Vendor</p>

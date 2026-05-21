@@ -46,7 +46,7 @@ const AboutSection = () => (
         <img
           className="w-full h-full object-cover rounded-xl soft-shadow"
           alt="Curating Art"
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtUFCYBgSHV49hPg4Rp0Ll4f9cTBl0cdAA4dm3KjUCY6FShde9YQIpX1AFmBtJmbpXT_HZndvz-SYg48m0avdH5qCtALhZsKqTiIjZz-sRIL774zpzTYaWwzcIKWBowDnR-P-hyebAuWpWUIqYtkGqPdyHGPcsRjJm66Y0v8jEgMKpPUiO3ZHyAkkqZ45TLwyskFVm1CnwDcmpAFPkoTcpG5GYE_qoqYKcBEyvMKooRg669KmRFLwqRlBO2H5e_2Lq3ChIPxFz3ttN"
+          src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80"
         />
       </div>
     </div>
@@ -65,22 +65,22 @@ const Categories = () => (
           {
             title: "Fine Art",
             label: "Atmospheric",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuCOBAHLomKodMFaf_Hu9jkRdhkR4hFxYzq3B6zoGx4MET9buvL72tb7EMoKpLVdaIU1xh_uEvajB87pTb1tMSvT0aGcaZozwl5T-8Mqir8oaiGMndgzvAvh_r7_a9a3w_8S8jrdYBWJB_H6jLr31gJVB6V3FQYCVgG4h9KLazT5F1ULYnykesXzfNVjG3X-t0cjiSUVc3knRUdPd5Qw6kjRmwdj8vFR6s_v-jOw--t2PYFrZtOtvF2hGB54l5rePTSewJvMcxZcwzFV",
+            src: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80",
           },
           {
             title: "Documentary",
             label: "Authentic",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuAqUvRwepvv5H0auG-lMDNm7xraLFM5CqFO8m4S8YF6cD0cTE2NvZDw0GH67l6Ia3qHScoHQC1SOTOASvcAihBiRM0JbP0KjHFCrge00_ZvMmU8i_evkEFcb4I_JNZDZNP12we3dNmlJ0zUXCuKjZNuEtW4zROUkj7yfSX4Zf9bJhZFcty3cTUsg2k5_9pax6-kG-ckOJGc_93cY5tGlvSJTmNsUqf5KVDi9Q3woh24AdQCV_oRBU7RZF7QqXyLGIgDBclQWAx4zytb",
+            src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80",
           },
           {
             title: "Destination",
             label: "Global",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuD_UAj_GBZpcf-jDkaqobuBlMc-k5REXmNoBhZvWZc4UsKEnDvk9AYBwtN3rBn5D8M_E2g1SlCaqT4A7MNw78v3msdIvhpKxOS2C4SiZMGNJx56ycq-73eMu4EaANuVH-azHcqf1YcS69nxHhb5jcLo8m4KJ4rzFtryCVhWvWjqLggT9Nl7vfB3kh2qxqQHC8gyv-2c_GASdmSO-_o6vbZSXErVa_JbjhHfCl8GbV-pMho71isXUAmCZvzf5NnqgGQHRY2KZvhymIPX",
+            src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
           },
           {
             title: "Modern",
             label: "Sleek",
-            src: "https://lh3.googleusercontent.com/aida-public/AB6AXuC2dqXmqCQLCAf-IuDw2qm-k7W8ItYVOX2uIzIkm9wLq_Ss3qpOYgNdGUFRg3-fZ6pic5oPCCgQahlAHgVzp-z1rgHCCO_3h1IUaNgXS5kK2le-zEly1rU9MnFgv1UHpf6Opn-bg8Mtqw2_1MmweNEqvqZUBd9o1XYMHbR83zkHRA-8hOnQiAikd1t0DgTjhBPTGf3vktMEpIcc47gGDJVe0oWiQfLPMSngaK2B_2AdsYO4MzhXpsPJf82PobWCp_JF94UIjDKa52B3",
+            src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80",
           },
         ].map((cat, i) => (
           <div key={i} className="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
@@ -103,7 +103,7 @@ const rankingsData: VendorCardData[] = [
     reviews: "124",
     location: "Colombo",
     price: "LKR 75,000+",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBhUxRz9iLa9x2hwo6ltDZfaU6hZ_muXrJngL6_rXPAX6KXrko5QpVB-LKQzVrB0pmMaCUYSVkxTj_v0NPawjQHzxkzNzgf-4AILbdhwudX6C4cfsO3MJJAQQSiwr1yRDUfXKRpfP1hVQ2UiBC4VXuvqDm9IKmzzFYT2Tjsz0tNf0eB-U0QIcVBw_YyFRixSULgXOGECcAJL4sJ_pdBH9VSqH6ABIf7khhtIthb5Z31tdjGYyrQ1l0iwuBf2beCTzbxOznhtWubKu-C",
+    src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/1",
   },
   {
@@ -112,7 +112,7 @@ const rankingsData: VendorCardData[] = [
     reviews: "98",
     location: "Kandy",
     price: "LKR 60,000+",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDQJ6edFY1-jHDNJ_6k4cLTlcCBoUOwJ8sRPRWlJe2hue-wJkZsL3qQR9-mPnjXahv4xfjP5jSCiqUNHE3aGci7Jkdx6SmeouB02tp4JQEwhoHVk8GsFQYUydjKXfYJuK2lS3dRBa5t19hM1vsj7c0-yYEuLsZ5WR35SdMW4tc_nPII8u7UsDejHM6xaQKVUx580DENutrukKsVvlwNMmGRpZlWwkxPVqZXlePbrgZgcyd2a5VdsCjiHvDJTLev7BSvkKF6DHQ69Seo",
+    src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/2",
   },
   {
@@ -121,7 +121,7 @@ const rankingsData: VendorCardData[] = [
     reviews: "76",
     location: "Galle",
     price: "LKR 100,000+",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK",
+    src: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/3",
   },
   {
@@ -130,7 +130,7 @@ const rankingsData: VendorCardData[] = [
     reviews: "76",
     location: "Galle",
     price: "LKR 100,000+",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDI8cWjxxDpC6pjpOlZyOUqBR8OmmEORUJKT4W0V12qt-khtowj4E7NF5xpzhXk0Hbvx_JXgx6hR0pfR63g-w-ockZAYY5--g4Q-znA-E9LfDdZcI5mOlB7QvmuF6hFEzPrEexaXCjivtfJQB3r6c-kcfnqpUuNWvlU-Vrx1cWNWFKTDLZ1yXgn5WLDygsTtI6u7Lb6RNeE13uJ5DxMHjRLmISaO_KhpNKlGFcOBFEz6UrQe4HwpWWXb0fK_J1sR1NMZyPr0Po1uqSK",
+    src: "https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/4",
   },
 ];
@@ -182,25 +182,25 @@ const testimonials = [
     quote: "\"Finding Aura Studios through this platform was a dream. The process was so seamless, and our photos are truly works of art.\"",
     name: "Sarah & James",
     date: "June 2023",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDt6QJWfr4M-YmWGgu0T0Q28_srwnezWDDRhKpDIeH2JEnXlE_DS1W7m49Cd-lT3uyJaF4QwSFVMiVVNL5AuKmemTRgw5RuTq__cgQQ11iXT4pQIrvD0ma-7x04GgCxnilaiiHR8igO8VZJsbp6vh1J00cK8-qMLxwNF0VkvIFuAQ-_cjavfL6meW9Txm-tycY6BQYA2fKEwJUUiTqru1IkBI6_PRmCxwrZPIUGVIM8yFOvMw0SuRWGhB-Uj7ePsThfE4LiJRg_ntNu"
+    src: "https://images.unsplash.com/photo-1607198179219-c6e7a27eb6df?auto=format&fit=crop&w=800&q=80"
   },
   {
     quote: "\"We wanted something modern yet timeless. The curated categories helped us find Luminary Collective, and we couldn't be happier.\"",
     name: "Michael & Elena",
     date: "August 2023",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-nU8YBZsEAIaQ3Z7K7jmiTbwVaRWOfSHxueyybVkBxP3q1HTNsbvji9ineTqbLnzNPDX0DGaVousm9mgSKluVXI5K_qzTuh-5FndLBC0dAzdb4NnQyj7vPQIrm_IqkWRvlOGbTlux8ZAQuVMSWAv4E2dAo6k1HczJ2ZOdkIbwWeA0SQs3GekWh1jE_pF3dOGCYI524Apjk-wxMcaaMGsjsJ_0p0dbet_BZ_cxARKYI2Pkqj7ka2XRTX5XCrOhLHXHEGUt3n_Wk63"
+    src: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80"
   },
   {
     quote: "\"Every moment was captured beautifully. The attention to detail and artistic vision exceeded our wildest expectations.\"",
     name: "David & Priya",
     date: "November 2023",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuDt6QJWfr4M-YmWGgu0T0Q28_srwnezWDDRhKpDIeH2JEnXlE_DS1W7m49Cd-lT3uyJaF4QwSFVMiVVNL5AuKmemTRgw5RuTq__cgQQ11iXT4pQIrvD0ma-7x04GgCxnilaiiHR8igO8VZJsbp6vh1J00cK8-qMLxwNF0VkvIFuAQ-_cjavfL6meW9Txm-tycY6BQYA2fKEwJUUiTqru1IkBI6_PRmCxwrZPIUGVIM8yFOvMw0SuRWGhB-Uj7ePsThfE4LiJRg_ntNu"
+    src: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80"
   },
   {
     quote: "\"The entire experience was magical from start to finish. Our gallery tells the story of our day perfectly.\"",
     name: "Rachel & Thomas",
     date: "February 2024",
-    src: "https://lh3.googleusercontent.com/aida-public/AB6AXuBF-nU8YBZsEAIaQ3Z7K7jmiTbwVaRWOfSHxueyybVkBxP3q1HTNsbvji9ineTqbLnzNPDX0DGaVousm9mgSKluVXI5K_qzTuh-5FndLBC0dAzdb4NnQyj7vPQIrm_IqkWRvlOGbTlux8ZAQuVMSWAv4E2dAo6k1HczJ2ZOdkIbwWeA0SQs3GekWh1jE_pF3dOGCYI524Apjk-wxMcaaMGsjsJ_0p0dbet_BZ_cxARKYI2Pkqj7ka2XRTX5XCrOhLHXHEGUt3n_Wk63"
+    src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
   }
 ];
 

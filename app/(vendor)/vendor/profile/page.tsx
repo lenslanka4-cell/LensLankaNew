@@ -144,17 +144,17 @@ function PortfolioSection() {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
         {/* Image 1 */}
         <div className="relative group aspect-square overflow-hidden rounded-xl bg-surface-container-highest">
-          <img alt="Wedding Portrait" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwcjQpTG6GefHoShcwz1DP33VzfHm5T1sv4DV6EQXPVaEuJv-Y6Pbk3u6VSzVIRoiOEs8inqqUY53VVugLqotGQwWkQrusJCrvCTwt5HZMn3ksJLQ550pg_92fszT8mVtAZx3wkKaDoslVySHP_mLly_Ohd3iuKh2Bi5HArfZl9TBfId9uM5RoyTBr-Ra4YGBKUXJJvzwlj1S8NJZYWDCVnXIn2wF7sozNQyFfk1ciBiSQJGYb9357dLwkBR2WfCNM6jhlyeX3zTMj" />
+          <img alt="Wedding Portrait" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80" />
           <PortfolioOverlay />
         </div>
         {/* Image 2 - tall */}
         <div className="relative group aspect-[3/4] md:row-span-2 overflow-hidden rounded-xl bg-surface-container-highest">
-          <img alt="Beach Wedding" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvQg7e3VyCuzivAsH2EXf4Q_ZmbTfgicG8jDBVuVQtbyR3XZuGSrNNZfca6m-a7AnaRRMOt0-DYc-VjmufKRfgFej0dvlqb0VRZIpVa7eJRTblNVZrdghq8P2CZoCGZVjtxNI11lW80DqRNwbTlArfZ1AV1w906ACK2C131AnPupL-mVKX_K7sdEQpUJE9UVp2dy8ohgaaUYnJwvYzHU4GuHQQ2tx9MHhreJ--TH-kJtLz2LG2QhsunqARFQuD8XNjXKhSSvV7LMxo" />
+          <img alt="Beach Wedding" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" />
           <PortfolioOverlay />
         </div>
         {/* Video Preview */}
         <div className="relative group aspect-square overflow-hidden rounded-xl bg-surface-container-highest flex items-center justify-center">
-          <img alt="Video" className="absolute inset-0 w-full h-full object-cover blur-[2px] opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8OggajLXU0e3VCxQoPQlJ6sbtVpfEszFl1_ty3QTApdKHfp_olKYh-JqyRIVxju12T3465URW25pORWqrqDeshVPVm2ILpDijM3jCsHOWSCUTSvTPgjN2TbNpSdBfFblKFikXkeht4NyEDVraj-kZttB94PbM97a46tzKUyAu4xBa1IpaLQHmI2QfrnCRd--uTiTw7wJ7hU65xfQBQk5IsLIEVJ4ZLAovsYpQaq382vzmGMlHQ4ShJTv9B5aFR3wgV3iTsrztlEFv" />
+          <img alt="Video" className="absolute inset-0 w-full h-full object-cover blur-[2px] opacity-60" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80" />
           <span className="material-symbols-outlined text-white text-6xl relative z-10 drop-shadow-lg">play_circle</span>
         </div>
         {/* Add Highlight */}

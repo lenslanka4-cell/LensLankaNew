@@ -29,7 +29,7 @@ export default function VendorMessagesPage() {
             <div className="p-4 border-b border-outline-variant bg-surface-container-low cursor-pointer hover:bg-surface-variant transition-colors">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-                  <img alt="Dilini Perera" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                  <img alt="Dilini Perera" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between items-center mb-1">
@@ -85,7 +85,7 @@ export default function VendorMessagesPage() {
                 <span className="material-symbols-outlined">arrow_back</span>
               </button>
               <div className="w-10 h-10 rounded-full overflow-hidden">
-                <img alt="Dilini Perera" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                <img alt="Dilini Perera" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" />
               </div>
               <div>
                 <h3 className="font-bold text-on-surface">Dilini Perera</h3>
@@ -106,7 +106,7 @@ export default function VendorMessagesPage() {
             {/* Incoming message (from couple) */}
             <div className="flex gap-4">
               <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 mt-auto">
-                <img alt="Dilini" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                <img alt="Dilini" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" />
               </div>
               <div className="bg-surface-container-high text-on-surface p-4 rounded-t-xl rounded-br-xl max-w-[80%] shadow-sm">
                 <p>Hi Aura Studios! We loved your portfolio. Are you available for a wedding in Galle next December? We&apos;re looking for a fine art style coverage.</p>

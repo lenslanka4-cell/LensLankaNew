@@ -97,7 +97,7 @@ export default function AdminVendorsPage() {
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9yiUjNYt7eK3xnNt2ak8ESYe_c_mCc2J78GjkhOYbEE_umXQLPHcP56XRgN-gevqI8TH9RTMtgLy2UV2LaZYG1Ju0DvTWYwLQkK2EDq0EMQRiqNtywtaZFiCxyjRRXK2usp7wzAhH68CYbhIzyj5WD43Oe5jMPrfanBgK1tkdvyv5Vf1zaapNL_cuK7lfUyADIxo9DKkTni2O26mD7ACFpkHCuvWJtA3u0EIxEb9VImKhEGnC5NqG2cp6qiJacd7efJrsaWTQYrfI" alt="Serendib Studios" />
+                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Serendib Studios" />
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Serendib Studios</p>
@@ -140,7 +140,7 @@ export default function AdminVendorsPage() {
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAReu7onCyEJaoGi4dH8u_dmhuniMRXoLas-D_NkykYn1tTj8zRBwnT_Us373IgzlxTU4KMB6UmDxP27y-rVPwD-6ectLQy7uzhKFlBBq_uWSo0HCGWCibKJtroPoFWc94ZFVQkM1mbH2fkUZdEQpnpKGu3u1ahw4rTwt7E11RCqJ4y7I-tFf354Jp054LGwkrB25zvWlyPweImhMUwZDCHDtgkdsTBBLhj0ee0iwv3Wcq62BGYmJP2neun2mb97tLPO75hADzIxcUh" alt="Lumina Cinema" />
+                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" alt="Lumina Cinema" />
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Lumina Cinema</p>
@@ -182,7 +182,7 @@ export default function AdminVendorsPage() {
               <td className="px-3 md:px-6 py-3 md:py-5 border-b-0">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Ly5AuoB89CNAEoB-j37SdNtfejenKUWfIgGEIJhvgvMlfvhj3Tm5RY0f05MgrW_cW2sJfHH_NUWjgbX5ZYkwZf5NDrqLkDFzqnkkPQImF-slIXjYlW90gAsC4Fw487dxGw2h-5NE8K6oLLNrDguVY70_tjU9wi_Xk_lDCbKvdrSwQiI4ALUArzd5q_XTej0wojtXHfK-9RsZ--G421hSdfhf3idcjTL9ejSAYmcYNKeTTk6_SGSUC1MEmTh7Fxt2Y1xba94L20WA" alt="Velvet Frames" />
+                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1607198179219-c6e7a27eb6df?auto=format&fit=crop&w=800&q=80" alt="Velvet Frames" />
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Velvet Frames</p>

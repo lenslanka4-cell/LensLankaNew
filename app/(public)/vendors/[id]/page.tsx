@@ -56,7 +56,7 @@ export default function PhotographerProfilePage() {
           
           <div className="lg:col-span-5 order-1 lg:order-2 flex justify-center">
             <div className="aspect-[4/4] relative rounded-xl overflow-hidden soft-shadow max-w-sm w-full">
-              <img alt="Aura Studios lead photographer" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+              <img alt="Aura Studios lead photographer" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" />
             </div>
           </div>
         </section>
@@ -71,7 +71,7 @@ export default function PhotographerProfilePage() {
             {/* Large Vertical */}
             <div className="break-inside-avoid group cursor-pointer">
               <div className="relative rounded-xl overflow-hidden bg-surface-container-high aspect-[2/3]">
-                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGngJwN0y1BtYamdKKj58pfgLw73pfMfwrkpSJcRAyyXCo0Q1gkhtU7Rvl521w7AcJYaoG0empdlkV4tvAUyauStuKGxJ2gOCJrOz7aI_Zm2iQpVaZDrcnRneNiP4d-Oo-vHO5DbGuQva5NvKVm9c11dqyzw_WW2RCCQi9G7J3sCFzVje0TeTIk0nM11Zhz8Hj8faAdYYMQM87FlycAL6J3645DlyJf00huBYPoyuu-kxNOgOjwKmQvlocz56m-RAodu0u6ymR8_4t" />
+                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1607198179219-c6e7a27eb6df?auto=format&fit=crop&w=800&q=80" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
                   <h3 className="text-white font-headline-md">Anura &amp; Kavindi</h3>
                   <p className="text-white/80 font-label-sm">Galle Fort, 2023</p>
@@ -82,28 +82,28 @@ export default function PhotographerProfilePage() {
             {/* Landscape */}
             <div className="break-inside-avoid group cursor-pointer">
               <div className="relative rounded-xl overflow-hidden bg-surface-container-high aspect-[3/2]">
-                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALiI8mFMieojn6X0W4K837vwTBeoiZL3G2FhQegfsOFTx-N_ussd3osGkB2apIzFLb6Px0SqKS5TLJdLVVktDI7pofjc2sF_oQ8wqKu4v4okhusxf4ALy1EhPOzthO0lrio6SNMQbE5BnbBcGOTXK7QB1-NXqWqM0csHolBrhuGfBo0-BxN31ESXL8OnsqeA5MgwCOLbl41DPa9a39UC4aApMghIA0INHDXDGk2c4lsmzhyk7W0YKYcBSVMVfIFCz-ajx2xNg8qXxu" />
+                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80" />
               </div>
             </div>
 
             {/* Standard Vertical */}
             <div className="break-inside-avoid group cursor-pointer">
               <div className="relative rounded-xl overflow-hidden bg-surface-container-high aspect-[4/5]">
-                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApy-GBNcUYPq0W2RCubM96oZRHe1FUvVgut50CkW8vPWsV_L9xPzu8Lrl1moRmZ6xSXYSh6Zx8SRUP89tjMHbegYPz4w_3uZwskRYfkbPFOg-fovMiU7f_qfWh1-swJXSnwFlpEMUkF-Nd43AT8-kKbrkANtHMD0EG6HEujQQwwz8E8o0s7Qv48J2SXOnmg5u2OA_tTSpOQYwZMEFtCzD7RfylYnjbzVd9wEHwzTgIFBpyN5AWL3tOfiDGTnSN4vZ7mN6fXQotjfA7" />
+                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80" />
               </div>
             </div>
 
             {/* Large Square */}
             <div className="break-inside-avoid group cursor-pointer">
               <div className="relative rounded-xl overflow-hidden bg-surface-container-high aspect-square">
-                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATyiwRAQQgS2T1OObDrRBRInML6jfToBuicPSGgRlFn_XioE-GrLXj4Cw8UHKCDjyu5ehI4DkgQHNWVsU5SI22HdDClqpUgOQYX5IATIBPWs_2iQQfs8KEDqwEtnM5tWVG4vWim2fckr_lNY1Gz7jYCNp6eMQ4Xur3ja1Sr9o9w1I59JJZQ_aOpd4p-aC_UJhhVP6cbR_JS7GWRSu9kuID7HWB5ANwBfYb2AoC0ERl1clSdV4pTHzXOYF4WbOUUDesTWXBYZGVhWkc" />
+                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" />
               </div>
             </div>
 
             {/* Vertical */}
             <div className="break-inside-avoid group cursor-pointer">
               <div className="relative rounded-xl overflow-hidden bg-surface-container-high aspect-[2/3]">
-                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL0RLx1s0FXPM6DQm4Nq0Ok8GhynSXFRevoYr3uWqIeSBAUPS4s_1AhhlCRRWr8DQvcYGTIU5zOcRwy9spJlJGfu1XobWEWTRuesismz-i9dvtZHPiquoFqBkiAXyOKUR0x-2Klt57-S34atz_5qksX46ECzV_aDIw_c59q64WQb12QZthRFOPcyvfwLAbXPp6Z843xfI0abuj_sTiZdNnZTxG3krKL5dCEWA-LFoscTMYRmMw5A8XrT8pgd4YQuxhriLlMqeueZ2y" />
+                <img className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" />
               </div>
             </div>
           </div>
@@ -126,7 +126,7 @@ export default function PhotographerProfilePage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="relative rounded-xl overflow-hidden aspect-video group cursor-pointer soft-shadow">
-              <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2ifEmHRYv1PkaFG7UNqmWcjOoKJN-uCkMn2JG1y4ngPOioREG4zY0grA6HUy_9pO9fwePT39BZwNRPSL5mu6cjVit52UMLNbpthSdvLy_PsDjP5csRyksGC2UKu5znO6jutynlpGDO_FESHkntFbFSoXOF5NYqcf8Gb3Ed_wYykUjlGGESCM3chxG-vjHMzxh6zmngDCwClBZaEkKQV-wYmBBaZcaYQh46CkKjFOL08ERbMhTXqAw-1zIyGaeo5ttGPqvP4D3RH7L" />
+              <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80" />
               <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                 <div className="w-20 h-20 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:scale-110 transition-transform">
                   <span className="material-symbols-outlined text-white text-4xl" style={{ fontVariationSettings: "'FILL' 1" }}>play_arrow</span>
@@ -138,7 +138,7 @@ export default function PhotographerProfilePage() {
               </div>
             </div>
             <div className="relative rounded-xl overflow-hidden aspect-video group cursor-pointer soft-shadow">
-              <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRllGoqnlqHqjA-ppLX0UnuCv-qy584YgTBUZuWjjvgP3CpTBRYGuNFldNYLQhxPM1gmvBhG5khv6RnUp7ubUuFSjOzgTLtyBAuJQWBCo3N-9qGDN9tXGuP_f9q1q1LljSx8ahiRSyfPOMUm-VSzWfNEKWalZj0mZTBzzWc_aDZY8jDbA-2Mk5qR99rlUNu77ajh7GFp9nKqi3ER3vTMM7ho6bDZawQ35bGD0xxYn5b9pDDHC3qZx41dU3kHLm7kFdOyCDgsHoxLyQ" />
+              <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80" />
               <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                 <div className="w-20 h-20 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:scale-110 transition-transform">
                   <span className="material-symbols-outlined text-white text-4xl" style={{ fontVariationSettings: "'FILL' 1" }}>play_arrow</span>
@@ -367,7 +367,7 @@ export default function PhotographerProfilePage() {
         <div className="bg-inverse-surface text-inverse-on-surface p-4 rounded-full flex items-center justify-between shadow-2xl backdrop-blur-xl bg-opacity-95">
           <div className="flex items-center gap-4 pl-4 overflow-hidden">
             <div className="w-10 h-10 rounded-full overflow-hidden flex-shrink-0">
-              <img className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+              <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" />
             </div>
             <div className="hidden sm:block">
               <p className="font-bold text-sm leading-tight">Aura Studios</p>

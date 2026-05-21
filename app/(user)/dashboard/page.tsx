@@ -16,7 +16,7 @@ export default function UserDashboardPage() {
             <span className="material-symbols-outlined text-[20px] md:text-[24px]">notifications</span>
           </button>
           <div className="w-10 h-10 md:w-12 md:h-12 rounded-full overflow-hidden bg-primary-container border-2 border-primary-container">
-            <img alt="User Profile" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+            <img alt="User Profile" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80" />
           </div>
         </div>
       </header>
@@ -65,7 +65,7 @@ export default function UserDashboardPage() {
             <div className="space-y-4">
               <div className="bg-surface rounded-lg p-4 md:p-6 border border-outline-variant hover:border-primary transition-colors flex flex-col md:flex-row items-start gap-4 md:gap-6 group cursor-pointer">
                 <div className="w-12 h-12 md:w-16 md:h-16 rounded-full overflow-hidden bg-surface-variant flex-shrink-0">
-                  <img alt="Vendor" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+                  <img alt="Vendor" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between items-start mb-1">
@@ -101,7 +101,7 @@ export default function UserDashboardPage() {
             <div className="bg-surface-container-low rounded-xl p-2 space-y-1">
               <div className="flex items-center gap-4 p-4 hover:bg-surface transition-colors cursor-pointer rounded-lg">
                 <div className="w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
-                  <img alt="Studio" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                  <img alt="Studio" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" />
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between">
@@ -137,7 +137,7 @@ export default function UserDashboardPage() {
             <div className="space-y-6">
               <div className="group cursor-pointer">
                 <div className="aspect-[4/5] relative overflow-hidden mb-4 rounded-sm bg-surface-container">
-                  <img alt="Aura Studios Work" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+                  <img alt="Aura Studios Work" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" />
                   <div className="absolute top-4 right-4">
                     <button className="w-10 h-10 bg-surface/80 backdrop-blur-md rounded-full flex items-center justify-center text-primary">
                       <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>favorite</span>
@@ -155,7 +155,7 @@ export default function UserDashboardPage() {
 
               <div className="group cursor-pointer">
                 <div className="aspect-[4/3] relative overflow-hidden mb-4 rounded-sm bg-surface-container">
-                  <img alt="Luminary Collective Work" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+                  <img alt="Luminary Collective Work" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" />
                   <div className="absolute top-4 right-4">
                     <button className="w-10 h-10 bg-surface/80 backdrop-blur-md rounded-full flex items-center justify-center text-primary">
                       <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>favorite</span>

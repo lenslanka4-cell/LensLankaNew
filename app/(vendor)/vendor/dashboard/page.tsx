@@ -125,7 +125,7 @@ function InquiryCard({ name, date, status, statusClass, action, actionClass, has
       <div className="flex justify-between items-start mb-6">
         {hasAvatar ? (
           <div className="w-12 h-12 bg-primary-container rounded-full overflow-hidden">
-            <img className="w-full h-full object-cover" alt="Couple" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+            <img className="w-full h-full object-cover" alt="Couple" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80" />
           </div>
         ) : (
           <div className="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
@@ -197,7 +197,7 @@ function RecentInquiriesSidebar() {
 function PromoBanner() {
   return (
     <div className="relative h-64 rounded-xl overflow-hidden group">
-      <img className="w-full h-full object-cover" alt="Promote Studio" src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ" />
+      <img className="w-full h-full object-cover" alt="Promote Studio" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
         <p className="font-label-sm text-label-sm text-white/70 uppercase tracking-[0.2em] mb-2">Promote Studio</p>
         <h5 className="font-headline-md text-white mb-4">Reach 5x more couples with Premium Spotlight.</h5>

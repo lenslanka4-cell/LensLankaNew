@@ -24,7 +24,7 @@ export default function BookingsPage() {
           {/* Confirmed Booking */}
           <div className="bg-surface rounded-xl p-6 border border-outline-variant flex flex-col md:flex-row items-start md:items-center gap-6 group hover:shadow-sm transition-shadow">
             <div className="w-full md:w-32 aspect-video md:aspect-square rounded-lg overflow-hidden flex-shrink-0">
-               <img alt="Vendor" className="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0" />
+               <img alt="Vendor" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80" />
             </div>
             
             <div className="flex-1 space-y-2 w-full">
