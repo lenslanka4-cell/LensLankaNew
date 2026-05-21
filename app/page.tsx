@@ -11,7 +11,7 @@ const Hero = () => (
     <div className="absolute inset-0 z-0">
       <div className="absolute inset-0 bg-black/30 z-10"></div>
       <img
-        className="absolute w-full h-full bottom-0 left-1/2 -translate-x-1/2 object-cover"
+        className="absolute inset-0 w-full h-full object-cover object-right md:object-center"
         alt="Hero Background"
         src="/hero.png"
       />

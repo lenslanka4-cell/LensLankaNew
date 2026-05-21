@@ -63,7 +63,7 @@ export default function LoginPage() {
         <div className="max-w-md w-full mx-auto space-y-5">
           <header className="space-y-1">
             <h1 className="text-2xl md:text-3xl font-headline-lg text-on-surface leading-tight ">
-              Let's Get Started <br /> 
+              Let's Get Started <br />
             </h1>
             {/* <h1 className="text-3xl md:text-3xl font-headline-lg text-on-surface leading-tight italic">
               Let's Get Started <span className="text-on-surface not-italic">LankaLens</span> <br /> 
@@ -181,7 +181,7 @@ export default function LoginPage() {
                 </div>
               </div>
             </div>
-            
+
             <button onClick={signin} className="w-full py-4 mt-2 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">{isLogin ? "Sign In" : "Create Account"}</button>
           </form>
 
