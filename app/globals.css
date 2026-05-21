@@ -88,14 +88,14 @@
   }
 
   .text-label-sm {
-    font-size: 23px;
+    font-size: 11px;
     line-height: 1.0;
     letter-spacing: 0.1em;
     font-weight: 600;
   }
 
   /* .text-body-md {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
     font-weight: 400;
   } */
@@ -247,16 +247,19 @@
 }
 
 .table-row-hover:hover {
-  background-color: rgba(239, 230, 226, 0.5); /* surface-container-high with opacity */
+  background-color: rgba(239, 230, 226, 0.5);
+  /* surface-container-high with opacity */
 }
 
 /* Custom Scrollbar */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
+
 .custom-scrollbar::-webkit-scrollbar-track {
   background: transparent;
 }
+
 .custom-scrollbar::-webkit-scrollbar-thumb {
   background: #d4c3c1;
   border-radius: 10px;

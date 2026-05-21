@@ -274,7 +274,7 @@ const Testimonials = () => {
             <div className="relative">
               <div
                 className="flex gap-6 transition-transform duration-500 ease-out"
-                style={{ transform: `translateX(-${currentIndex * (isMobile ? 100 : 50)}%)` }}
+                style={{ transform: `translateX(calc(-${currentIndex * (isMobile ? 100 : 50)}% - ${currentIndex * (isMobile ? 24 : 12)}px))` }}
               >
                 {testimonials.map((testimonial, idx) => (
                   <div
