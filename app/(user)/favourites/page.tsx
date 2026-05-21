@@ -10,7 +10,7 @@ const favouritesData: VendorCardData[] = [
     reviews: "42",
     location: "Galle",
     price: "LKR 85,000+",
-    src: "https://images.unsplash.com/photo-1607198179219-c6e7a27eb6df?auto=format&fit=crop&w=800&q=80",
+    src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
     tags: ["Fine Art", "Cinematic"],
     isFavourited: true,
     profileHref: "/vendors/1",

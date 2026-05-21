@@ -130,7 +130,7 @@ const rankingsData: VendorCardData[] = [
     reviews: "76",
     location: "Galle",
     price: "LKR 100,000+",
-    src: "https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80",
+    src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/4",
   },
 ];
