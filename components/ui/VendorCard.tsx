@@ -16,13 +16,8 @@ export interface VendorCardData {
   price: string;
   /** Cover/portfolio image URL */
   src: string;
-<<<<<<< HEAD
   /** Circular logo/avatar image URL (optional) */
   logo?: string;
-=======
-  /** Category of the vendor (e.g. "Photographer", "DJ Artist") */
-  category: string;
->>>>>>> frontend
   /** Style tags (e.g. ["Fine Art", "Cinematic"]) */
   tags?: string[];
   /** Whether the vendor is favourited */
@@ -50,11 +45,7 @@ export default function VendorCard({ vendor, onFavouriteToggle }: VendorCardProp
     location,
     price,
     src,
-<<<<<<< HEAD
     logo = DEFAULT_LOGO,
-=======
-    category,
->>>>>>> frontend
     tags,
     isFavourited = false,
     badge,
@@ -74,26 +65,9 @@ export default function VendorCard({ vendor, onFavouriteToggle }: VendorCardProp
           />
         </div>
 
-<<<<<<< HEAD
         {/* Studio Logo */}
         <div className="absolute z-40 bottom-0 left-4 translate-y-1/2 w-16 h-16 rounded-xl border-4 border-white overflow-hidden bg-white soft-shadow">
           <img alt={`${name} Logo`} className="w-full h-full object-cover" src={logo} />
-=======
-        {/* Category Icon */}
-        <div className="absolute z-40 bottom-0 left-4 translate-y-1/2 w-14 h-14 rounded-xl border-4 border-white overflow-hidden bg-white shadow-sm flex items-center justify-center text-primary">
-          <span className="material-symbols-outlined text-3xl">
-            {(() => {
-              const lowerCategory = category.toLowerCase();
-              if (lowerCategory.includes("photographer")) return "photo_camera";
-              if (lowerCategory.includes("makeup") || lowerCategory.includes("bridal")) return "brush";
-              if (lowerCategory.includes("dj") || lowerCategory.includes("music") || lowerCategory.includes("beat")) return "music_note";
-              if (lowerCategory.includes("decor") || lowerCategory.includes("floral")) return "celebration";
-              if (lowerCategory.includes("venue") || lowerCategory.includes("location") || lowerCategory.includes("event")) return "location_on";
-              if (lowerCategory.includes("planner")) return "event";
-              return "storefront";
-            })()}
-          </span>
->>>>>>> frontend
         </div>
 
         {/* Favourite Button */}

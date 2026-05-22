@@ -64,13 +64,8 @@ export default function UserDashboardPage() {
             </div>
             <div className="space-y-4">
               <div className="bg-surface rounded-lg p-4 md:p-6 border border-outline-variant hover:border-primary transition-colors flex flex-col md:flex-row items-start gap-4 md:gap-6 group cursor-pointer">
-<<<<<<< HEAD
                 <div className="w-12 h-12 md:w-16 md:h-16 rounded-full overflow-hidden bg-surface-variant flex-shrink-0">
                   <img alt="Vendor" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80" />
-=======
-                <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-surface-variant flex items-center justify-center flex-shrink-0 text-on-surface-variant">
-                  <span className="material-symbols-outlined text-2xl md:text-3xl">photo_camera</span>
->>>>>>> frontend
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between items-start mb-1">
@@ -83,15 +78,10 @@ export default function UserDashboardPage() {
               </div>
 
               <div className="bg-surface rounded-lg p-4 md:p-6 border border-outline-variant hover:border-primary transition-colors flex flex-col md:flex-row items-start gap-4 md:gap-6 group cursor-pointer">
-<<<<<<< HEAD
                 <div className="w-12 h-12 md:w-16 md:h-16 rounded-full overflow-hidden bg-surface-variant flex-shrink-0">
                   <div className="w-full h-full bg-surface-container-high flex items-center justify-center">
                     <span className="material-symbols-outlined text-outline">image</span>
                   </div>
-=======
-                <div className="w-12 h-12 md:w-16 md:h-16 rounded-full bg-surface-variant flex items-center justify-center flex-shrink-0 text-on-surface-variant">
-                  <span className="material-symbols-outlined text-2xl md:text-3xl">videocam</span>
->>>>>>> frontend
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between items-start mb-1">
@@ -110,13 +100,8 @@ export default function UserDashboardPage() {
             <h3 className="font-headline-md text-headline-md text-primary mb-6">Recent Conversations</h3>
             <div className="bg-surface-container-low rounded-xl p-2 space-y-1">
               <div className="flex items-center gap-4 p-4 hover:bg-surface transition-colors cursor-pointer rounded-lg">
-<<<<<<< HEAD
                 <div className="w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
                   <img alt="Studio" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" />
-=======
-                <div className="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center flex-shrink-0 text-on-surface-variant">
-                  <span className="material-symbols-outlined text-2xl">photo_camera</span>
->>>>>>> frontend
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex justify-between">

@@ -16,110 +16,56 @@ const vendorsData: VendorCardData[] = [
     tags: ["Fine Art", "Cinematic"],
     badge: "Featured",
     profileHref: "/vendors/1",
-<<<<<<< HEAD
   },
   {
     name: "Lumina Stories",
-=======
-    category: "Photographer"
-  },
-  {
-    name: "Lumina Glamour",
->>>>>>> frontend
     rating: "5.0",
     reviews: "28",
     location: "Kandy",
     price: "LKR 70,000+",
-<<<<<<< HEAD
     src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
     tags: ["Documentary", "Film"],
     profileHref: "/vendors/2",
   },
   {
     name: "Elysian Frames",
-=======
-    src: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80",
-    tags: ["Bridal", "Airbrush"],
-    profileHref: "/vendors/2",
-    category: "Makeup Artist"
-  },
-  {
-    name: "Elysian Decor",
->>>>>>> frontend
     rating: "4.8",
     reviews: "56",
     location: "Galle",
     price: "LKR 95,000+",
-<<<<<<< HEAD
     src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80",
     tags: ["Editorial", "Portrait"],
     profileHref: "/vendors/3",
   },
   {
     name: "Coastline Visuals",
-=======
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80",
-    tags: ["Floral", "Modern"],
-    profileHref: "/vendors/3",
-    category: "Decorator"
-  },
-  {
-    name: "Coastline Venues",
->>>>>>> frontend
     rating: "4.7",
     reviews: "31",
     location: "Negombo",
     price: "LKR 65,000+",
-<<<<<<< HEAD
     src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80",
     tags: ["Candid", "Drone"],
     profileHref: "/vendors/4",
   },
   {
     name: "Heritage Arts",
-=======
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
-    tags: ["Outdoor", "Beach"],
-    profileHref: "/vendors/4",
-    category: "Wedding Venue"
-  },
-  {
-    name: "Heritage Events",
->>>>>>> frontend
     rating: "4.9",
     reviews: "67",
     location: "Kandy",
     price: "LKR 120,000+",
-<<<<<<< HEAD
     src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
     tags: ["Traditional", "Luxury"],
     profileHref: "/vendors/5",
   },
   {
     name: "Soul Capture",
-=======
-    src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80",
-    tags: ["Full Service", "Luxury"],
-    profileHref: "/vendors/5",
-    category: "Event Planner"
-  },
-  {
-    name: "Soul Beats",
->>>>>>> frontend
     rating: "4.6",
     reviews: "19",
     location: "Colombo",
     price: "LKR 55,000+",
-<<<<<<< HEAD
     src: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80",
     tags: ["Candid", "Lifestyle"],
     profileHref: "/vendors/6",
-=======
-    src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
-    tags: ["Live DJ", "Lighting"],
-    profileHref: "/vendors/6",
-    category: "DJ Artist"
->>>>>>> frontend
   },
 ];
 
@@ -175,36 +121,9 @@ export default function VendorsPage() {
               </div>
             </div>
             
-<<<<<<< HEAD
             {/* Photography Style */}
             <div>
               <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Photography Style</label>
-=======
-            {/* Vendor Category */}
-            <div>
-              <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Category</label>
-              <div className="flex flex-col gap-2">
-                {[
-                  "All Vendors",
-                  "Photographers",
-                  "Makeup Artists",
-                  "DJ Artists",
-                  "Decorators",
-                  "Wedding Venues",
-                  "Event Planners"
-                ].map((category, i) => (
-                  <label key={category} className="flex items-center gap-3 cursor-pointer group">
-                    <input defaultChecked={i === 0} className="w-5 h-5 border-outline-variant text-primary focus:ring-primary" name="category" type="radio" />
-                    <span className="text-body-md text-on-surface group-hover:text-primary transition-colors">{category}</span>
-                  </label>
-                ))}
-              </div>
-            </div>
-
-            {/* Vendor Style / Tags */}
-            <div>
-              <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Specialty / Style</label>
->>>>>>> frontend
               <div className="flex flex-col gap-2">
                 <label className="flex items-center gap-3 cursor-pointer group">
                   <input defaultChecked className="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox" />
@@ -212,19 +131,11 @@ export default function VendorsPage() {
                 </label>
                 <label className="flex items-center gap-3 cursor-pointer group">
                   <input defaultChecked className="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox" />
-<<<<<<< HEAD
                   <span className="text-body-md text-on-surface group-hover:text-primary transition-colors">Cinematic</span>
                 </label>
                 <label className="flex items-center gap-3 cursor-pointer group">
                   <input className="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox" />
                   <span className="text-body-md text-on-surface group-hover:text-primary transition-colors">Candid</span>
-=======
-                  <span className="text-body-md text-on-surface group-hover:text-primary transition-colors">Modern / Cinematic</span>
-                </label>
-                <label className="flex items-center gap-3 cursor-pointer group">
-                  <input className="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox" />
-                  <span className="text-body-md text-on-surface group-hover:text-primary transition-colors">Luxury</span>
->>>>>>> frontend
                 </label>
               </div>
             </div>
@@ -358,7 +269,6 @@ export default function VendorsPage() {
                   </div>
                 </div>
 
-<<<<<<< HEAD
                 {/* Photography Style */}
                 <div>
                   <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Style</label>
@@ -366,36 +276,6 @@ export default function VendorsPage() {
                     {["Traditional", "Cinematic", "Candid", "Documentary"].map((style) => (
                       <label key={style} className="flex items-center gap-2 p-2.5 px-3 border border-outline-variant rounded-full cursor-pointer hover:border-primary has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:text-primary">
                         <input defaultChecked={style === "Traditional" || style === "Cinematic"} className="w-4 h-4 rounded-sm text-primary" type="checkbox" />
-=======
-                {/* Vendor Category */}
-                <div>
-                  <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Category</label>
-                  <div className="flex flex-wrap gap-2">
-                    {[
-                      "All",
-                      "Photographers",
-                      "Makeup Artists",
-                      "DJ Artists",
-                      "Decorators",
-                      "Venues",
-                      "Planners"
-                    ].map((category, i) => (
-                      <label key={category} className="flex items-center gap-2 p-2.5 px-3 border border-outline-variant rounded-full cursor-pointer hover:border-primary has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:text-primary">
-                        <input defaultChecked={i === 0} className="w-4 h-4 text-primary" name="mobile_category" type="radio" />
-                        <span className="text-sm">{category}</span>
-                      </label>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Vendor Style */}
-                <div>
-                  <label className="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Specialty / Style</label>
-                  <div className="flex flex-wrap gap-2">
-                    {["Traditional", "Modern", "Luxury", "Outdoor", "Indoor"].map((style) => (
-                      <label key={style} className="flex items-center gap-2 p-2.5 px-3 border border-outline-variant rounded-full cursor-pointer hover:border-primary has-[:checked]:border-primary has-[:checked]:bg-primary/5 has-[:checked]:text-primary">
-                        <input defaultChecked={style === "Traditional" || style === "Modern"} className="w-4 h-4 rounded-sm text-primary" type="checkbox" />
->>>>>>> frontend
                         <span className="text-sm">{style}</span>
                       </label>
                     ))}

@@ -67,7 +67,6 @@ function StudioIdentitySection() {
               </div>
             </div>
           </div>
-<<<<<<< HEAD
           {/* Logo Upload */}
           <div className="flex flex-col gap-4">
             <label className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Studio Logo</label>
@@ -81,25 +80,6 @@ function StudioIdentitySection() {
                   Upload Logo
                 </button>
                 <p className="text-[10px] text-secondary">Transparent PNG preferred.</p>
-=======
-          {/* Vendor Category Select */}
-          <div className="flex flex-col gap-4">
-            <label className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Vendor Category</label>
-            <div className="flex items-center gap-6">
-              <div className="w-24 h-24 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shadow-sm border border-outline-variant/30">
-                <span className="material-symbols-outlined text-4xl">photo_camera</span>
-              </div>
-              <div className="flex flex-col gap-2 flex-1">
-                <select className="bg-surface-container-low border border-outline-variant/30 rounded px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all text-body-md outline-none w-full">
-                  <option value="Photographer">Photographer</option>
-                  <option value="Makeup Artist">Makeup Artist</option>
-                  <option value="DJ Artist">DJ Artist</option>
-                  <option value="Decorator">Decorator</option>
-                  <option value="Wedding Venue">Wedding Venue</option>
-                  <option value="Event Planner">Event Planner</option>
-                </select>
-                <p className="text-[10px] text-secondary">Your category determines the icon displayed on your vendor card.</p>
->>>>>>> frontend
               </div>
             </div>
           </div>

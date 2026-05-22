@@ -6,11 +6,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import BookingModal from "@/components/ui/BookingModal";
 
-<<<<<<< HEAD
 export default function PhotographerProfilePage() {
-=======
-export default function VendorProfilePage() {
->>>>>>> frontend
   const [isBookingOpen, setIsBookingOpen] = React.useState(false);
 
   return (
@@ -60,11 +56,7 @@ export default function VendorProfilePage() {
           
           <div className="lg:col-span-5 order-1 lg:order-2 flex justify-center">
             <div className="aspect-[4/4] relative rounded-xl overflow-hidden soft-shadow max-w-sm w-full">
-<<<<<<< HEAD
               <img alt="Aura Studios lead photographer" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" />
-=======
-              <img alt="Aura Studios vendor profile" className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" />
->>>>>>> frontend
             </div>
           </div>
         </section>
@@ -164,11 +156,7 @@ export default function VendorProfilePage() {
         <section className="px-margin-mobile md:px-gutter py-section-gap">
           <div className="text-center mb-16">
             <span className="text-label-sm font-label-sm tracking-[0.2em] uppercase text-primary mb-4 block">Investments</span>
-<<<<<<< HEAD
             <h2 className="font-headline-lg text-headline-lg">Photography Packages</h2>
-=======
-            <h2 className="font-headline-lg text-headline-lg">Service Packages</h2>
->>>>>>> frontend
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Package 1 */}
@@ -206,11 +194,7 @@ export default function VendorProfilePage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="material-symbols-outlined text-primary text-sm mt-1">check</span>
-<<<<<<< HEAD
                   <span>2 Lead photographers</span>
-=======
-                  <span>2 Lead professionals</span>
->>>>>>> frontend
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="material-symbols-outlined text-primary text-sm mt-1">check</span>
@@ -240,11 +224,7 @@ export default function VendorProfilePage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="material-symbols-outlined text-primary text-sm mt-1">check</span>
-<<<<<<< HEAD
                   <span>Lead photographer + Assistant</span>
-=======
-                  <span>Lead professional + Assistant</span>
->>>>>>> frontend
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="material-symbols-outlined text-primary text-sm mt-1">check</span>
