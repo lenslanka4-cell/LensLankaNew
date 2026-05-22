@@ -92,8 +92,11 @@ export default function LoginPage() {
             </button>
           </div>
 
-          <form
+          <motion.form
             key={isLogin ? "login" : "register"}
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.25, ease: "easeOut" }}
             className="space-y-5"
             onSubmit={(e) => e.preventDefault()}
           >
@@ -121,14 +124,33 @@ export default function LoginPage() {
                 </div>
               )}
 
+              {!isLogin && role === "vendor" && (
+                <div className="space-y-1.5">
+                  <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="vendorType">Vendor Type</label>
+                  <select
+                    id="vendorType"
+                    defaultValue=""
+                    className="w-full bg-transparent border-0 border-b border-outline-variant py-2.5 text-sm md:text-base text-on-surface focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                  >
+                    <option value="0">Select your service</option>
+                    <option value="photographer">Photographer</option>
+                    <option value="videographer">Videographer</option>
+                    <option value="planner">Wedding Planner</option>
+                    <option value="makeup">Makeup Artist</option>
+                    <option value="venue">Venue</option>
+                    <option value="dj">DJ Artist</option>
+                  </select>
+                </div>
+              )}
+
               {!isLogin && (
-                <div className="flex flex-col md:flex-row gap-4 md:gap-0 md:space-x-4 ">
+                <div className="grid grid-cols-2 gap-3">
                   <div className="space-y-1.5">
                     <label className="font-label-sm text-[12px] text-secondary uppercase tracking-[0.2em] font-bold block" htmlFor="firstName">
                       First Name
                     </label>
                     <input
-                      className="w-full md:w-1/2 bg-transparent border-0 border-b border-outline-variant py-2.5 text-sm md:text-base text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                      className="w-full bg-transparent border-0 border-b border-outline-variant py-2.5 text-sm md:text-base text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                       id="firstName"
                       placeholder="John"
                       type="text"
@@ -140,7 +162,7 @@ export default function LoginPage() {
                       Last Name
                     </label>
                     <input
-                      className="w-full md:w-1/2 bg-transparent border-0 border-b border-outline-variant py-2.5 px-0 text-sm md:text-base text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
+                      className="w-full bg-transparent border-0 border-b border-outline-variant py-2.5 text-sm md:text-base text-on-surface placeholder:text-outline focus:ring-0 focus:border-primary transition-all duration-300 outline-none"
                       id="lastName"
                       placeholder="Doe"
                       type="text"
@@ -183,7 +205,7 @@ export default function LoginPage() {
             </div>
 
             <button onClick={signin} className="w-full py-4 mt-2 bg-primary hover:opacity-90 text-on-primary font-label-sm text-[11px] uppercase tracking-[0.3em] font-bold transition-all duration-500 shadow-2xl active:scale-[0.98]">{isLogin ? "Sign In" : "Create Account"}</button>
-          </form>
+          </motion.form>
 
           {/* <div className="relative flex items-center justify-center py-4">
             <div className="w-full border-t border-foreground/5" />
