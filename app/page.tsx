@@ -145,7 +145,7 @@ const Categories = () => {
                 <div className="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
                   <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt={cat.title} src={cat.src} />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
-                    <span className="font-label-sm text-label-sm text-primary-fixed mb-2">{cat.desc}</span>
+                    <span className="font-body-md text-body-md text-primary-fixed mb-2 ">{cat.desc}</span>
                     <h3 className="font-headline-md text-headline-md text-white">{cat.title}</h3>
                   </div>
                 </div>

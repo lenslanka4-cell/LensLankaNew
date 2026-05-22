@@ -147,15 +147,15 @@
 /* ── Tablet (md: 768px+) ── */
 @media (min-width: 768px) {
   .text-body-lg {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .text-label-sm {
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .text-body-md {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .text-headline-lg {
@@ -178,16 +178,18 @@
   }
 
   .text-headline-lg {
-    font-size: 35px;
+    font-size: 42px;
+    font-weight: 400;
   }
 
   .text-headline-md {
-    font-size: 22px;
+    font-size: 29px;
+    font-weight: 500;
   }
 
   .text-headline-xl {
-    font-size: 50px;
-    font-weight: 600;
+    font-size: 55px;
+    font-weight: 500;
   }
 }
 
