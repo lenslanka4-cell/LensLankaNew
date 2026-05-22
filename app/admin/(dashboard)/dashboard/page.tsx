@@ -27,7 +27,7 @@ export default function DashboardPage() {
           </div>
         </div>
         <div className="glass-card p-6 rounded-xl flex flex-col justify-between hover:shadow-[0_8px_30px_rgb(119,86,83,0.06)] transition-all">
-          <span className="font-label-sm text-on-surface-variant">PHOTOGRAPHERS</span>
+          <span className="font-label-sm text-on-surface-variant">VENDORS</span>
           <div className="mt-4 flex items-end gap-2">
             <span className="font-headline-md text-3xl text-on-surface">842</span>
             <span className="text-xs text-primary font-bold mb-1">+1.5%</span>
@@ -100,7 +100,7 @@ export default function DashboardPage() {
               <thead className="bg-surface-container-low font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">
                 <tr>
                   <th className="px-6 py-4">Client</th>
-                  <th className="px-6 py-4">Photographer</th>
+                  <th className="px-6 py-4">Vendor</th>
                   <th className="px-6 py-4">Event Date</th>
                   <th className="px-6 py-4">Amount</th>
                   <th className="px-6 py-4">Status</th>
@@ -161,7 +161,7 @@ export default function DashboardPage() {
             <div className="flex gap-4">
               <div className="mt-1 w-2 h-2 rounded-full bg-primary flex-shrink-0"></div>
               <div>
-                <p className="text-sm text-on-surface"><strong>New Application:</strong> Clara Vance applied as a Luxury Photographer.</p>
+                <p className="text-sm text-on-surface"><strong>New Application:</strong> Clara Vance applied as a Luxury Vendor.</p>
                 <p className="text-[10px] font-label-sm text-on-surface-variant mt-1">2 MINUTES AGO</p>
               </div>
             </div>
@@ -207,7 +207,7 @@ export default function DashboardPage() {
                 <span className="material-symbols-outlined text-primary">verified_user</span>
               </div>
               <div>
-                <p className="font-body-md text-sm font-bold text-on-surface">Photographer Background Checks Pending</p>
+                <p className="font-body-md text-sm font-bold text-on-surface">Vendor Background Checks Pending</p>
                 <p className="text-sm text-on-surface-variant">There are 15 new vendor applications awaiting mandatory background verification checks.</p>
               </div>
             </div>

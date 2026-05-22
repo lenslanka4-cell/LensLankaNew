@@ -67,19 +67,23 @@ function StudioIdentitySection() {
               </div>
             </div>
           </div>
-          {/* Logo Upload */}
+          {/* Vendor Category Select */}
           <div className="flex flex-col gap-4">
-            <label className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Studio Logo</label>
+            <label className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Vendor Category</label>
             <div className="flex items-center gap-6">
-              <div className="w-24 h-24 rounded-lg border-2 border-dashed border-outline-variant flex items-center justify-center bg-surface-container-low group hover:border-primary transition-all">
-                <span className="material-symbols-outlined text-outline group-hover:text-primary">branding_watermark</span>
+              <div className="w-24 h-24 rounded-lg bg-surface-container-low flex items-center justify-center text-primary shadow-sm border border-outline-variant/30">
+                <span className="material-symbols-outlined text-4xl">photo_camera</span>
               </div>
-              <div className="flex flex-col gap-2">
-                <button className="flex items-center gap-2 text-primary font-label-sm text-label-sm border border-primary px-4 py-2 rounded-full hover:bg-primary hover:text-white transition-all uppercase tracking-widest" type="button">
-                  <span className="material-symbols-outlined text-[18px]">upload</span>
-                  Upload Logo
-                </button>
-                <p className="text-[10px] text-secondary">Transparent PNG preferred.</p>
+              <div className="flex flex-col gap-2 flex-1">
+                <select className="bg-surface-container-low border border-outline-variant/30 rounded px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary/20 transition-all text-body-md outline-none w-full">
+                  <option value="Photographer">Photographer</option>
+                  <option value="Makeup Artist">Makeup Artist</option>
+                  <option value="DJ Artist">DJ Artist</option>
+                  <option value="Decorator">Decorator</option>
+                  <option value="Wedding Venue">Wedding Venue</option>
+                  <option value="Event Planner">Event Planner</option>
+                </select>
+                <p className="text-[10px] text-secondary">Your category determines the icon displayed on your vendor card.</p>
               </div>
             </div>
           </div>

@@ -13,7 +13,7 @@ export default function Footer() {
               <img src="/logo.png" alt="Ceylon Wedding" className="w-full h-full object-cover" />
             </div>
             <p className="font-body-lg text-body-lg text-on-surface-variant mb-6 max-w-sm leading-relaxed">
-              Connecting discerning couples with Sri Lanka's finest wedding photographers and visual storytellers.
+              Connecting discerning couples with Sri Lanka's finest wedding vendors and creative professionals.
             </p>
             <div className="flex gap-4 justify-center md:justify-start">
               {[
@@ -42,7 +42,6 @@ export default function Footer() {
               {[
                 { label: "Home", href: "/" },
                 { label: "Vendors", href: "/vendors" },
-                { label: "Photographers", href: "/vendors" },
                 { label: "Contact", href: "/contact" },
               ].map((item) => (
                 <li key={item.label}>
@@ -58,10 +57,10 @@ export default function Footer() {
             <h3 className="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Services</h3>
             <ul className="space-y-3">
               {[
-                { label: "Wedding Photography", href: "#" },
-                { label: "Videography", href: "#" },
-                { label: "Pre-wedding Shoots", href: "#" },
-                { label: "Drone Services", href: "#" },
+                { label: "Photography & Video", href: "#" },
+                { label: "Makeup Artists", href: "#" },
+                { label: "DJ & Entertainment", href: "#" },
+                { label: "Wedding Venues", href: "#" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={item.href} className="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md">

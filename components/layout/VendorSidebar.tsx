@@ -9,6 +9,7 @@ const navItems = [
   { href: "/vendor/profile", label: "Vendor Profile", icon: "storefront" },
   { href: "/vendor/bookings", label: "Bookings", icon: "event_available" },
   { href: "/vendor/messages", label: "Messages", icon: "mail" },
+  { href: "/vendor/packages", label: "Packages", icon: "workspace_premium" },
 ];
 
 export default function VendorSidebar() {

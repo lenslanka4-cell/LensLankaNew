@@ -64,12 +64,12 @@
   --spacing-container-max: 1280px;
 
   /* Typography Fonts */
-  --font-body-lg: var(--font-manrope), sans-serif;
-  --font-label-sm: var(--font-manrope), sans-serif;
-  --font-body-md: var(--font-manrope), sans-serif;
-  --font-headline-lg: var(--font-noto-serif), serif;
-  --font-headline-md: var(--font-noto-serif), serif;
-  --font-headline-xl: var(--font-noto-serif), serif;
+  --font-body-lg: var(--font-montserrat), sans-serif;
+  --font-label-sm: var(--font-montserrat), sans-serif;
+  --font-body-md: var(--font-montserrat), sans-serif;
+  --font-headline-lg: var(--font-cormorant), serif;
+  --font-headline-md: var(--font-cormorant), serif;
+  --font-headline-xl: var(--font-cormorant), serif;
 }
 
 @layer base {
@@ -88,14 +88,14 @@
   }
 
   .text-label-sm {
-    font-size: 23px;
+    font-size: 11px;
     line-height: 1.0;
     letter-spacing: 0.1em;
     font-weight: 600;
   }
 
   /* .text-body-md {
-    font-size: 14px;
+    font-size: 15px;
     line-height: 1.6;
     font-weight: 400;
   } */
@@ -147,15 +147,16 @@
 /* ── Tablet (md: 768px+) ── */
 @media (min-width: 768px) {
   .text-body-lg {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .text-label-sm {
-    font-size: 11px;
+    font-size: 14px;
+    letter-spacing: 0.1em;
   }
 
   .text-body-md {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .text-headline-lg {
@@ -178,16 +179,18 @@
   }
 
   .text-headline-lg {
-    font-size: 35px;
+    font-size: 42px;
+    font-weight: 400;
   }
 
   .text-headline-md {
-    font-size: 22px;
+    font-size: 29px;
+    font-weight: 500;
   }
 
   .text-headline-xl {
-    font-size: 50px;
-    font-weight: 600;
+    font-size: 55px;
+    font-weight: 500;
   }
 }
 
@@ -232,10 +235,7 @@
 
 /* ── Editorial shadow (vendor profile cards) ── */
 .editorial-shadow {
-  box-shadow: 0 10px 30px -10px rgba(119, 86, 83, 0.08);
-}
-
-/* ── Admin Dashboard Utilities ── */
+  box-s/* ── Utility Classes ── */
 .glass-card {
   background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
@@ -247,16 +247,34 @@
 }
 
 .table-row-hover:hover {
-  background-color: rgba(239, 230, 226, 0.5); /* surface-container-high with opacity */
+  background-color: rgba(239, 230, 226, 0.5);
 }
 
 /* Custom Scrollbar */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
+
 .custom-scrollbar::-webkit-scrollbar-track {
   background: transparent;
 }
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #d4c3c1;
+  border-radius: 10px;
+}
+/* rgba(239, 230, 226, 0.5); */
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
 .custom-scrollbar::-webkit-scrollbar-thumb {
   background: #d4c3c1;
   border-radius: 10px;
