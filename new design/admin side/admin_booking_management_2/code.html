@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aura Admin - Booking Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Noto+Serif:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#715856",
+                        "on-tertiary-container": "#422e2b",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#775653",
+                        "on-surface": "#1e1b18",
+                        "secondary": "#5e5f5d",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container-highest": "#e9e1dc",
+                        "on-secondary-fixed-variant": "#464745",
+                        "secondary-container": "#e0e0dd",
+                        "on-primary-fixed-variant": "#5d3f3c",
+                        "on-background": "#1e1b18",
+                        "on-primary-fixed": "#2c1513",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#f5ece7",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#fddbd7",
+                        "surface-variant": "#e9e1dc",
+                        "on-secondary-container": "#626361",
+                        "on-tertiary-fixed-variant": "#58413f",
+                        "surface-container-low": "#fbf2ed",
+                        "primary-fixed-dim": "#e6bdb8",
+                        "primary": "#775653",
+                        "on-tertiary-fixed": "#291715",
+                        "on-surface-variant": "#504443",
+                        "inverse-on-surface": "#f8efea",
+                        "tertiary-fixed-dim": "#dfbfbc",
+                        "tertiary-container": "#b29491",
+                        "inverse-primary": "#e6bdb8",
+                        "surface-dim": "#e1d8d4",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#827472",
+                        "on-primary-container": "#472c29",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#1a1c1a",
+                        "on-tertiary": "#ffffff",
+                        "surface-bright": "#fff8f5",
+                        "secondary-fixed-dim": "#c7c6c4",
+                        "error-container": "#ffdad6",
+                        "background": "#fff8f5",
+                        "surface-container-high": "#efe6e2",
+                        "outline-variant": "#d4c3c1",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#34302c",
+                        "surface": "#fff8f5",
+                        "primary-container": "#b8928e",
+                        "secondary-fixed": "#e3e2e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "headline-xl": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Ambient shadow for cards */
+        .ambient-shadow {
+            box-shadow: 0 4px 24px rgba(119, 86, 83, 0.04);
+        }
+        
+        /* Subtle hover for table rows */
+        .table-row-hover:hover {
+            background-color: rgba(239, 230, 226, 0.5); /* surface-container-high with opacity */
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<!-- SideNavBar -->
+<aside class="hidden md:flex fixed left-0 top-0 h-full w-64 bg-surface dark:bg-inverse-surface shadow-[4px_0_24px_rgba(119,86,83,0.04)] flex-col py-8 px-4 z-50">
+<div class="flex items-center gap-4 mb-10 px-4">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container font-headline-md font-bold">
+                A
+            </div>
+<div>
+<h1 class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface leading-tight">Aura Admin</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Studio Management</p>
+</div>
+</div>
+<button class="mb-8 w-full bg-[#1e1b18] text-white py-3 rounded-lg font-body-md flex items-center justify-center gap-2 hover:bg-opacity-90 transition-colors">
+<span class="material-symbols-outlined">add</span>
+            New Booking
+        </button>
+<nav class="flex-1 flex flex-col">
+<a class="flex items-center gap-3 px-4 py-3 mb-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 mb-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 mb-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span>Vendors</span>
+</a>
+<a class="flex items-center gap-3 bg-primary-container dark:bg-primary-fixed-dim text-on-primary-container dark:text-on-primary-fixed font-bold rounded-lg px-4 py-3 mb-2 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined fill">calendar_month</span>
+<span>Bookings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 mb-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span>Payments</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 mb-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors duration-200 active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span>Messages</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 ml-0 md:ml-64 flex flex-col min-h-screen max-w-[1280px] mx-auto w-full">
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] h-16 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md z-40 flex justify-between items-center px-gutter">
+<div class="flex items-center w-full max-w-md">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-full py-2 pl-10 pr-4 text-body-md focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors bg-transparent" placeholder="Search bookings..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:opacity-70">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden cursor-pointer">
+<img alt="Administrator Profile" class="w-full h-full object-cover" data-alt="A close up portrait of a professional administrator in a bright, modern office setting. The lighting is soft and flattering, creating a premium corporate aesthetic. The background is slightly blurred, focusing on the individual's confident expression. The overall tone is clean and polished, aligning with a luxury administrative dashboard." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJQ0e_0YiTQEwDD8hNEWCK2W0PCVXTXopXyYaZchSKPUOAmGuCe4gK8Qs6m6NhsEQlVhDvna6KC3jeAYQhkSgFGnH97AZeCNa1GX5LAIksirIn9fK1cyW7R02l3lF6vr0AQ3TjC0FGLbyGgp76PZkhkPpUocsfykqOBOJFhTUbdyawmgT6VvL_Ljs0bsHnKSvPiSENzoNltaJEi2JTx_NZgsgdherrY8U9lVvNto9jyHIKtMvSoW-ogX0f7WL9s_MX42TTl_LDxHJM"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<div class="mt-16 p-gutter flex-1">
+<!-- Header Section -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-10 gap-4">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Booking Management</h2>
+<div class="flex items-center gap-3">
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-1 flex">
+<button class="px-4 py-1.5 rounded text-body-md font-medium bg-primary-container text-on-primary-container">List</button>
+<button class="px-4 py-1.5 rounded text-body-md text-on-surface-variant hover:bg-surface-container-high transition-colors">Calendar</button>
+</div>
+<button class="flex items-center gap-2 border border-outline-variant rounded-lg px-4 py-2 text-on-surface bg-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+<span>Filter</span>
+</button>
+</div>
+</div>
+<!-- Stats Row -->
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-10">
+<div class="bg-surface rounded-xl p-6 ambient-shadow border border-surface-container-high">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">Total Bookings</p>
+<p class="font-headline-md text-headline-md text-on-surface">1,248</p>
+</div>
+<div class="bg-surface rounded-xl p-6 ambient-shadow border border-surface-container-high">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">Pending</p>
+<p class="font-headline-md text-headline-md text-on-surface">124</p>
+</div>
+<div class="bg-surface rounded-xl p-6 ambient-shadow border border-surface-container-high">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">Completed</p>
+<p class="font-headline-md text-headline-md text-on-surface">892</p>
+</div>
+<div class="bg-surface rounded-xl p-6 ambient-shadow border border-surface-container-high">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">Cancelled</p>
+<p class="font-headline-md text-headline-md text-on-surface">32</p>
+</div>
+<div class="bg-surface rounded-xl p-6 ambient-shadow border border-surface-container-high col-span-2 md:col-span-1">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-2">Revenue</p>
+<p class="font-headline-md text-headline-md text-primary">LKR 4.2M</p>
+</div>
+</div>
+<!-- Booking Table Area -->
+<div class="bg-surface rounded-xl ambient-shadow border border-surface-container-high overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-surface-container-high bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<th class="py-4 px-6 font-semibold">Booking ID</th>
+<th class="py-4 px-6 font-semibold">Customer</th>
+<th class="py-4 px-6 font-semibold">Photographer</th>
+<th class="py-4 px-6 font-semibold">Event</th>
+<th class="py-4 px-6 font-semibold">Date &amp; Time</th>
+<th class="py-4 px-6 font-semibold">Status</th>
+<th class="py-4 px-6 font-semibold text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="text-body-md text-on-surface">
+<!-- Row 1: Pending -->
+<tr class="border-b border-surface-container-high table-row-hover transition-colors">
+<td class="py-4 px-6 font-medium">#BK-2024-001</td>
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container overflow-hidden">
+<img alt="Customer" class="w-full h-full object-cover" data-alt="A profile picture of a young woman with a soft, natural smile. The lighting is warm and even, creating a pleasant and approachable aesthetic. The background is a plain, light color to ensure the focus remains on the subject. This image fits perfectly within a clean, modern user interface context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFrqIrUsnFh4qSbtCB7YfrK9RajvhD82JRTwDAd30ZnVgiXNc5VdOjUEGw27Z2otAwOgosSJJsXdu-GVwsG8saBB5-KQhsONE_eBRb4KMmOYpwoiLgcPDymDzkrAekjHGtYDjzg-XCvUhrn1XHMHmvW4g7G3aXYW494CRgsCggbCx0PUI2iUxTiuEzFdTpzJpvmSNdL-dc_xbTEK9x9tHSQwCVow3lnWzbTQOoT3n2zFCaePRF1A2Y1WS6ZILr-udcgtGpHcwkenSk"/>
+</div>
+<span>Amaya Perera</span>
+</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant">Lumina Studios</td>
+<td class="py-4 px-6">Wedding</td>
+<td class="py-4 px-6">
+<div>Oct 12, 2024</div>
+<div class="text-sm text-on-surface-variant">09:00 AM</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-tertiary-container/30 text-on-tertiary-container">
+                                        Pending
+                                    </span>
+</td>
+<td class="py-4 px-6">
+<div class="flex items-center justify-end gap-2 text-on-surface-variant">
+<button class="p-1.5 hover:bg-surface-container-high rounded-full transition-colors" title="View">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+<button class="p-1.5 hover:bg-surface-container-high rounded-full transition-colors text-primary" title="Approve">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</button>
+<button class="p-1.5 hover:bg-surface-container-high rounded-full transition-colors" title="Message">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Confirmed -->
+<tr class="border-b border-surface-container-high table-row-hover transition-colors">
+<td class="py-4 px-6 font-medium">#BK-2024-002</td>
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container overflow-hidden flex items-center justify-center text-sm font-bold text-on-secondary-container">
+                                            KS
+                                        </div>
+<span>Kavindu Silva</span>
+</div>
+</td>
+<td class="py-4 px-6 text-on-surface-variant">Aura Captures</td>
+<td class="py-4 px-6">Pre-shoot</td>
+<td class="py-4 px-6">
+<div>Nov 05, 2024</div>
+<div class="text-sm text-on-surface-variant">03:30 PM</div>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary-container/30 text-on-primary-container">
+                                        Confirmed
+                                    </span>
+</td>
+<td class="py-4 px-6">
+<div class="flex items-center justify-end gap-2 text-on-surface-variant">
+<button class="p-1.5 hover:bg-surface-container-high rounded-full transition-colors" title="View">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+</button>
+<button class="p-1.5 hover:bg-surface-container-high rounded-full transition-colors" title="Message">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</body></html>

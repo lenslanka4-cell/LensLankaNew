@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#715856",
+                      "surface": "#fff8f5",
+                      "on-tertiary-fixed-variant": "#58413f",
+                      "on-secondary-container": "#626361",
+                      "surface-container-lowest": "#ffffff",
+                      "on-background": "#1e1b18",
+                      "on-primary-container": "#472c29",
+                      "error": "#ba1a1a",
+                      "primary-fixed": "#ffdad6",
+                      "on-secondary-fixed-variant": "#464745",
+                      "surface-dim": "#e1d8d4",
+                      "surface-bright": "#fff8f5",
+                      "on-error": "#ffffff",
+                      "on-primary-fixed": "#2c1513",
+                      "on-primary-fixed-variant": "#5d3f3c",
+                      "surface-container-high": "#efe6e2",
+                      "outline": "#827472",
+                      "surface-container": "#f5ece7",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#fbf2ed",
+                      "inverse-surface": "#34302c",
+                      "secondary-fixed-dim": "#c7c6c4",
+                      "on-secondary-fixed": "#1a1c1a",
+                      "tertiary-fixed-dim": "#dfbfbc",
+                      "primary": "#775653",
+                      "primary-fixed-dim": "#e6bdb8",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e9e1dc",
+                      "outline-variant": "#d4c3c1",
+                      "primary-container": "#b8928e",
+                      "on-surface": "#1e1b18",
+                      "inverse-primary": "#e6bdb8",
+                      "tertiary-fixed": "#fddbd7",
+                      "error-container": "#ffdad6",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#775653",
+                      "surface-container-highest": "#e9e1dc",
+                      "inverse-on-surface": "#f8efea",
+                      "secondary-fixed": "#e3e2e0",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed": "#291715",
+                      "background": "#fff8f5",
+                      "tertiary-container": "#b29491",
+                      "on-surface-variant": "#504443",
+                      "on-tertiary-container": "#422e2b",
+                      "secondary-container": "#e0e0dd",
+                      "secondary": "#5e5f5d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "80px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Noto Serif"],
+                      "headline-xl": ["Noto Serif"],
+                      "body-md": ["Manrope"],
+                      "label-sm": ["Manrope"],
+                      "headline-lg": ["Noto Serif"],
+                      "body-lg": ["Manrope"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20 bg-surface dark:bg-surface-dim shadow-sm opacity-95">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim tracking-tight cursor-pointer">Aura Weddings</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary cursor-pointer transition-transform duration-200 active:scale-95" href="#">Photographers</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="#">Venues</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="#">Planners</a>
+<a class="text-secondary dark:text-secondary-fixed-dim font-body-md hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 cursor-pointer transition-transform duration-200 active:scale-95" href="#">Inspiration</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block text-on-surface-variant font-label-sm uppercase tracking-widest hover:text-primary transition-colors">For Vendors</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm uppercase tracking-widest hover:bg-tertiary transition-all duration-300 active:scale-95">Sign In</button>
+</div>
+</header>
+<main class="pt-20 min-h-screen max-w-container-max mx-auto flex gap-gutter px-margin-mobile md:px-gutter">
+<!-- SideNavBar (Filters) -->
+<aside class="hidden lg:flex flex-col p-8 gap-unit sticky top-20 h-[calc(100vh-80px)] bg-surface-container-low dark:bg-surface-container shadow-sm w-80 shrink-0">
+<div class="mb-6">
+<h2 class="font-headline-md text-headline-md text-on-surface">Filters</h2>
+<p class="text-on-surface-variant font-body-md opacity-70">Refine your search</p>
+</div>
+<div class="flex flex-col gap-6 overflow-y-auto pr-2 custom-scrollbar">
+<!-- Location -->
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Location</label>
+<select class="w-full bg-transparent border border-outline-variant p-3 font-body-md rounded-lg focus:ring-primary focus:border-primary outline-none transition-all">
+<option>All Districts</option>
+<option>Colombo</option>
+<option>Kandy</option>
+<option>Galle</option>
+<option>Negombo</option>
+</select>
+</div>
+<!-- Budget -->
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Budget (Rs)</label>
+<input class="w-full h-1 bg-outline-variant rounded-lg appearance-none cursor-pointer accent-primary" max="1000000" min="50000" step="10000" type="range"/>
+<div class="flex justify-between text-xs text-on-surface-variant mt-2">
+<span>50k</span>
+<span>1M+</span>
+</div>
+</div>
+<!-- Wedding Type -->
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Wedding Type</label>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 border-outline-variant text-primary focus:ring-primary" name="type" type="radio"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Indoor</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 border-outline-variant text-primary focus:ring-primary" name="type" type="radio"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Outdoor</span>
+</label>
+</div>
+</div>
+<!-- Photography Style -->
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Photography Style</label>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Traditional</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Cinematic</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Candid</span>
+</label>
+</div>
+</div>
+<!-- Services -->
+<div>
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Services</label>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Photography</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Videography</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 rounded-sm border-outline-variant text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md text-on-surface group-hover:text-primary transition-colors">Drone</span>
+</label>
+</div>
+</div>
+<!-- Availability -->
+<div class="mb-8">
+<label class="block font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">Availability</label>
+<input class="w-full bg-transparent border border-outline-variant p-3 font-body-md rounded-lg focus:ring-primary focus:border-primary outline-none transition-all" type="date"/>
+</div>
+</div>
+<button class="mt-auto w-full bg-primary text-on-primary py-4 rounded-full font-label-sm uppercase tracking-widest hover:bg-tertiary transition-all duration-300 shadow-sm active:scale-95">Apply Filters</button>
+</aside>
+<!-- Main Content Area -->
+<section class="flex-1 py-12 overflow-x-hidden">
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-2">Find Your Photographer</h1>
+<p class="text-on-surface-variant font-body-lg italic">128 exquisite storytellers found for your wedding</p>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant font-label-sm">
+<span>Sort by:</span>
+<button class="flex items-center gap-1 font-bold text-primary uppercase tracking-widest">Recommended <span class="material-symbols-outlined text-[18px]">keyboard_arrow_down</span></button>
+</div>
+</header>
+<!-- Photographer Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Stunning portfolio" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic high-end wedding portrait in a lush tropical garden at sunset, showcasing a couple in elegant traditional attire. The lighting is soft, warm, and golden, creating long romantic shadows. The visual style is editorial and minimalist, with a refined color palette of dusty roses and deep greens. The overall mood is ethereal and sophisticated." src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0"/>
+<div class="absolute top-4 right-4 bg-surface/90 px-3 py-1 backdrop-blur-sm">
+<span class="font-label-sm text-[10px] uppercase tracking-widest text-primary">Featured</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Amara Studio</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.9 (42)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Colombo, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Fine Art</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Cinematic</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img alt="Wedding Detail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A minimalist architectural wedding scene featuring a couple standing in a high-contrast hallway with large windows and soft afternoon light. The aesthetic is clean, professional, and editorial, with a palette dominated by warm whites, mauves, and soft charcoals. The lighting is directional, highlighting the textures of the silk wedding dress and the sleek groom's suit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUgJ9sLr9jFNeZCSkNFN6P38waor2Prp9sMlUfR7WKdJL6BeCx4SxNcrRX-eqX45C-80u3zZ97sdI2YdrTSGXmYWvdSJ_gtkEZ37EAg7WKv98GzLcWsyhczCgWW01SvDlFaGoycnU1OMeR11Hx2lxXqIppVo2sPTiG7BiURyUTgkrMh3JfLbmx_4pR0o2fdElYsHht9_DDzduZDpLPSdQicoN-I127HoXHKAjzNpIkMGHSDoOXbi7DSyctC-EgSI8vtYdP4jVnXZI4"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Lumina Stories</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">5.0 (28)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Kandy, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Documentary</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Film</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img alt="Editorial Portrait" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-fashion wedding portrait set in a colonial estate, capturing a bride in a veil with soft, diffused morning light. The composition is artistic and asymmetrical, focusing on negative space and clean lines. The color palette is a sophisticated blend of muted roses, ivory, and soft browns. The mood is calm, timeless, and deeply romantic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSMkK0I8_Ot17kMJ7O6DVB1aDU3V4q4K7o9hR6KPchBQWFikrhR509raeKxB4HWpuI-FLo3xlQK6KSWyDw_WUI7VmcWXVrvA1PceAAsiqXqsDqbeF0v7p6k7ONjhSFfl72mQfJHmM3GfBjeNvU-TSDzFzuUSAHprxVqOUPdGnppZLR_pwZJFdBIsy8gWAZ1xzi8aBViEBGeUvlwrnqm47FG43wM8jwqFLsw6VuVBooi_FXE11RRzBAE_AZsXGkTTqCgGZjbedqvgTz"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Elysian Frames</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.8 (56)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Galle, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Editorial</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Portrait</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img alt="Outdoor Wedding" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A wide-angle landscape shot of an outdoor wedding ceremony at dusk on a beach. The sky is filled with hues of soft pink and lilac. The setup is minimalist with clean wooden chairs and white floral arrangements. The photography style is airy and expansive, reflecting a high-end luxury brand identity centered around atmospheric minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAM_jmuXM1TnnpwmDqa5Jkhpb9OeWUeBGcwhTxcI_LlMSEr7NCheSZ5vgMZgKLKIhMQyQ1PZg249hmdLcm9oLpk7bql6_tyPdr7SFIH6_8Ksad7Qqzdm0n40_IEOczgLKa_qhLs99iGXPV4rbeLlo2pS9itaKAttC_Udxxlngl_t4VfGtBONKfN2ryaw0vmP7Rp36gXW5DTbX34BBABvJIATb4OcR9hfU54vfoZCwAXl_5Lz5QR3mk7ju_das06AOjBYhLS8RmhATF"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Coastline Visuals</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.7 (31)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Negombo, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Candid</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Drone</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img alt="Ceremony Moment" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A detailed macro shot of wedding rings resting on a piece of handmade textured paper with elegant calligraphy. The lighting is soft and side-lit, creating gentle highlights and deep shadows. The color palette is tonal, using shades of warm white, beige, and dusty rose. The overall aesthetic is one of quiet, high-end sophistication and professional curation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnQCUqqQ34l53LEqjCDv8Z-xMrVtnLFIQRrVr7CrmJlN9LIKFVdd23Ot6uR4niXcNmAc5FG_agIDFtTiVj014R5sdbiKST515Acjk-2aMWk0Zui8oXInc_wCNuVX-3Vjj75xNXzeg4T4CjKW6gpiR_6MQ4vI2mWihQd13EifYVm3NLH5gRtfG0hcbpVQbcsWoPAqSRDGXbdVhfTQWwZzDxMdnrlx2C9mc44ds01gjxP_dQkxH9VK37FAG4Mv_Mjgub46QAGwUa5KRr"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Heritage Arts</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.9 (67)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Kandy, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Traditional</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Luxury</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group relative bg-surface-container-lowest overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] overflow-hidden bg-surface-variant">
+<img alt="Celebration" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A candid, high-speed photograph of a couple laughing during their exit under a shower of white rose petals. The lighting is bright and cheerful, yet remains sophisticated and well-balanced. The background is slightly blurred, emphasizing the joy and motion of the moment. The color palette stays within the warm, earthy neutrals and dusty rose accents characteristic of the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4CTvyIsGz-yzkz7Y-k8TXRIMDTzLgCx9DVj2tei4pCxqW6cCr-6FZed96AAuomgXccTCzy3P-5ziFNIshI3Ad_9LrGNTVqw6nZ3WwQqlu_fbnsHZyLfnLCxcemVB958GW9fjyW0KwYwoXOZfcSHW2zWxe7IJWFmjgEDfr400rmlTSf6Q75_ixNwPw6coZW7-TOrS1sTmeb90ettRgMEaL1vcF3PkXELVloo9tdUQ1V5_sR62qzJXal79FzQHTvjUcRebcGa_gGrRh"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-headline-md text-on-surface">Soul Capture</h3>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm">4.6 (19)</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6">Colombo, Sri Lanka</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Candid</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-label-sm uppercase tracking-widest">Lifestyle</span>
+</div>
+<button class="w-full border border-primary text-primary py-3 rounded-none font-label-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-all duration-300">View Profile</button>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex justify-center items-center gap-4">
+<button class="w-12 h-12 flex items-center justify-center rounded-full border border-outline-variant hover:border-primary text-secondary transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-primary text-on-primary font-bold">1</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-variant text-on-surface transition-all">2</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-variant text-on-surface transition-all">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-variant text-on-surface transition-all">12</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full border border-outline-variant hover:border-primary text-secondary transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-gutter border-t border-outline-variant bg-surface-container-highest dark:bg-inverse-surface mt-20">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-12 mb-12">
+<div class="font-headline-lg text-headline-lg text-primary">Aura Weddings</div>
+<div class="flex flex-wrap gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all font-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all font-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all font-body-md" href="#">Contact Support</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all font-body-md" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim underline transition-all font-body-md" href="#">Press Kit</a>
+</div>
+</div>
+<div class="pt-8 border-t border-outline/20 flex flex-col md:flex-row justify-between items-center gap-4 text-on-surface-variant dark:text-inverse-on-surface opacity-60">
+<p class="font-label-sm text-label-sm">© 2024 Aura Weddings. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">brand_awareness</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">share</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">favorite</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

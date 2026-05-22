@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ceylon Wedding | Photographer Dashboard</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;700&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#775653",
+                        "tertiary": "#715856",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#e6bdb8",
+                        "outline-variant": "#d4c3c1",
+                        "on-surface-variant": "#504443",
+                        "surface-dim": "#e1d8d4",
+                        "on-primary-container": "#472c29",
+                        "surface-container-low": "#fbf2ed",
+                        "on-tertiary-fixed-variant": "#58413f",
+                        "on-primary-fixed-variant": "#5d3f3c",
+                        "on-tertiary-fixed": "#291715",
+                        "background": "#fff8f5",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#fddbd7",
+                        "primary": "#775653",
+                        "secondary-fixed": "#e3e2e0",
+                        "tertiary-container": "#b29491",
+                        "secondary-fixed-dim": "#c7c6c4",
+                        "on-surface": "#1e1b18",
+                        "surface-container": "#f5ece7",
+                        "primary-fixed": "#ffdad6",
+                        "on-secondary-container": "#626361",
+                        "surface": "#fff8f5",
+                        "on-background": "#1e1b18",
+                        "secondary-container": "#e0e0dd",
+                        "on-secondary-fixed": "#1a1c1a",
+                        "secondary": "#5e5f5d",
+                        "outline": "#827472",
+                        "surface-container-high": "#efe6e2",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f8efea",
+                        "surface-bright": "#fff8f5",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e9e1dc",
+                        "on-tertiary-container": "#422e2b",
+                        "on-secondary-fixed-variant": "#464745",
+                        "primary-container": "#b8928e",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed": "#2c1513",
+                        "inverse-primary": "#e6bdb8",
+                        "surface-container-highest": "#e9e1dc",
+                        "tertiary-fixed-dim": "#dfbfbc",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#34302c",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "section-gap": "80px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Noto Serif"],
+                        "body-lg": ["Manrope"],
+                        "label-sm": ["Manrope"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["Noto Serif"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        body {
+            background-color: #fff8f5;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<div class="flex min-h-screen">
+<!-- SideNavBar Component -->
+<aside class="hidden md:flex flex-col h-screen p-4 border-r border-outline-variant bg-surface-container-low w-64 fixed left-0 top-0 overflow-y-auto">
+<div class="mb-10 px-4">
+<h1 class="font-headline-md text-headline-md text-on-surface">Ceylon Wedding</h1>
+<p class="font-label-sm text-label-sm text-secondary tracking-widest mt-1">PREMIUM MARKETPLACE</p>
+</div>
+<nav class="flex-grow space-y-2">
+<a class="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="font-body-md text-body-md">My Favorites</span>
+</a>
+<a class="flex items-center gap-4 bg-primary-container text-on-primary-container rounded-full px-4 py-3 scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">event_available</span>
+<span class="font-body-md text-body-md">Bookings</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-body-md text-body-md">Messages</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full group" href="#">
+<span class="material-symbols-outlined">checklist_rtl</span>
+<span class="font-body-md text-body-md">Wedding Checklist</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-outline-variant pt-6 pb-2 space-y-2">
+<a class="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+<a class="flex items-center gap-4 text-on-surface-variant px-4 py-3 hover:bg-surface-variant transition-all rounded-full" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-body-md text-body-md">Support</span>
+</a>
+<div class="flex items-center gap-3 px-4 py-4 mt-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container">photo_camera</span>
+</div>
+<div>
+<p class="font-body-md text-body-md font-semibold">Aura Studios</p>
+<p class="text-[10px] text-secondary">Premium Vendor</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="flex-grow md:ml-64 w-full">
+<!-- Top Header Action Bar -->
+<header class="h-20 bg-surface shadow-sm sticky top-0 z-30 flex justify-between items-center px-gutter max-w-container-max mx-auto w-full">
+<div class="flex flex-col">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Dashboard</p>
+<h2 class="font-headline-md text-headline-md text-on-surface">Welcome back, Aura Studios</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-2 px-4 py-2 bg-surface-container rounded-full">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Account Status: Active</span>
+</div>
+<div class="flex gap-4">
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors">notifications</button>
+<button class="material-symbols-outlined text-secondary hover:text-primary transition-colors">account_circle</button>
+</div>
+</div>
+</header>
+<div class="p-gutter max-w-container-max mx-auto">
+<!-- Analytics Overview -->
+<section class="mb-section-gap grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_4px_24px_rgba(184,146,142,0.06)] flex flex-col justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2">Total Earnings</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">LKR 842,500</h3>
+</div>
+<div class="mt-6 flex items-center gap-2 text-green-600">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+<span class="font-label-sm text-label-sm">+12% from last month</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_4px_24px_rgba(184,146,142,0.06)] flex flex-col justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2">Profile Views</p>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">1,284</h3>
+</div>
+<div class="mt-6 flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span class="font-label-sm text-label-sm">High interest this week</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl shadow-[0_4px_24px_rgba(184,146,142,0.06)] flex flex-col justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2">Average Rating</p>
+<div class="flex items-center gap-2">
+<h3 class="font-headline-lg text-headline-lg text-on-surface">4.9</h3>
+<div class="flex text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+</div>
+<p class="mt-6 font-label-sm text-label-sm text-secondary">Based on 48 verified reviews</p>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Column Left: Bookings & Requests -->
+<div class="lg:col-span-2 space-y-section-gap">
+<!-- Booking Requests (Bento Style) -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h4 class="font-headline-md text-headline-md text-on-surface">Pending Inquiries</h4>
+<button class="text-primary font-label-sm text-label-sm uppercase hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Request Card 1 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-[0_8px_32px_rgba(184,146,142,0.1)] transition-all duration-300 border border-transparent hover:border-outline-variant">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-primary-container rounded-full overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a sophisticated young couple dressed in elegant wedding attire, posing against a warm, sunlit architectural background. The scene is shot with a shallow depth of field, highlighting their joyful expressions. The overall atmosphere is airy, luxurious, and romantic, perfectly reflecting the high-end editorial style of the Ceylon Wedding platform with its soft, warm lighting and dusty rose undertones." src="https://lh3.googleusercontent.com/aida/ADBb0uigSmQUnGDlUqRmKnSXd38WgNaUG9_mwgmUFF4sajg2-eJOjOTz5IhDOVoCZSv1nYmT89Xj2XkpjyOlrAX65XJHXMFNwc0J9n94rm50_evF4bNcz9jbect_mym9Icqryf484so55Xp2v9RKfejoQkZRCq3W-IkBuevlZ8DWdIoAso119zRCrkK0Vs04YOmqsBG4q3wGbLBzcnhCQRh8NOmp2SklDdAiQq1xrRWNfMu2upUuO7vDCA9PTMdrVJ9nGBgobVcCSpvv5B0"/>
+</div>
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-[10px] rounded-full uppercase tracking-tighter">New Request</span>
+</div>
+<h5 class="font-headline-md text-body-lg text-on-surface mb-1">Amara &amp; Dinith</h5>
+<p class="font-body-md text-label-sm text-secondary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                                        Dec 14, 2024 • Colombo
+                                    </p>
+<button class="w-full py-3 bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-widest rounded-sm group-hover:bg-on-primary-fixed-variant transition-colors">Review Request</button>
+</div>
+<!-- Request Card 2 -->
+<div class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-[0_8px_32px_rgba(184,146,142,0.1)] transition-all duration-300 border border-transparent hover:border-outline-variant">
+<div class="flex justify-between items-start mb-6">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">person</span>
+</div>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant font-label-sm text-[10px] rounded-full uppercase tracking-tighter">Awaiting Reply</span>
+</div>
+<h5 class="font-headline-md text-body-lg text-on-surface mb-1">Sashini &amp; Kevin</h5>
+<p class="font-body-md text-label-sm text-secondary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                                        Jan 08, 2025 • Kandy
+                                    </p>
+<button class="w-full py-3 bg-surface-container-highest text-on-surface font-label-sm text-label-sm uppercase tracking-widest rounded-sm hover:bg-outline-variant transition-colors">Resume Chat</button>
+</div>
+</div>
+</section>
+<!-- Accepted Bookings: Upcoming Schedule -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h4 class="font-headline-md text-headline-md text-on-surface">Confirmed Schedule</h4>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant rounded-full text-secondary hover:text-primary"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="p-2 border border-outline-variant rounded-full text-secondary hover:text-primary"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Confirmed Item 1 -->
+<div class="flex items-center gap-6 bg-surface-container p-6 rounded-xl">
+<div class="text-center min-w-[60px]">
+<p class="font-label-sm text-label-sm text-primary uppercase">Nov</p>
+<p class="font-headline-lg text-headline-lg text-on-surface leading-none">22</p>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex-grow">
+<h5 class="font-headline-md text-body-lg text-on-surface">The Grand Wedding of Ishani &amp; Roshan</h5>
+<p class="font-body-md text-label-sm text-secondary">Kingsbury Hotel, Colombo • 09:00 AM Call Time</p>
+</div>
+<div class="hidden md:block text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest px-4 py-2 rounded-full inline-block">12 Days to go</p>
+</div>
+<button class="material-symbols-outlined text-secondary hover:text-primary">more_vert</button>
+</div>
+<!-- Confirmed Item 2 -->
+<div class="flex items-center gap-6 bg-surface-container p-6 rounded-xl">
+<div class="text-center min-w-[60px]">
+<p class="font-label-sm text-label-sm text-primary uppercase">Dec</p>
+<p class="font-headline-lg text-headline-lg text-on-surface leading-none">05</p>
+</div>
+<div class="h-10 w-[1px] bg-outline-variant"></div>
+<div class="flex-grow">
+<h5 class="font-headline-md text-body-lg text-on-surface">Pre-wedding Shoot: Malin &amp; Thara</h5>
+<p class="font-body-md text-label-sm text-secondary">Galle Fort • Sunset Session</p>
+</div>
+<div class="hidden md:block text-right">
+<p class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest px-4 py-2 rounded-full inline-block">25 Days to go</p>
+</div>
+<button class="material-symbols-outlined text-secondary hover:text-primary">more_vert</button>
+</div>
+</div>
+</section>
+</div>
+<!-- Column Right: Messages & Quick Tools -->
+<aside class="space-y-section-gap">
+<!-- Recent Messages Sidebar -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden shadow-sm">
+<div class="p-6 border-b border-outline-variant bg-surface-container-high">
+<h4 class="font-headline-md text-headline-md text-on-surface">Recent Inquiries</h4>
+</div>
+<div class="divide-y divide-outline-variant">
+<!-- Message Item -->
+<div class="p-6 hover:bg-surface-variant transition-colors cursor-pointer bg-surface-container-lowest">
+<div class="flex justify-between items-start mb-2">
+<span class="font-body-md text-body-md font-bold text-on-surface">Dilini Perera</span>
+<span class="font-label-sm text-[10px] text-secondary">2h ago</span>
+</div>
+<p class="text-label-sm text-on-surface-variant line-clamp-2">"Hi Aura Studios! We loved your portfolio. Are you available for a wedding in Galle next year?"</p>
+</div>
+<!-- Message Item -->
+<div class="p-6 hover:bg-surface-variant transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-2">
+<span class="font-body-md text-body-md font-medium text-on-surface">Arjuna Wijesinghe</span>
+<span class="font-label-sm text-[10px] text-secondary">Yesterday</span>
+</div>
+<p class="text-label-sm text-secondary line-clamp-2">"Thanks for the quote. We'll discuss and get back to you soon."</p>
+</div>
+<!-- Message Item -->
+<div class="p-6 hover:bg-surface-variant transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-2">
+<span class="font-body-md text-body-md font-medium text-on-surface">Ruwani Fernando</span>
+<span class="font-label-sm text-[10px] text-secondary">Oct 28</span>
+</div>
+<p class="text-label-sm text-secondary line-clamp-2">"Sent over the reference mood board for our pre-shoot session."</p>
+</div>
+</div>
+<div class="p-4 bg-surface-container-lowest text-center">
+<button class="text-primary font-label-sm text-label-sm uppercase tracking-widest hover:underline">Open Inbox</button>
+</div>
+</div>
+<!-- Mini Banner/Marketing -->
+<div class="relative h-64 rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover" data-alt="A wide-angle, cinematic photograph of a high-end destination wedding ceremony set against a breathtaking tropical beach at sunset. The lighting is golden and ethereal, casting long shadows and a romantic glow over the elegant floral arrangements and white-draped seating. The aesthetic is extremely clean and minimalist, focusing on the natural beauty of the Sri Lankan coastline and the sophisticated luxury of the event setup." src="https://lh3.googleusercontent.com/aida/ADBb0uhKYuPxht6N-0x3F5OAAtrsjR2gf1qNx4H_Oq42hUoem4-ExbDfYO8WQTp9jbsJVpjgSVZBLJTU5Own0icxOBylvVw7Jky2-vODwQe9eycCC_zJL7rtJG7aiBnWj3CZ4kXHINOR6zC7SI142LDvPXQmbcwcY7slzOSy6o4K5qCab1Z_Bxf6y7NXS8Czli30-pXB81QlRCCO55a2adShwkXv8RXIme9AZe-cEhFDvRAqA9pRH2qq-tudcRJ4AQhfgyoOwMMBOOvDkQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<p class="font-label-sm text-label-sm text-white/70 uppercase tracking-[0.2em] mb-2">Promote Studio</p>
+<h5 class="font-headline-md text-white mb-4">Reach 5x more couples with Premium Spotlight.</h5>
+<button class="bg-white text-on-surface font-label-sm text-label-sm py-2 px-6 rounded-sm uppercase tracking-widest hover:bg-primary hover:text-white transition-colors self-start">Learn More</button>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full py-8 px-gutter border-t border-outline-variant bg-surface-container-lowest mt-section-gap">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start">
+<p class="font-headline-md text-headline-md text-primary">Ceylon Wedding</p>
+<p class="font-label-sm text-label-sm text-secondary mt-1">© 2024 Ceylon Wedding. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</main>
+</div>
+<!-- Mobile Bottom Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-surface shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-40 flex items-center justify-around border-t-0">
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-[10px] font-label-sm uppercase mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center text-secondary">
+<span class="material-symbols-outlined">event_available</span>
+<span class="text-[10px] font-label-sm uppercase mt-1">Bookings</span>
+</button>
+<button class="flex flex-col items-center text-secondary">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-label-sm uppercase mt-1">Inbox</span>
+</button>
+<button class="flex flex-col items-center text-secondary">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-label-sm uppercase mt-1">Profile</span>
+</button>
+</nav>
+</body></html>
