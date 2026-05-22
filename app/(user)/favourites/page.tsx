@@ -14,6 +14,10 @@ const favouritesData: VendorCardData[] = [
     tags: ["Fine Art", "Cinematic"],
     isFavourited: true,
     profileHref: "/vendors/1",
+<<<<<<< HEAD
+=======
+    category: "Photographer"
+>>>>>>> frontend
   },
   {
     name: "Luminary Collective",
@@ -25,6 +29,10 @@ const favouritesData: VendorCardData[] = [
     tags: ["Documentary", "Film"],
     isFavourited: true,
     profileHref: "/vendors/2",
+<<<<<<< HEAD
+=======
+    category: "Photographer"
+>>>>>>> frontend
   },
 ];
 
