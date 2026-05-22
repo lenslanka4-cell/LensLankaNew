@@ -96,8 +96,8 @@ export default function AdminVendorsPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80" alt="Serendib Studios" />
+                  <div className="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface-variant">
+                    <span className="material-symbols-outlined text-xl">photo_camera</span>
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Serendib Studios</p>
@@ -139,8 +139,8 @@ export default function AdminVendorsPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1532712938736-5e153c559817?auto=format&fit=crop&w=800&q=80" alt="Lumina Cinema" />
+                  <div className="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface-variant">
+                    <span className="material-symbols-outlined text-xl">videocam</span>
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Lumina Cinema</p>
@@ -181,8 +181,8 @@ export default function AdminVendorsPage() {
             <tr className="hover:bg-surface-container-low/30 transition-colors group">
               <td className="px-3 md:px-6 py-3 md:py-5 border-b-0">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-lg overflow-hidden bg-surface-variant">
-                    <img className="w-full h-full object-cover" src="https://images.unsplash.com/photo-1607198179219-c6e7a27eb6df?auto=format&fit=crop&w=800&q=80" alt="Velvet Frames" />
+                  <div className="w-10 h-10 rounded-lg bg-surface-variant flex items-center justify-center text-on-surface-variant">
+                    <span className="material-symbols-outlined text-xl">photo_camera</span>
                   </div>
                   <div>
                     <p className="font-headline-md text-[16px] text-on-surface">Velvet Frames</p>

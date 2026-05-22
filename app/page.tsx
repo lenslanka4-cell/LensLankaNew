@@ -18,14 +18,14 @@ const Hero = () => (
     </div>
     <div className="relative z-20 max-w-container-max mx-auto px-gutter w-full text-white text-center md:text-left">
       <div className="max-w-2xl md:max-w-2xl mx-auto md:mx-0">
-        <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding photographer</h1>
-        <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class studios that turn your most precious moments into timeless pieces of art.</p>
+        <h1 className="font-headline-xl text-headline-xl mb-6 leading-tight">Find your perfect wedding vendors</h1>
+        <p className="font-body-lg text-body-lg mb-10 opacity-90">Discover world-class professionals who will turn your vision into an unforgettable celebration.</p>
         <div className="flex gap-4 justify-center md:justify-start">
           <button className="bg-on-background text-background px-8 py-4 rounded font-label-sm text-label-sm hover:scale-105 transition-transform">
-            Browse Photographers
+            Browse Vendors
           </button>
           <button className="border border-white text-white px-8 py-4 rounded font-label-sm text-label-sm hover:bg-white/10 transition-colors">
-            View Styles
+            View Categories
           </button>
         </div>
       </div>
@@ -53,48 +53,115 @@ const AboutSection = () => (
   </section>
 );
 
-const Categories = () => (
-  <section className="py-section-gap">
-    <div className="max-w-container-max mx-auto px-gutter">
-      <div className="text-center mb-16">
-        <h2 className="font-headline-lg text-headline-lg mb-4">Discover Your Style</h2>
-        <p className="font-body-md text-body-md text-on-surface-variant">Explore curated galleries organized by aesthetic preference.</p>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        {[
-          {
-            title: "Fine Art",
-            label: "Atmospheric",
-            src: "https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80",
-          },
-          {
-            title: "Documentary",
-            label: "Authentic",
-            src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80",
-          },
-          {
-            title: "Destination",
-            label: "Global",
-            src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
-          },
-          {
-            title: "Modern",
-            label: "Sleek",
-            src: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80",
-          },
-        ].map((cat, i) => (
-          <div key={i} className="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
-            <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt={cat.title} src={cat.src} />
-            <div className="absolute inset-0 bg-gradient-to-t from-on-primary-fixed/80 to-transparent flex flex-col justify-end p-8">
-              <span className="font-label-sm text-label-sm text-primary-fixed mb-2">{cat.label}</span>
-              <h3 className="font-headline-md text-headline-md text-white">{cat.title}</h3>
-            </div>
+const categoriesList = [
+  { title: "Photographers", desc: "Capture every timeless moment.", src: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" },
+  { title: "Makeup Artists", desc: "Radiant looks for your special day.", src: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" },
+  { title: "DJ Artists", desc: "Set the mood and keep the party alive.", src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80" },
+  { title: "Decorators", desc: "Transform any space into a dream.", src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" },
+  { title: "Wedding Venues", desc: "The perfect backdrop for your vows.", src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" },
+  { title: "Event Planners", desc: "Flawless execution from start to finish.", src: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" }
+];
+
+const Categories = () => {
+  const [currentIndex, setCurrentIndex] = React.useState(categoriesList.length);
+  const [itemsPerView, setItemsPerView] = React.useState(4);
+  const [gap, setGap] = React.useState(24);
+  const [isTransitioning, setIsTransitioning] = React.useState(false);
+
+  const extendedList = [...categoriesList, ...categoriesList, ...categoriesList];
+
+  React.useEffect(() => {
+    const check = () => {
+      if (window.innerWidth < 768) {
+        setItemsPerView(1.15);
+        setGap(16);
+      } else if (window.innerWidth < 1024) {
+        setItemsPerView(2.2);
+        setGap(24);
+      } else {
+        setItemsPerView(4);
+        setGap(24);
+      }
+    };
+    check();
+    window.addEventListener("resize", check);
+    return () => window.removeEventListener("resize", check);
+  }, []);
+
+  const handleNext = () => {
+    if (isTransitioning) return;
+    setIsTransitioning(true);
+    setCurrentIndex(prev => prev + 1);
+  };
+
+  const handlePrev = () => {
+    if (isTransitioning) return;
+    setIsTransitioning(true);
+    setCurrentIndex(prev => prev - 1);
+  };
+
+  React.useEffect(() => {
+    if (isTransitioning) {
+      const timer = setTimeout(() => {
+        setIsTransitioning(false);
+        if (currentIndex <= 0) {
+          setCurrentIndex(categoriesList.length);
+        } else if (currentIndex >= categoriesList.length * 2) {
+          setCurrentIndex(categoriesList.length);
+        }
+      }, 500);
+      return () => clearTimeout(timer);
+    }
+  }, [currentIndex, isTransitioning]);
+
+  return (
+    <section className="py-section-gap relative overflow-hidden">
+      <div className="max-w-container-max mx-auto px-gutter">
+        <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-8 md:mb-12 gap-6 text-center md:text-left">
+          <div className="w-full md:w-auto">
+            <h2 className="font-headline-lg text-headline-lg mb-4">Discover Services</h2>
+            <p className="font-body-md text-body-md text-on-surface-variant">Explore curated categories to bring your vision to life.</p>
           </div>
-        ))}
+          <div className="hidden md:flex gap-4 shrink-0">
+            <button onClick={handlePrev} className="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors"><span className="material-symbols-outlined">chevron_left</span></button>
+            <button onClick={handleNext} className="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors"><span className="material-symbols-outlined">chevron_right</span></button>
+          </div>
+        </div>
+        
+        <div className="relative">
+          <div 
+            className={`flex ${isTransitioning ? 'transition-transform duration-500 ease-out' : ''}`}
+            style={{ 
+              gap: `${gap}px`,
+              transform: `translateX(calc(-${currentIndex} * (calc((100% - ${gap * (itemsPerView - 1)}px) / ${itemsPerView}) + ${gap}px)))` 
+            }}
+          >
+            {extendedList.map((cat, i) => (
+              <div 
+                key={i} 
+                className="flex-shrink-0" 
+                style={{ width: `calc((100% - ${gap * (itemsPerView - 1)}px) / ${itemsPerView})` }}
+              >
+                <div className="group relative aspect-[3/4] overflow-hidden rounded-lg cursor-pointer">
+                  <img className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt={cat.title} src={cat.src} />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+                    <span className="font-label-sm text-label-sm text-primary-fixed mb-2">{cat.desc}</span>
+                    <h3 className="font-headline-md text-headline-md text-white">{cat.title}</h3>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="flex md:hidden gap-4 mt-8 justify-center">
+            <button onClick={handlePrev} className="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors"><span className="material-symbols-outlined">chevron_left</span></button>
+            <button onClick={handleNext} className="w-12 h-12 rounded-full border border-outline flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors"><span className="material-symbols-outlined">chevron_right</span></button>
+        </div>
       </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 const rankingsData: VendorCardData[] = [
   {
@@ -105,33 +172,37 @@ const rankingsData: VendorCardData[] = [
     price: "LKR 75,000+",
     src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/1",
+    category: "Photographer"
   },
   {
-    name: "Luminary Collective",
+    name: "Glow & Glam",
     rating: "4.8",
     reviews: "98",
     location: "Kandy",
     price: "LKR 60,000+",
-    src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
+    src: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/2",
+    category: "Makeup Artist"
   },
   {
-    name: "Everglow Imagery",
+    name: "Sonic Waves",
     rating: "4.8",
     reviews: "76",
     location: "Galle",
     price: "LKR 100,000+",
-    src: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80",
+    src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/3",
+    category: "DJ Artist"
   },
   {
-    name: "Everglow Imagery",
-    rating: "4.8",
-    reviews: "76",
-    location: "Galle",
-    price: "LKR 100,000+",
-    src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=80",
+    name: "Petals & Drapes",
+    rating: "4.9",
+    reviews: "112",
+    location: "Colombo",
+    price: "LKR 150,000+",
+    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80",
     profileHref: "/vendors/4",
+    category: "Decorator"
   },
 ];
 
@@ -140,8 +211,8 @@ const Rankings = () => (
     <div className="max-w-container-max mx-auto px-gutter">
       <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left">
         <div>
-          <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Studios</h2>
-          <p className="font-body-md text-body-md text-on-surface-variant">The most coveted photographers of 2024.</p>
+          <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Vendors</h2>
+          <p className="font-body-md text-body-md text-on-surface-variant">The most coveted vendors of 2024.</p>
         </div>
         <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="/vendors">View All Rankings</a>
       </div>
@@ -160,8 +231,8 @@ const HowItWorks = () => (
       <h2 className="font-headline-lg text-headline-lg text-center mb-16">The Journey to Your Gallery</h2>
       <div className="grid md:grid-cols-3 gap-12 text-center">
         {[
-          { icon: "search", title: "1. Search", desc: "Browse through our curated selection of photographers by style, location, or rank." },
-          { icon: "chat_bubble", title: "2. Connect", desc: "Directly message studios to discuss your vision, check availability, and receive bespoke quotes." },
+          { icon: "search", title: "1. Search", desc: "Browse through our curated selection of vendors by category, location, or rank." },
+          { icon: "chat_bubble", title: "2. Connect", desc: "Directly message vendors to discuss your vision, check availability, and receive bespoke quotes." },
           { icon: "event_available", title: "3. Book", desc: "Secure your date with ease through our integrated booking and payment system." }
         ].map((item, i) => (
           <div key={i} className="space-y-6">

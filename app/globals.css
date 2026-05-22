@@ -64,12 +64,12 @@
   --spacing-container-max: 1280px;
 
   /* Typography Fonts */
-  --font-body-lg: var(--font-manrope), sans-serif;
-  --font-label-sm: var(--font-manrope), sans-serif;
-  --font-body-md: var(--font-manrope), sans-serif;
-  --font-headline-lg: var(--font-noto-serif), serif;
-  --font-headline-md: var(--font-noto-serif), serif;
-  --font-headline-xl: var(--font-noto-serif), serif;
+  --font-body-lg: var(--font-montserrat), sans-serif;
+  --font-label-sm: var(--font-montserrat), sans-serif;
+  --font-body-md: var(--font-montserrat), sans-serif;
+  --font-headline-lg: var(--font-cormorant), serif;
+  --font-headline-md: var(--font-cormorant), serif;
+  --font-headline-xl: var(--font-cormorant), serif;
 }
 
 @layer base {

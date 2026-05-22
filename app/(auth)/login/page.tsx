@@ -11,7 +11,7 @@ export default function LoginPage() {
   const router = useRouter();
   const [isLogin, setIsLogin] = React.useState(true);
   const [showPassword, setShowPassword] = React.useState(false);
-  const [role, setRole] = React.useState<"user" | "photographer">("user");
+  const [role, setRole] = React.useState<"user" | "vendor">("user");
 
   const signin = () => {
     router.push("/");
@@ -111,11 +111,11 @@ export default function LoginPage() {
                     </button>
                     <button
                       type="button"
-                      onClick={() => setRole("photographer")}
-                      className={`flex flex-col items-center gap-1.5 p-3 border rounded-lg transition-all duration-300 ${role === "photographer" ? "border-primary bg-primary/5 text-on-surface" : "border-outline-variant text-outline hover:border-secondary"}`}
+                      onClick={() => setRole("vendor")}
+                      className={`flex flex-col items-center gap-1.5 p-3 border rounded-lg transition-all duration-300 ${role === "vendor" ? "border-primary bg-primary/5 text-on-surface" : "border-outline-variant text-outline hover:border-secondary"}`}
                     >
-                      <span className="material-symbols-outlined text-xl" style={role === "photographer" ? { fontVariationSettings: "'FILL' 1" } : {}}>photo_camera</span>
-                      <span className="font-label-sm text-[10px] uppercase tracking-widest">Photographer</span>
+                      <span className="material-symbols-outlined text-xl" style={role === "vendor" ? { fontVariationSettings: "'FILL' 1" } : {}}>storefront</span>
+                      <span className="font-label-sm text-[10px] uppercase tracking-widest">Vendor</span>
                     </button>
                   </div>
                 </div>
