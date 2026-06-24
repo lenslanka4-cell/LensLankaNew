@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useAuth } from "@/context/AuthContext";
 
 const navItems = [
   { href: "/vendor/dashboard", label: "Dashboard", icon: "dashboard" },
@@ -14,6 +15,12 @@ const navItems = [
 
 export default function VendorSidebar() {
   const pathname = usePathname();
+  const { user } = useAuth();
+
+  const displayName = user ? `${user.firstName} ${user.lastName}`.trim() : "Vendor";
+
+  const getInitials = (name: string) =>
+    name.split(" ").map((n) => n[0]).join("").toUpperCase().slice(0, 2);
 
   return (
     <>
@@ -39,10 +46,7 @@ export default function VendorSidebar() {
                     : "text-on-surface-variant hover:bg-surface-variant"
                 }`}
               >
-                <span
-                  className="material-symbols-outlined"
-                  style={isActive ? { fontVariationSettings: "'FILL' 1" } : {}}
-                >
+                <span className="material-symbols-outlined" style={isActive ? { fontVariationSettings: "'FILL' 1" } : {}}>
                   {item.icon}
                 </span>
                 <span className="font-body-md">{item.label}</span>
@@ -51,16 +55,18 @@ export default function VendorSidebar() {
           })}
         </nav>
 
-        <div className="mt-auto pt-4 border-t border-outline-variant space-y-1">
-
-          {/* Studio Info */}
+        <div className="mt-auto pt-4 border-t border-outline-variant">
           <div className="flex items-center gap-4 px-4 py-4 mb-2">
-            <div className="w-10 h-10 rounded-full overflow-hidden bg-primary-container border border-outline-variant flex-shrink-0 flex items-center justify-center">
-              <span className="material-symbols-outlined text-on-primary-container">photo_camera</span>
+            <div className="w-10 h-10 rounded-full bg-primary-container border border-outline-variant flex-shrink-0 flex items-center justify-center">
+              <span className="font-label-sm text-on-primary-container font-bold text-sm">
+                {getInitials(displayName)}
+              </span>
             </div>
             <div className="flex flex-col">
-              <span className="font-body-md font-semibold text-on-surface">Aura Studios</span>
-              <span className="text-[10px] text-secondary">Premium Vendor</span>
+              <span className="font-body-md font-semibold text-on-surface">{displayName}</span>
+              <span className="text-[10px] text-secondary uppercase tracking-widest">
+                {user?.role === "vendor" ? "Vendor Account" : ""}
+              </span>
             </div>
           </div>
         </div>
@@ -74,14 +80,9 @@ export default function VendorSidebar() {
             <Link
               key={item.href}
               href={item.href}
-              className={`flex flex-col items-center justify-center ${
-                isActive ? "text-primary" : "text-secondary"
-              }`}
+              className={`flex flex-col items-center justify-center ${isActive ? "text-primary" : "text-secondary"}`}
             >
-              <span
-                className="material-symbols-outlined"
-                style={isActive ? { fontVariationSettings: "'FILL' 1" } : {}}
-              >
+              <span className="material-symbols-outlined" style={isActive ? { fontVariationSettings: "'FILL' 1" } : {}}>
                 {item.icon}
               </span>
               <span className="text-[10px] font-label-sm">{item.label}</span>

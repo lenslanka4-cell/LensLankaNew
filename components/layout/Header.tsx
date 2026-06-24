@@ -4,10 +4,12 @@ import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
+import { useAuth } from "@/context/AuthContext";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
   const pathname = usePathname();
+  const { user, logout, isLoading } = useAuth();
 
   const isActive = (path: string) => {
     if (path === "/" && pathname === "/") return true;
@@ -21,6 +23,13 @@ export default function Header() {
     { label: "Profile", path: "/profile" },
     { label: "Contact", path: "/contact" },
   ];
+
+  const displayName = user
+    ? `${user.firstName} ${user.lastName}`.trim()
+    : null;
+
+  const getInitials = (name: string) =>
+    name.split(" ").map((n) => n[0]).join("").toUpperCase().slice(0, 2);
 
   return (
     <header className="bg-surface border-b border-surface-container relative">
@@ -54,27 +63,41 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <div className="hidden md:flex items-center gap-3">
-            <div className="text-right">
-              <div className="font-body-md font-medium text-on-surface leading-tight">Studio Serendib</div>
-              <div className="flex items-center gap-1 text-[10px] font-bold text-primary tracking-widest uppercase">
-                <Link href="/vendor/dashboard" className="hover:underline">
-                  Vendor Profile
-                </Link>
+          {!isLoading && user ? (
+            <div className="hidden md:flex items-center gap-3">
+              <div className="text-right">
+                <div className="font-body-md font-medium text-on-surface leading-tight">
+                  {displayName}
+                </div>
+                <div className="flex items-center gap-1 text-[10px] font-bold text-primary tracking-widest uppercase">
+                  {user.role === "vendor" ? (
+                    <Link href="/vendor/dashboard" className="hover:underline">Vendor Profile</Link>
+                  ) : (
+                    <Link href="/profile" className="hover:underline">My Profile</Link>
+                  )}
+                </div>
               </div>
+              <Link
+                href={user.role === "vendor" ? "/vendor/profile" : "/profile"}
+                className="w-10 h-10 rounded-md overflow-hidden bg-primary-container border border-outline-variant hover:border-primary transition-colors flex items-center justify-center"
+              >
+                <span className="font-label-sm text-on-primary-container font-bold text-sm">
+                  {displayName ? getInitials(displayName) : "?"}
+                </span>
+              </Link>
+              <button
+                onClick={logout}
+                className="text-on-surface-variant hover:text-primary transition-colors"
+                title="Logout"
+              >
+                <span className="material-symbols-outlined text-[24px]">logout</span>
+              </button>
             </div>
-            <Link href="/profile" className="w-10 h-10 rounded-md overflow-hidden bg-surface-container border border-outline-variant hover:border-primary transition-colors block">
-              <img
-                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
-                alt="Studio Serendib"
-                className="w-full h-full object-cover"
-              />
+          ) : !isLoading ? (
+            <Link href="/login" className="hidden md:flex text-on-surface-variant hover:text-primary transition-colors" title="Login">
+              <span className="material-symbols-outlined text-[24px]">login</span>
             </Link>
-          </div>
-
-          <Link href="/login" className="text-on-surface-variant hover:text-primary transition-colors" title="Login">
-            <span className="material-symbols-outlined text-[24px]">login</span>
-          </Link>
+          ) : null}
 
           <button
             className="md:hidden text-on-surface p-2"
@@ -106,6 +129,14 @@ export default function Header() {
                 {item.label}
               </Link>
             ))}
+            {user && (
+              <button
+                onClick={() => { logout(); setMobileMenuOpen(false); }}
+                className="uppercase pb-1 text-on-surface-variant hover:text-primary"
+              >
+                Logout
+              </button>
+            )}
           </nav>
         </motion.div>
       )}

@@ -4,28 +4,27 @@ import jwt from "jsonwebtoken";
 
 // ─── REGISTER ───────────────────────────────────────────────
 export const registerUser = async (req, res) => {
-  const { username, email, password, role } = req.body;
-
-  if (!username || !email || !password)
-    return res.status(400).json({ message: "All fields are required" });
-
   try {
+    const { firstName, lastName, email, password, role, vendorType } = req.body;
+
     const existing = await User.findOne({ email });
-    if (existing)
-      return res.status(409).json({ message: "Email already registered" });
+    if (existing) return res.status(400).json({ message: 'Email already in use' });
 
-    const hashedPassword = await bcrypt.hash(password, 12);
+    const hashed = await bcrypt.hash(password, 10);
 
-    // Prevent arbitrary admin creation from API
-    const safeRole = role === "vendor" ? "vendor" : "customer";
+    const user = await User.create({
+      firstName,
+      lastName,
+      email,
+      password: hashed,
+      role,
+      vendorType: role === 'vendor' ? vendorType : undefined,
+    });
 
-    const user = new User({ username, email, password: hashedPassword, role: safeRole });
-    await user.save();
-
-    return res.status(201).json({ message: "Account created successfully" });
+    res.status(201).json({ message: 'Account created', userId: user._id });
   } catch (err) {
-    console.error(err);
-    return res.status(500).json({ message: "Server error" });
+    console.error("Register error:", err.message);
+    res.status(500).json({ message: err.message });
   }
 };
 
@@ -56,13 +55,14 @@ export const loginUser = async (req, res) => {
       token,
       user: {
         id: user._id,
-        username: user.username,
+        firstName: user.firstName,
+        lastName: user.lastName,
         email: user.email,
         role: user.role
       }
     });
   } catch (err) {
-    console.error(err);
+    console.error("Login error:", err.message);
     return res.status(500).json({ message: "Server error" });
   }
 };
@@ -90,16 +90,55 @@ export const getById = async (req, res) => {
 
 // ─── UPDATE USER ────────────────────────────────────────────
 export const updateUser = async (req, res) => {
-  const { username, email, password } = req.body;
   try {
-    const updateData = { username, email };
-    if (password) updateData.password = await bcrypt.hash(password, 12);
+    const {
+      // Common fields
+      firstName, lastName, email, password, phone, weddingDate, bio,
+      profilePictureUrl,
 
-    const user = await User.findByIdAndUpdate(req.params.id, updateData, { new: true }).select("-password");
+      // ✅ Vendor-specific fields
+      studioName, yearsOfExperience, specialties, location,
+      priceFrom, vendorCategory, isPublished, availableDates,
+    } = req.body;
+
+    const updateData = {
+      // Common fields — only set if provided
+      ...(firstName     !== undefined && { firstName }),
+      ...(lastName      !== undefined && { lastName }),
+      ...(email         !== undefined && { email }),
+      ...(phone         !== undefined && { phone }),
+      ...(weddingDate   !== undefined && { weddingDate }),
+      ...(bio           !== undefined && { bio }),
+      ...(profilePictureUrl !== undefined && { profilePictureUrl }),
+
+      // Vendor fields — only set if provided
+      ...(studioName        !== undefined && { studioName }),
+      ...(yearsOfExperience !== undefined && { yearsOfExperience }),
+      ...(specialties       !== undefined && { specialties }),
+      ...(location          !== undefined && { location }),
+      ...(priceFrom         !== undefined && { priceFrom }),
+      ...(vendorCategory    !== undefined && { vendorCategory }),
+      ...(isPublished       !== undefined && { isPublished }),
+      ...(availableDates    !== undefined && { availableDates }),
+    };
+
+    // Hash password only if a new one is provided
+    if (password) {
+      updateData.password = await bcrypt.hash(password, 12);
+    }
+
+    const user = await User.findByIdAndUpdate(
+      req.params.id,
+      { $set: updateData },
+      { new: true, runValidators: true }
+    ).select("-password");
+
     if (!user) return res.status(404).json({ message: "User not found" });
     return res.status(200).json({ user });
+
   } catch (err) {
-    return res.status(500).json({ message: "Server error" });
+    console.error("Update error:", err.message);
+    return res.status(500).json({ message: err.message });
   }
 };
 

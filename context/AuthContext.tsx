@@ -5,9 +5,10 @@ import Cookies from "js-cookie";
 
 type User = {
   id: string;
-  username: string;
+  firstName: string;
+  lastName: string;
   email: string;
-  role: "couple" | "vendor" | "admin";
+  role: "user" | "vendor" | "admin";
 };
 
 type AuthContextType = {

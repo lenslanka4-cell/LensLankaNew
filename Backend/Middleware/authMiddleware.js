@@ -1,5 +1,5 @@
 import jwt from "jsonwebtoken";
-
+import authenticateToken from "../Middleware/authMiddleware.js"; // ← match your exact filename
 export const verifyToken = (req, res, next) => {
   const authHeader = req.headers.authorization;
   if (!authHeader || !authHeader.startsWith("Bearer "))
@@ -22,3 +22,5 @@ export const verifyAdmin = (req, res, next) => {
     next();
   });
 };
+
+export default verifyToken;

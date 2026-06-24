@@ -1,3 +1,8 @@
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { useAuth } from "@/context/AuthContext";
 import UserSidebar from "@/components/layout/UserSidebar";
 
 export default function UserLayout({
@@ -5,6 +10,18 @@ export default function UserLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const { user, isLoading } = useAuth();
+  const router = useRouter();
+
+  useEffect(() => {
+    if (!isLoading && user?.role === "vendor") {
+      router.replace("/vendor/dashboard");
+    }
+  }, [user, isLoading, router]);
+
+  if (isLoading) return null;
+  if (user?.role === "vendor") return null;
+
   return (
     <div className="min-h-screen bg-background text-on-background font-body-md flex">
       <UserSidebar />

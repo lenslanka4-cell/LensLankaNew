@@ -163,67 +163,60 @@ const Categories = () => {
   );
 };
 
-const rankingsData: VendorCardData[] = [
-  {
-    name: "Aura Studios",
-    rating: "4.9",
-    reviews: "124",
-    location: "Colombo",
-    price: "LKR 75,000+",
-    src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80",
-    profileHref: "/vendors/1",
-    category: "Photographer"
-  },
-  {
-    name: "Glow & Glam",
-    rating: "4.8",
-    reviews: "98",
-    location: "Kandy",
-    price: "LKR 60,000+",
-    src: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80",
-    profileHref: "/vendors/2",
-    category: "Makeup Artist"
-  },
-  {
-    name: "Sonic Waves",
-    rating: "4.8",
-    reviews: "76",
-    location: "Galle",
-    price: "LKR 100,000+",
-    src: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80",
-    profileHref: "/vendors/3",
-    category: "DJ Artist"
-  },
-  {
-    name: "Petals & Drapes",
-    rating: "4.9",
-    reviews: "112",
-    location: "Colombo",
-    price: "LKR 150,000+",
-    src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80",
-    profileHref: "/vendors/4",
-    category: "Decorator"
-  },
-];
+const API_URL = "http://localhost:4000";
 
-const Rankings = () => (
-  <section className="py-section-gap bg-surface-container-low">
-    <div className="max-w-container-max mx-auto px-gutter">
-      <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left">
-        <div>
-          <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Vendors</h2>
-          <p className="font-body-md text-body-md text-on-surface-variant">The most coveted vendors of 2024.</p>
+const Rankings = () => {
+  const [vendors, setVendors] = React.useState<VendorCardData[]>([]);
+  const [loading, setLoading] = React.useState(true);
+
+  React.useEffect(() => {
+    fetch(`${API_URL}/api/users?role=vendor`)
+      .then((r) => r.json())
+      .then((data) => {
+        const list = (data.users || []).slice(0, 4).map((u: any) => ({
+          name: `${u.firstName} ${u.lastName}`.trim(),
+          rating: "—",
+          reviews: "0",
+          location: u.location || "Sri Lanka",
+          price: "Contact for pricing",
+          src: u.profileImage || "https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=800&q=80",
+          tags: u.specialties || [],
+          profileHref: `/vendors/${u._id}`,
+          category: u.vendorType || "vendor",
+        }));
+        setVendors(list);
+      })
+      .catch(() => setVendors([]))
+      .finally(() => setLoading(false));
+  }, []);
+
+  return (
+    <section className="py-section-gap bg-surface-container-low">
+      <div className="max-w-container-max mx-auto px-gutter">
+        <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left">
+          <div>
+            <h2 className="font-headline-lg text-headline-lg mb-2">Top Rated Vendors</h2>
+            <p className="font-body-md text-body-md text-on-surface-variant">Meet our verified professionals.</p>
+          </div>
+          <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="/vendors">View All Vendors</a>
         </div>
-        <a className="font-label-sm text-label-sm text-primary border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="/vendors">View All Rankings</a>
+        {loading ? (
+          <div className="flex justify-center py-12">
+            <span className="material-symbols-outlined animate-spin text-primary text-4xl">progress_activity</span>
+          </div>
+        ) : vendors.length === 0 ? (
+          <div className="text-center py-12 text-secondary font-body-md">No vendors yet.</div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+            {vendors.map((vendor, i) => (
+              <VendorCard key={i} vendor={vendor} />
+            ))}
+          </div>
+        )}
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-        {rankingsData.map((vendor, i) => (
-          <VendorCard key={i} vendor={vendor} />
-        ))}
-      </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 const HowItWorks = () => (
   <section className="py-section-gap">

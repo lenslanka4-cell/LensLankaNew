@@ -3,19 +3,30 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useAuth } from "@/context/AuthContext";
 
 const navItems = [
   { href: "/profile", label: "Profile", icon: "person" },
-  // { href: "/dashboard", label: "Dashboard", icon: "dashboard" },
   { href: "/bookings", label: "Bookings", icon: "event_available" },
   { href: "/messages", label: "Messages", icon: "mail" },
   { href: "/favourites", label: "My Favourites", icon: "favorite" },
 ];
 
-
-
 export default function UserSidebar() {
   const pathname = usePathname();
+  const { user } = useAuth();
+
+  const displayName = user
+    ? `${user.firstName} ${user.lastName}`.trim()
+    : null;
+
+  const getInitials = (name: string) =>
+    name
+      .split(" ")
+      .map((n) => n[0])
+      .join("")
+      .toUpperCase()
+      .slice(0, 2);
 
   return (
     <>
@@ -25,7 +36,9 @@ export default function UserSidebar() {
           <Link href="/">
             <h1 className="font-headline-md text-headline-md text-on-surface">Ceylon Wedding</h1>
           </Link>
-          <p className="font-label-sm text-label-sm text-on-surface-variant mt-1 uppercase tracking-widest">Premium Marketplace</p>
+          <p className="font-label-sm text-label-sm text-on-surface-variant mt-1 uppercase tracking-widest">
+            Premium Marketplace
+          </p>
         </div>
 
         <nav className="flex-1 space-y-1">
@@ -54,18 +67,20 @@ export default function UserSidebar() {
         </nav>
 
         <div className="mt-auto pt-4 border-t border-outline-variant space-y-1">
-          {/* User Info */}
           <div className="flex items-center gap-4 px-4 py-4 mb-2">
-            <div className="w-10 h-10 rounded-full overflow-hidden bg-primary-container border border-outline-variant flex-shrink-0">
-              <img
-                alt="User Avatar"
-                className="w-full h-full object-cover"
-                src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=800&q=80"
-              />
+            <div className="w-10 h-10 rounded-full bg-primary-container border border-outline-variant flex-shrink-0 flex items-center justify-center">
+              <span className="font-label-sm text-on-primary-container font-bold text-sm">
+                {displayName ? getInitials(displayName) : "?"}
+              </span>
             </div>
             <div className="flex flex-col">
-              <span className="font-body-md font-semibold text-on-surface">Elena Gilbert</span>
-              <Link href="/profile" className="font-label-sm text-primary hover:underline text-[11px]">
+              <span className="font-body-md font-semibold text-on-surface">
+                {displayName ?? "Guest"}
+              </span>
+              <Link
+                href="/profile"
+                className="font-label-sm text-primary hover:underline text-[11px]"
+              >
                 View Profile
               </Link>
             </div>

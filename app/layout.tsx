@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import {  Outfit, Cormorant_Garamond, Montserrat } from "next/font/google";
+import { Outfit, Cormorant_Garamond, Montserrat } from "next/font/google";
 import "./globals.css";
 import RootTransition from "@/components/ui/RootTransition";
+import { AuthProvider } from "@/context/AuthContext";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -32,12 +33,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={` ${outfit.variable} ${cormorant.variable} ${montserrat.variable}`}>
+    <html lang="en" className={`${outfit.variable} ${cormorant.variable} ${montserrat.variable}`}>
       <head>
         <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
       </head>
       <body className="min-h-screen">
-        <RootTransition>{children}</RootTransition>
+        <AuthProvider>
+          <RootTransition>{children}</RootTransition>
+        </AuthProvider>
       </body>
     </html>
   );
